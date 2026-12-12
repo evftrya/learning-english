@@ -1,0 +1,29 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://adaptive-english.dev/schemas/questions.schema.json",
+  "title": "QuestionBank",
+  "type": "object",
+  "required": ["lesson_id", "questions"],
+  "properties": {
+    "lesson_id": { "type": "string" },
+    "questions": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["id", "type", "prompt", "explanation", "difficulty", "method"],
+        "properties": {
+          "id": { "type": "string" },
+          "type": { "enum": ["multiple_choice", "fill_in_blank", "matching", "sentence_arrangement", "error_correction", "dictation", "short_writing"] },
+          "prompt": { "type": "string" },
+          "options": { "type": "array" },
+          "correct_answer": {},
+          "explanation": { "type": "string", "minLength": 5 },
+          "difficulty": { "enum": ["easy", "medium", "hard"] },
+          "method": { "enum": ["visual", "auditory", "reading", "interactive", "game"] },
+          "competency_id": { "type": "string" }
+        }
+      }
+    }
+  }
+}

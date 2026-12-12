@@ -1,0 +1,47 @@
+{
+  "version": "0.1.0",
+  "domains": {
+    "grammar":    { "required_questions": 6, "weight_in_overall": 0.30 },
+    "vocabulary": { "required_questions": 6, "weight_in_overall": 0.20 },
+    "reading":    { "required_questions": 6, "weight_in_overall": 0.30 },
+    "listening":  { "required_questions": 6, "weight_in_overall": 0.20 }
+  },
+  "thresholds": {
+    "grammar": [
+      { "max": 20, "level": "Pre-A1" },
+      { "max": 40, "level": "A1" },
+      { "max": 55, "level": "A2" },
+      { "max": 70, "level": "B1" },
+      { "max": 85, "level": "B2" },
+      { "max": 95, "level": "C1" },
+      { "max": 100, "level": "C2" }
+    ],
+    "vocabulary": [
+      { "max": 20, "level": "Pre-A1" },
+      { "max": 40, "level": "A1" },
+      { "max": 55, "level": "A2" },
+      { "max": 70, "level": "B1" },
+      { "max": 85, "level": "B2" },
+      { "max": 95, "level": "C1" },
+      { "max": 100, "level": "C2" }
+    ],
+    "reading": [
+      { "max": 20, "level": "Pre-A1" },
+      { "max": 40, "level": "A1" },
+      { "max": 55, "level": "A2" },
+      { "max": 70, "level": "B1" },
+      { "max": 85, "level": "B2" },
+      { "max": 95, "level": "C1" },
+      { "max": 100, "level": "C2" }
+    ],
+    "listening": [
+      { "max": 20, "level": "Pre-A1" },
+      { "max": 40, "level": "A1" },
+      { "max": 55, "level": "A2" },
+      { "max": 70, "level": "B1" },
+      { "max": 85, "level": "B2" },
+      { "max": 95, "level": "C1" },
+      { "max": 100, "level": "C2" }
+    ]
+  }
+}

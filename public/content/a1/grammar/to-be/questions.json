@@ -1,0 +1,13 @@
+{
+  "lesson_id": "a1-grammar-to-be",
+  "questions": [
+    { "id": "q1", "type": "multiple_choice", "method": "reading", "difficulty": "easy", "prompt": "I ___ a student.", "options": ["am", "is", "are", "be"], "correct_answer": "am", "explanation": "Subjek 'I' selalu menggunakan 'am'." },
+    { "id": "q2", "type": "multiple_choice", "method": "reading", "difficulty": "easy", "prompt": "She ___ my sister.", "options": ["am", "is", "are", "be"], "correct_answer": "is", "explanation": "Subjek 'she' (orang ketiga tunggal) menggunakan 'is'." },
+    { "id": "q3", "type": "multiple_choice", "method": "reading", "difficulty": "easy", "prompt": "They ___ from Japan.", "options": ["am", "is", "are", "be"], "correct_answer": "are", "explanation": "Subjek 'they' (jamak) menggunakan 'are'." },
+    { "id": "q4", "type": "fill_in_blank", "method": "interactive", "difficulty": "easy", "prompt": "We ___ happy today.", "correct_answer": ["are", "Are"], "explanation": "Subjek 'we' menggunakan 'are'." },
+    { "id": "q5", "type": "fill_in_blank", "method": "interactive", "difficulty": "medium", "prompt": "It ___ cold outside.", "correct_answer": ["is", "Is"], "explanation": "Subjek 'it' menggunakan 'is'." },
+    { "id": "q6", "type": "multiple_choice", "method": "reading", "difficulty": "medium", "prompt": "Pilih bentuk negatif yang benar:", "options": ["I am not tired.", "I not am tired.", "I am no tired.", "I aren't tired."], "correct_answer": "I am not tired.", "explanation": "Bentuk negatif to be: subjek + to be + not." },
+    { "id": "q7", "type": "error_correction", "method": "visual", "difficulty": "hard", "prompt": "Perbaiki: 'She are a doctor.'", "options": ["She is a doctor.", "She am a doctor.", "She are doctor.", "She be a doctor."], "correct_answer": "She is a doctor.", "explanation": "Subjek 'she' pakai 'is'." },
+    { "id": "q8", "type": "sentence_arrangement", "method": "game", "difficulty": "medium", "prompt": "Susun:", "options": ["are", "You", "students", "good"], "correct_answer": "You are good students", "explanation": "Struktur: Subjek + to be + pelengkap." }
+  ]
+}

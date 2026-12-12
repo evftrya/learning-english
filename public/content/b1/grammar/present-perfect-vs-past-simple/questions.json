@@ -1,0 +1,96 @@
+{
+  "lesson_id": "b1-grammar-tenses-present-perfect-vs-past-simple",
+  "questions": [
+    {
+      "id": "q1", "type": "multiple_choice", "method": "reading", "difficulty": "easy",
+      "prompt": "I ___ my keys. I can't find them anywhere.",
+      "options": ["lose", "lost", "have lost", "am losing"],
+      "correct_answer": "have lost",
+      "explanation": "Fokus pada status sekarang (kunci hilang dan belum ditemukan). Tidak ada waktu spesifik → present perfect."
+    },
+    {
+      "id": "q2", "type": "multiple_choice", "method": "reading", "difficulty": "easy",
+      "prompt": "She ___ to the meeting yesterday.",
+      "options": ["comes", "came", "has come", "is coming"],
+      "correct_answer": "came",
+      "explanation": "'Yesterday' adalah waktu lampau spesifik → past simple."
+    },
+    {
+      "id": "q3", "type": "fill_in_blank", "method": "interactive", "difficulty": "medium",
+      "prompt": "They ___ (live) in Jakarta since 2015.",
+      "correct_answer": "have lived",
+      "explanation": "'Since 2015' menandakan mulai di masa lalu dan berlanjut → present perfect."
+    },
+    {
+      "id": "q4", "type": "fill_in_blank", "method": "interactive", "difficulty": "medium",
+      "prompt": "I ___ (see) that movie last week.",
+      "correct_answer": ["saw", "Saw"],
+      "explanation": "'Last week' adalah waktu lampau spesifik → past simple."
+    },
+    {
+      "id": "q5", "type": "multiple_choice", "method": "reading", "difficulty": "medium",
+      "prompt": "Which sentence is correct?",
+      "options": [
+        "I have finished the project last Friday.",
+        "I finished the project last Friday.",
+        "I finished the project since Friday.",
+        "I have finish the project last Friday."
+      ],
+      "correct_answer": "I finished the project last Friday.",
+      "explanation": "'Last Friday' adalah waktu lampau spesifik → past simple. Present perfect tidak boleh dengan waktu lampau spesifik."
+    },
+    {
+      "id": "q6", "type": "sentence_arrangement", "method": "game", "difficulty": "medium",
+      "prompt": "Susun kata menjadi kalimat yang benar:",
+      "options": ["have", "We", "already", "the", "report", "sent"],
+      "correct_answer": "We have already sent the report",
+      "explanation": "Present perfect dengan 'already' di antara have dan past participle."
+    },
+    {
+      "id": "q7", "type": "error_correction", "method": "visual", "difficulty": "hard",
+      "prompt": "Temukan dan perbaiki kesalahan: 'I have seen him at the conference last week.'",
+      "options": ["I saw him at the conference last week.", "I have seen him at the conference last week.", "I am seeing him at the conference last week.", "I see him at the conference last week."],
+      "correct_answer": "I saw him at the conference last week.",
+      "explanation": "'Last week' = waktu spesifik → past simple 'saw', bukan present perfect."
+    },
+    {
+      "id": "q8", "type": "error_correction", "method": "visual", "difficulty": "hard",
+      "prompt": "Temukan dan perbaiki: 'She has finished her degree in 2020.'",
+      "options": ["She finished her degree in 2020.", "She has finish her degree in 2020.", "She finished her degree since 2020.", "She has finished her degree since 2020."],
+      "correct_answer": "She finished her degree in 2020.",
+      "explanation": "'In 2020' menunjuk tahun spesifik → past simple."
+    },
+    {
+      "id": "q9", "type": "fill_in_blank", "method": "reading", "difficulty": "easy",
+      "prompt": "I have ___ eaten, thank you. (baru saja)",
+      "correct_answer": ["just", "Just"],
+      "explanation": "'Just' adalah penanda khas present perfect."
+    },
+    {
+      "id": "q10", "type": "multiple_choice", "method": "game", "difficulty": "medium",
+      "prompt": "___ you ever ___ to Japan?",
+      "options": ["Did / go", "Have / been", "Have / went", "Do / go"],
+      "correct_answer": "Have / been",
+      "explanation": "'Ever' menanyakan pengalaman hidup → present perfect 'have you ever been'."
+    },
+    {
+      "id": "q11", "type": "sentence_arrangement", "method": "game", "difficulty": "hard",
+      "prompt": "Susun:",
+      "options": ["ago", "three", "started", "We", "years", "project", "the"],
+      "correct_answer": "We started the project three years ago",
+      "explanation": "'Ago' adalah penanda waktu lampau spesifik → past simple."
+    },
+    {
+      "id": "q12", "type": "multiple_choice", "method": "reading", "difficulty": "hard",
+      "prompt": "Which pair correctly contrasts the tenses?",
+      "options": [
+        "I have worked here for 5 years. / I worked here for 5 years.",
+        "I worked here since 5 years. / I have worked here ago.",
+        "I have worked here yesterday. / I worked here since.",
+        "All pairs are incorrect."
+      ],
+      "correct_answer": "I have worked here for 5 years. / I worked here for 5 years.",
+      "explanation": "Present perfect + 'for' = masih bekerja. Past simple = sudah tidak bekerja. Perbedaan fokus ini adalah inti topik."
+    }
+  ]
+}

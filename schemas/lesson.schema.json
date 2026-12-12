@@ -1,0 +1,42 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://adaptive-english.dev/schemas/lesson.schema.json",
+  "title": "Lesson",
+  "type": "object",
+  "required": ["id", "level", "domain", "category", "topic", "title", "learning_objectives", "content_blocks", "mastery_config", "is_pre_assessable", "assessment_ref"],
+  "properties": {
+    "id": { "type": "string", "pattern": "^[a-z0-9-]+$" },
+    "level": { "enum": ["Pre-A1", "A1", "A2", "B1", "B2", "C1", "C2"] },
+    "domain": { "type": "string" },
+    "category": { "type": "string" },
+    "topic": { "type": "string" },
+    "subtopic": { "type": "string" },
+    "title": { "type": "string" },
+    "learning_objectives": { "type": "array", "items": { "type": "string" }, "minItems": 1 },
+    "prerequisites": { "type": "array", "items": { "type": "string" } },
+    "estimated_minutes": { "type": "integer", "minimum": 1 },
+    "difficulty": { "enum": ["easy", "medium", "hard"] },
+    "tags": { "type": "array", "items": { "type": "string" } },
+    "content_blocks": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["type"],
+        "properties": {
+          "type": { "enum": ["explanation", "example", "common_mistake", "table", "note", "image", "audio"] }
+        }
+      }
+    },
+    "learning_methods": { "type": "array", "items": { "enum": ["visual", "auditory", "reading", "interactive", "game"] } },
+    "assessment_ref": { "type": "string" },
+    "mastery_config": {
+      "type": "object",
+      "properties": {
+        "threshold": { "type": "number", "minimum": 0, "maximum": 1 },
+        "required_attempts": { "type": "integer" },
+        "retention_days": { "type": "integer" }
+      }
+    },
+    "is_pre_assessable": { "type": "boolean", "default": false }
+  }
+}

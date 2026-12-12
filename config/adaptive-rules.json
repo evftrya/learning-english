@@ -1,0 +1,9 @@
+{
+  "version": "0.1.0",
+  "rules": [
+    { "id": "R-UNLOCK-NEXT", "priority": 10, "when": { "field": "mastery.status", "op": "==", "value": "Mastered" }, "then": { "action": "unlock_next_lesson" } },
+    { "id": "R-REMEDIAL-ACCURACY", "priority": 20, "when": { "field": "mastery.accuracy", "op": "<", "value": 0.60 }, "then": { "action": "remedial" } },
+    { "id": "R-SPACED-REPETITION", "priority": 30, "when": { "field": "time_since_last_review", "op": ">", "value": 7 }, "then": { "action": "spaced_repetition_schedule" } },
+    { "id": "R-PREREQ-GATE", "priority": 5, "when": { "field": "prerequisite_status", "op": "==", "value": "incomplete" }, "then": { "action": "return_to_prerequisite" } }
+  ]
+}

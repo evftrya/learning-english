@@ -1,0 +1,27 @@
+{
+  "id": "pre-a1-alphabet",
+  "level": "Pre-A1",
+  "domain": "vocabulary",
+  "category": "Foundations",
+  "topic": "Alphabet",
+  "subtopic": "Letter names and sounds",
+  "title": "Alphabet & Letter Names",
+  "learning_objectives": [
+    "Mengenali 26 huruf alfabet Inggris.",
+    "Mengeja nama sendiri dengan ejaan Inggris.",
+    "Membedakan bunyi vokal dasar."
+  ],
+  "prerequisites": [],
+  "estimated_minutes": 10,
+  "difficulty": "easy",
+  "tags": ["pre-a1", "alphabet", "foundation"],
+  "content_blocks": [
+    { "type": "explanation", "title": "The English Alphabet", "text": "Alfabet Inggris memiliki 26 huruf: A B C D E F G H I J K L M N O P Q R S T U V W X Y Z. Huruf vokal: A, E, I, O, U. Sisanya konsonan." },
+    { "type": "example", "title": "Contoh", "items": ["A - apple", "B - book", "C - cat", "D - dog", "E - egg"] },
+    { "type": "note", "text": "Latihan: eja nama Anda. Contoh: A-N-D-I." }
+  ],
+  "learning_methods": ["visual", "reading", "game"],
+  "assessment_ref": "/content/pre-a1/alphabet/questions.json",
+  "mastery_config": { "threshold": 0.80, "required_attempts": 3, "retention_days": 7 },
+  "is_pre_assessable": true
+}

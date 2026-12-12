@@ -1,0 +1,13 @@
+{
+  "lesson_id": "pre-a1-alphabet",
+  "questions": [
+    { "id": "q1", "type": "multiple_choice", "method": "reading", "difficulty": "easy", "prompt": "Huruf vokal adalah...", "options": ["A, E, I, O, U", "B, C, D, F, G", "A, B, C, D, E", "X, Y, Z"], "correct_answer": "A, E, I, O, U", "explanation": "Ada 5 huruf vokal dalam bahasa Inggris: A, E, I, O, U." },
+    { "id": "q2", "type": "multiple_choice", "method": "reading", "difficulty": "easy", "prompt": "Huruf setelah 'D' adalah...", "options": ["E", "C", "F", "G"], "correct_answer": "E", "explanation": "Urutan: A B C D E, jadi setelah D adalah E." },
+    { "id": "q3", "type": "multiple_choice", "method": "reading", "difficulty": "easy", "prompt": "Berapa jumlah huruf alfabet Inggris?", "options": ["24", "25", "26", "27"], "correct_answer": "26", "explanation": "Alfabet Inggris memiliki 26 huruf." },
+    { "id": "q4", "type": "fill_in_blank", "method": "interactive", "difficulty": "easy", "prompt": "Huruf pertama alfabet adalah...", "correct_answer": ["A", "a"], "explanation": "Alfabet dimulai dengan A." },
+    { "id": "q5", "type": "multiple_choice", "method": "game", "difficulty": "medium", "prompt": "Kata 'cat' diawali huruf...", "options": ["C", "K", "G", "S"], "correct_answer": "C", "explanation": "'Cat' diawali dengan huruf C." },
+    { "id": "q6", "type": "fill_in_blank", "method": "interactive", "difficulty": "medium", "prompt": "Huruf terakhir alfabet adalah...", "correct_answer": ["Z", "z"], "explanation": "Alfabet diakhiri dengan Z." },
+    { "id": "q7", "type": "multiple_choice", "method": "reading", "difficulty": "medium", "prompt": "Yang BUKAN vokal adalah...", "options": ["B", "A", "E", "I"], "correct_answer": "B", "explanation": "B adalah konsonan; A, E, I adalah vokal." },
+    { "id": "q8", "type": "multiple_choice", "method": "game", "difficulty": "hard", "prompt": "Huruf ke-15 alfabet adalah...", "options": ["M", "N", "O", "P"], "correct_answer": "O", "explanation": "Urutan: A(1) B(2) C(3) D(4) E(5) F(6) G(7) H(8) I(9) J(10) K(11) L(12) M(13) N(14) O(15)." }
+  ]
+}

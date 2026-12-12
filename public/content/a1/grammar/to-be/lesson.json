@@ -1,0 +1,54 @@
+{
+  "id": "a1-grammar-to-be",
+  "level": "A1",
+  "domain": "grammar",
+  "category": "Verb Fundamentals",
+  "topic": "To Be",
+  "subtopic": "am / is / are",
+  "title": "To Be: am / is / are",
+  "learning_objectives": [
+    "Menggunakan am/is/are sesuai subjek.",
+    "Membuat kalimat positif, negatif, dan tanya sederhana dengan to be.",
+    "Mengidentifikasi kesalahan umum penggunaan to be."
+  ],
+  "prerequisites": [],
+  "estimated_minutes": 10,
+  "difficulty": "easy",
+  "tags": ["a1", "grammar", "to-be"],
+  "content_blocks": [
+    {
+      "type": "explanation",
+      "title": "Konsep To Be",
+      "text": "To be dalam present tense: am (untuk I), is (untuk he/she/it), are (untuk you/we/they). Digunakan untuk menyatakan identitas, kondisi, atau profesi. Bentuk negatif: am not, isn't, aren't."
+    },
+    {
+      "type": "example",
+      "title": "Contoh",
+      "items": [
+        "I am a teacher.",
+        "She is happy.",
+        "They are from Indonesia.",
+        "He is not tired.",
+        "Are you ready?"
+      ]
+    },
+    {
+      "type": "common_mistake",
+      "title": "Kesalahan Umum",
+      "text": "❌ 'I is a student.' → ✅ 'I am a student.' Untuk subjek 'I', selalu pakai 'am'."
+    },
+    {
+      "type": "table",
+      "headers": ["Subjek", "To Be"],
+      "rows": [
+        ["I", "am"],
+        ["He / She / It", "is"],
+        ["You / We / They", "are"]
+      ]
+    }
+  ],
+  "learning_methods": ["visual", "reading", "interactive"],
+  "assessment_ref": "/content/a1/grammar/to-be/questions.json",
+  "mastery_config": { "threshold": 0.85, "required_attempts": 3, "retention_days": 7 },
+  "is_pre_assessable": true
+}

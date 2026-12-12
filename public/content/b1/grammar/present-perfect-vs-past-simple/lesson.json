@@ -1,0 +1,62 @@
+{
+  "id": "b1-grammar-tenses-present-perfect-vs-past-simple",
+  "level": "B1",
+  "domain": "grammar",
+  "category": "Tense System",
+  "topic": "Present Perfect vs Past Simple",
+  "subtopic": "Contrastive usage",
+  "title": "Present Perfect vs Past Simple",
+  "learning_objectives": [
+    "Membedakan kapan menggunakan present perfect dan past simple berdasarkan konteks waktu.",
+    "Menggunakan time markers yang tepat (just, already, yet, ago, last week, since, for).",
+    "Menghindari kesalahan umum mencampur kedua tense dalam satu konteks."
+  ],
+  "prerequisites": [],
+  "estimated_minutes": 15,
+  "difficulty": "medium",
+  "tags": ["tense", "b1", "grammar", "professional"],
+  "content_blocks": [
+    {
+      "type": "explanation",
+      "title": "Konsep Inti",
+      "text": "Present perfect (have/has + V3) menghubungkan masa lalu dengan sekarang — waktunya tidak spesifik atau masih relevan. Past simple (V2) menyatakan aksi yang selesai di waktu lampau yang spesifik. Aturan praktis: jika ada penanda waktu spesifik di masa lalu (yesterday, last week, in 2020, ago), gunakan past simple. Jika fokus pada hasil/status sekarang tanpa waktu spesifik, gunakan present perfect."
+    },
+    {
+      "type": "example",
+      "title": "Contoh Kontras",
+      "items": [
+        "I have lost my keys. (Present Perfect) → hasilnya: sekarang saya tidak punya kunci.",
+        "I lost my keys yesterday. (Past Simple) → waktu spesifik di masa lalu.",
+        "She has worked here since 2019. (Present Perfect) → masih bekerja sekarang.",
+        "She worked there for two years. (Past Simple) → sudah tidak bekerja lagi."
+      ]
+    },
+    {
+      "type": "table",
+      "headers": ["Aspek", "Present Perfect", "Past Simple"],
+      "rows": [
+        ["Waktu", "Tidak spesifik / masih relevan", "Spesifik di masa lalu"],
+        ["Penanda", "just, already, yet, ever, never, since, for", "yesterday, ago, last week, in 2020"],
+        ["Fokus", "Hasil / status sekarang", "Kejadian itu sendiri"],
+        ["Contoh", "I have finished the report.", "I finished the report at 3 PM."]
+      ]
+    },
+    {
+      "type": "common_mistake",
+      "title": "Kesalahan Umum",
+      "text": "❌ 'I have seen him yesterday.' — 'yesterday' menandakan waktu lampau spesifik, jadi harus 'I saw him yesterday.' Present perfect tidak boleh dipakai dengan penanda waktu lampau yang spesifik."
+    },
+    {
+      "type": "note",
+      "text": "Tip cepat: jika Anda bisa menjawab pertanyaan 'Kapan?' dengan waktu spesifik di masa lalu, gunakan past simple."
+    }
+  ],
+  "learning_methods": ["visual", "reading", "interactive", "game"],
+  "assessment_ref": "/content/b1/grammar/present-perfect-vs-past-simple/questions.json",
+  "mastery_config": {
+    "threshold": 0.85,
+    "required_attempts": 3,
+    "retention_days": 7
+  },
+  "is_pre_assessable": false
+}

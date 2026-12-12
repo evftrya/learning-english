@@ -1,0 +1,44 @@
+{
+  "version": "2026-12-12",
+  "lessons": [
+    {
+      "id": "a1-grammar-to-be",
+      "level": "A1",
+      "domain": "grammar",
+      "topic": "To Be",
+      "title": "To Be: am / is / are",
+      "prerequisites": [],
+      "is_pre_assessable": true,
+      "path": "/content/a1/grammar/to-be/lesson.json"
+    },
+    {
+      "id": "b1-grammar-tenses-present-perfect-vs-past-simple",
+      "level": "B1",
+      "domain": "grammar",
+      "topic": "Present Perfect vs Past Simple",
+      "title": "Present Perfect vs Past Simple",
+      "prerequisites": [],
+      "is_pre_assessable": false,
+      "path": "/content/b1/grammar/present-perfect-vs-past-simple/lesson.json"
+    },
+    {
+      "id": "pre-a1-alphabet",
+      "level": "Pre-A1",
+      "domain": "vocabulary",
+      "topic": "Alphabet",
+      "title": "Alphabet & Letter Names",
+      "prerequisites": [],
+      "is_pre_assessable": true,
+      "path": "/content/pre-a1/alphabet/lesson.json"
+    }
+  ],
+  "prerequisite_for": {},
+  "levels": [
+    "A1",
+    "B1",
+    "Pre-A1"
+  ],
+  "pre_a1_lessons": [
+    "pre-a1-alphabet"
+  ]
+}
