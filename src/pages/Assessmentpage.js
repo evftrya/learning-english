@@ -2,6 +2,8 @@ import { el, clear } from '../utils/dom.js';
 import { saveAssessmentResult, getLatestAssessment } from '../storage/repository.js';
 import { classifyAssessment } from '../adaptive-engine/cefr-classifier.js';
 
+//asjkdh
+
 // Simple built-in assessment bank (per domain, 6 questions each)
 const ASSESSMENT_BANK = {
   grammar: [
