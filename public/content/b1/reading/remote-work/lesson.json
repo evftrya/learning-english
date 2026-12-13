@@ -1,0 +1,26 @@
+{
+  "id": "b1-reading-remote-work",
+  "level": "B1",
+  "domain": "reading",
+  "category": "Workplace Trends",
+  "topic": "Remote Work",
+  "subtopic": "Comprehension & inference",
+  "title": "The Rise of Remote Work",
+  "learning_objectives": [
+    "Mengidentifikasi ide pokok dan detail pendukung dalam teks 300 kata.",
+    "Membedakan fakta yang tertulis eksplisit vs yang harus disimpulkan.",
+    "Memahami makna kata dalam konteks (cohesion, reimagined)."
+  ],
+  "prerequisites": [],
+  "estimated_minutes": 15,
+  "difficulty": "medium",
+  "tags": ["b1", "reading", "workplace"],
+  "content_blocks": [
+    { "type": "explanation", "title": "Cara Membaca Efektif", "text": "Untuk soal comprehension, jangan baca kata per kata. Baca judul → cari ide pokok tiap paragraf → baru jawab pertanyaan. Tandai kata penghubung (however, yet, still, instead) — sering menjadi kunci jawaban inference." },
+    { "type": "note", "text": "Soal mencakup: main idea, detail, inference, vocabulary in context, dan attitude penulis." }
+  ],
+  "learning_methods": ["visual", "reading"],
+  "assessment_ref": "/content/b1/reading/remote-work/questions.json",
+  "mastery_config": { "threshold": 0.85, "required_attempts": 3, "retention_days": 7 },
+  "is_pre_assessable": true
+}

@@ -1,0 +1,27 @@
+{
+  "id": "b2-writing-argumentative-essay",
+  "level": "B2",
+  "domain": "writing",
+  "category": "Academic Writing",
+  "topic": "Argumentative Essay",
+  "subtopic": "Structure, counterargument, rebuttal",
+  "title": "Argumentative Essay Structure",
+  "learning_objectives": [
+    "Menyusun thesis statement yang spesifik dan argumen-able.",
+    "Membangun counterargument + rebuttal yang koheren.",
+    "Menggunakan transition signals yang tepat untuk mengalirkan argumen."
+  ],
+  "prerequisites": [],
+  "estimated_minutes": 20,
+  "difficulty": "hard",
+  "tags": ["b2", "writing", "essay", "academic"],
+  "content_blocks": [
+    { "type": "explanation", "title": "Anatomi Argumentative Essay", "text": "Essay argumentatif yang kuat: (1) THESIS yang jelas di akhir introduction - bukan fakta, tapi klaim yang bisa diperdebatkan; (2) 2-3 BODY PARAGRAPHS, masing-masing satu argumen + bukti; (3) COUNTERARGUMENT - akui pandangan lawan; (4) REBUTTAL - bantah dengan bukti/logika; (5) CONCLUSION - restate thesis dalam kata berbeda + implikasi." },
+    { "type": "example", "title": "Thesis Kuat vs Lemah", "items": ["LEMAH: 'Remote work is good.' (terlalu umum)", "LEMAH: 'Many people work from home.' (fakta, bukan argumen)", "KUAT: 'Remote work should be a standard option because it increases productivity, reduces commute-related stress, and broadens access to global talent.'"] },
+    { "type": "common_mistake", "title": "Kesalahan Umum B2", "text": "SALAH: 'Despite of the evidence, ...' BENAR: 'Despite the evidence, ...'. SALAH: 'The government should to invest' BENAR: 'The government should invest'." }
+  ],
+  "learning_methods": ["visual", "reading", "interactive"],
+  "assessment_ref": "/content/b2/writing/argumentative-essay/questions.json",
+  "mastery_config": { "threshold": 0.85, "required_attempts": 3, "retention_days": 7 },
+  "is_pre_assessable": true
+}

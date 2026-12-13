@@ -1,0 +1,26 @@
+{
+  "id": "b2-listening-urban-farming",
+  "level": "B2",
+  "domain": "listening",
+  "category": "Academic & Professional",
+  "topic": "Urban Farming",
+  "subtopic": "Podcast comprehension & speaker stance",
+  "title": "Podcast: The Future of Urban Farming",
+  "learning_objectives": [
+    "Mengikuti argumen kompleks dengan kontra-argumen dalam format interview.",
+    "Membedakan posisi speaker vs posisi umum yang dikritik.",
+    "Memahami nuansa (diversified, pragmatic, silver bullet) dalam konteks diskusi."
+  ],
+  "prerequisites": [],
+  "estimated_minutes": 18,
+  "difficulty": "hard",
+  "tags": ["b2", "listening", "podcast", "sustainability"],
+  "content_blocks": [
+    { "type": "explanation", "title": "Cara Berlatih", "text": "Podcast ini berisi interview dengan expert. Fokus pada (1) pertanyaan host → sinyal topik baru, (2) jawaban expert → detail + opini, (3) frasa hedging ('it depends', 'to be honest', 'I would argue') → penanda posisi yang nuanced. Soal B2 menguji pemahaman posisi speaker, bukan hafal fakta." },
+    { "type": "note", "text": "Transcript ditampilkan (belum ada audio). Setelah familiar, coba tutup transcript dan jawab ulang." }
+  ],
+  "learning_methods": ["auditory", "reading"],
+  "assessment_ref": "/content/b2/listening/urban-farming/questions.json",
+  "mastery_config": { "threshold": 0.85, "required_attempts": 3, "retention_days": 7 },
+  "is_pre_assessable": true
+}

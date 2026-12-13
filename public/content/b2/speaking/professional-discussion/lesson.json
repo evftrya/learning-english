@@ -1,0 +1,26 @@
+{
+  "id": "b2-speaking-professional-discussion",
+  "level": "B2",
+  "domain": "speaking",
+  "category": "Professional Speaking",
+  "topic": "Professional Discussion",
+  "subtopic": "Presentations, negotiations, debates",
+  "title": "Professional Discussion & Presentation",
+  "learning_objectives": [
+    "Menyampaikan argumen kompleks dengan struktur jelas dalam 60-90 detik.",
+    "Menggunakan hedging language (it could be argued, to some extent) untuk nuansa.",
+    "Bernegosiasi dan menolak dengan sopan tanpa konfrontatif."
+  ],
+  "prerequisites": [],
+  "estimated_minutes": 20,
+  "difficulty": "hard",
+  "tags": ["b2", "speaking", "professional", "presentation"],
+  "content_blocks": [
+    { "type": "explanation", "title": "B2 Speaking - Bedanya dengan B1", "text": "Di B2, yang dinilai bukan hanya akurasi tapi PRECISION dan NUANCE. Frasa kunci: (1) Hedging - 'It could be argued that', 'to some extent', 'arguably'; (2) Softening disagreement - 'I see your point, however...'; (3) Structuring - 'There are two main reasons'. Hindari kata absolut (always, never, everyone)." },
+    { "type": "note", "text": "Semua soal self-assessed. Rekam, dengarkan ulang, bandingkan dengan model + rubric. Target: 60-90 detik per respons." }
+  ],
+  "learning_methods": ["auditory", "interactive"],
+  "assessment_ref": "/content/b2/speaking/professional-discussion/questions.json",
+  "mastery_config": { "threshold": 0.80, "required_attempts": 3, "retention_days": 7 },
+  "is_pre_assessable": true
+}

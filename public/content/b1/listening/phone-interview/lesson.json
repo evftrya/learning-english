@@ -1,0 +1,26 @@
+{
+  "id": "b1-listening-phone-interview",
+  "level": "B1",
+  "domain": "listening",
+  "category": "Workplace Conversations",
+  "topic": "Job Interview Phone Call",
+  "subtopic": "Listening comprehension from transcript",
+  "title": "Phone Interview: Marketing Coordinator",
+  "learning_objectives": [
+    "Mengidentifikasi informasi spesifik (waktu, gaji, lokasi) dari percakapan.",
+    "Memahami alasan dan opini pembicara, bukan hanya fakta.",
+    "Menangkap maksud implisit dari konteks wawancara kerja."
+  ],
+  "prerequisites": [],
+  "estimated_minutes": 12,
+  "difficulty": "medium",
+  "tags": ["b1", "listening", "job-interview"],
+  "content_blocks": [
+    { "type": "explanation", "title": "Cara Berlatih", "text": "Di versi ini, transcript ditampilkan (belum ada audio). Bacalah sekali, lalu tutup dan jawab soal tanpa melihat. Fokus pada: siapa berbicara, topik apa, angka/tanggal apa, dan alasan apa yang disebutkan. Latihan ini melatih 'active listening' — kemampuan menangkap informasi saat mendengar." },
+    { "type": "note", "text": "Soal mencakup detail (angka, waktu, nama), inference (mengapa kandidat resign), dan vocabulary in context." }
+  ],
+  "learning_methods": ["auditory", "reading"],
+  "assessment_ref": "/content/b1/listening/phone-interview/questions.json",
+  "mastery_config": { "threshold": 0.85, "required_attempts": 3, "retention_days": 7 },
+  "is_pre_assessable": true
+}

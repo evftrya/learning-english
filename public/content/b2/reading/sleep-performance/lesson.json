@@ -1,0 +1,26 @@
+{
+  "id": "b2-reading-sleep-performance",
+  "level": "B2",
+  "domain": "reading",
+  "category": "Science & Health",
+  "topic": "Sleep & Cognitive Performance",
+  "subtopic": "Academic reading comprehension",
+  "title": "The Science of Sleep and Productivity",
+  "learning_objectives": [
+    "Memahami struktur argumen akademik (klaim → bukti → implikasi).",
+    "Mengidentifikasi referensi kata (this phenomenon, such initiatives) dalam teks padat.",
+    "Membedakan author's stance vs scientific fact yang dilaporkan."
+  ],
+  "prerequisites": [],
+  "estimated_minutes": 18,
+  "difficulty": "hard",
+  "tags": ["b2", "reading", "academic", "science"],
+  "content_blocks": [
+    { "type": "explanation", "title": "Academic Reading Strategy", "text": "Di B2, teks lebih panjang dan padat. Strategi: (1) baca judul → prediksi, (2) baca kalimat pertama tiap paragraf → bangun argumen, (3) tandai referensi kata (this, such, these) — soal sering menanyakan 'what does THIS refer to?', (4) pisahkan opini penulis (argue, suggest, challenge) dari fakta studi (demonstrated, found, showed)." },
+    { "type": "note", "text": "Soal mencakup detail, vocabulary, reference, dan author's stance — semua typical IELTS/TOEFL Reading." }
+  ],
+  "learning_methods": ["visual", "reading"],
+  "assessment_ref": "/content/b2/reading/sleep-performance/questions.json",
+  "mastery_config": { "threshold": 0.85, "required_attempts": 3, "retention_days": 7 },
+  "is_pre_assessable": true
+}

@@ -1,0 +1,26 @@
+{
+  "id": "b1-speaking-daily-conversation",
+  "level": "B1",
+  "domain": "speaking",
+  "category": "Everyday Speaking",
+  "topic": "Daily Conversation",
+  "subtopic": "Fluency & self-expression",
+  "title": "Daily Conversation Practice",
+  "learning_objectives": [
+    "Berbicara tentang topik sehari-hari dengan lancar selama 30-60 detik.",
+    "Menggunakan filler alami (well, actually, you know) tanpa berlebihan.",
+    "Menyusun opini + alasan + contoh dalam satu respons."
+  ],
+  "prerequisites": [],
+  "estimated_minutes": 15,
+  "difficulty": "medium",
+  "tags": ["b1", "speaking", "fluency"],
+  "content_blocks": [
+    { "type": "explanation", "title": "Tips Speaking B1", "text": "Jangan takut salah - fokus pada FLUENCY dulu, akurasi nanti. Struktur respons yang baik: (1) Jawaban singkat (Yes/No/It depends), (2) Alasan, (3) Contoh/detail. Gunakan filler alami (well, actually, I mean) tapi jangan berlebihan." },
+    { "type": "note", "text": "Semua soal self-assessed. Setelah rekam, dengarkan ulang dan bandingkan dengan model answer + checklist." }
+  ],
+  "learning_methods": ["auditory", "interactive"],
+  "assessment_ref": "/content/b1/speaking/daily-conversation/questions.json",
+  "mastery_config": { "threshold": 0.80, "required_attempts": 3, "retention_days": 7 },
+  "is_pre_assessable": true
+}

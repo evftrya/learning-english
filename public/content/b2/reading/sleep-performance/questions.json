@@ -1,0 +1,96 @@
+{
+  "lesson_id": "b2-reading-sleep-performance",
+  "passage_text": "For decades, researchers have known that sleep is essential to cognitive function. Recent studies, however, have begun to uncover precisely how sleep consolidates memory and prepares the brain for the challenges of the following day. This body of work has significant implications for professionals in high-stakes environments, where cognitive performance can determine safety, financial outcomes, or even lives.\n\nA landmark study conducted in 2021 by researchers at a leading neuroscience institute demonstrated that sleep-deprived participants were 40% more likely to make errors in decision-making tasks compared to well-rested subjects. More surprisingly, the deficit was not merely quantitative; the quality of decisions also deteriorated. Sleep-deprived participants were more likely to choose quick, immediately rewarding options, even when long-term outcomes would have favored a different choice. This pattern suggests that sleep deprivation impairs the brain's capacity for long-term planning, not merely its capacity for sustained attention.\n\nThe mechanism appears to be linked to the brain's glymphatic system, which clears metabolic waste products during deep sleep. When sleep is curtailed, toxic proteins accumulate, potentially degrading neural pathways crucial for decision-making and memory retrieval. Interestingly, naps of 20 to 30 minutes appear to provide partial cognitive benefits, though they cannot substitute for a full night's sleep. Longer naps of 60 to 90 minutes may actually worsen morning alertness due to sleep inertia.\n\nThese findings challenge the longstanding cultural glorification of 'hustle culture' and the notion that sleep is a luxury rather than a biological necessity. Organizations that encourage longer work hours at the expense of sleep may, paradoxically, be sabotaging the very productivity they seek. Some forward-thinking companies have begun to pilot 'sleep hygiene' programs, offering employees flexible start times and education on sleep quality. Whether such initiatives will spread remains to be seen, but the science is unambiguous: sleep is not optional for peak performance.",
+  "questions": [
+    { "id": "q1", "type": "multiple_choice", "method": "reading", "difficulty": "medium",
+      "prompt": "What is the main argument of the passage?",
+      "options": [
+        "Sleep is essential for cognitive performance, and this has serious implications for workplace practices.",
+        "Sleep deprivation is only a problem for high-stakes jobs.",
+        "Naps can fully replace a good night's sleep.",
+        "Hustle culture is a positive force in modern business."
+      ],
+      "correct_answer": "Sleep is essential for cognitive performance, and this has serious implications for workplace practices.",
+      "explanation": "Argumen ini konsisten dari paragraf 1 (implications for professionals) hingga paragraf 4 (challenging hustle culture). B salah karena teks bilang 'can determine safety, financial outcomes, or even lives' — impact-nya lebih luas. C salah ('cannot substitute'). D salah (dikritik sebagai hustle culture)." },
+    { "id": "q2", "type": "multiple_choice", "method": "reading", "difficulty": "medium",
+      "prompt": "According to the 2021 study, sleep-deprived participants were:",
+      "options": [
+        "40% more likely to make errors in decision-making.",
+        "50% slower at solving puzzles.",
+        "2x more likely to fall asleep at work.",
+        "Equally capable of making decisions as well-rested subjects."
+      ],
+      "correct_answer": "40% more likely to make errors in decision-making.",
+      "explanation": "Teks eksplisit: '40% more likely to make errors in decision-making tasks'. Angka spesifik ini adalah detail penting yang harus dibaca teliti. Opsi D berlawanan langsung dengan argumen teks." },
+    { "id": "q3", "type": "multiple_choice", "method": "reading", "difficulty": "hard",
+      "prompt": "The 'quality of decisions' in sleep-deprived people deteriorated in what way?",
+      "options": [
+        "They preferred quick, immediately rewarding options.",
+        "They were more creative and risk-taking.",
+        "They made fewer decisions overall.",
+        "They refused to make any decision."
+      ],
+      "correct_answer": "They preferred quick, immediately rewarding options.",
+      "explanation": "Paragraf 2 eksplisit: 'more likely to choose quick, immediately rewarding options'. Distractor 'creative and risk-taking' menjebak karena kedengarannya positif, tapi teks menekankan ini sebagai DEFISIT (mengorbankan hasil jangka panjang)." },
+    { "id": "q4", "type": "multiple_choice", "method": "reading", "difficulty": "hard",
+      "prompt": "What does the glymphatic system do, according to the passage?",
+      "options": [
+        "It clears metabolic waste products during deep sleep.",
+        "It produces toxic proteins that improve memory.",
+        "It schedules naps automatically.",
+        "It controls sustained attention during the day."
+      ],
+      "correct_answer": "It clears metabolic waste products during deep sleep.",
+      "explanation": "Definisi eksplisit di paragraf 3: 'clears metabolic waste products during deep sleep'. Distractor B ('produces toxic proteins') adalah kebalikan dari teks — protein itu ACCUMULATE saat sleep kurang, bukan diproduksi oleh sistem ini." },
+    { "id": "q5", "type": "multiple_choice", "method": "reading", "difficulty": "hard",
+      "prompt": "Which statement about naps is supported by the passage?",
+      "options": [
+        "Naps of 20–30 minutes provide partial benefits but cannot replace a full night's sleep.",
+        "Long naps of 60–90 minutes are the most effective.",
+        "Naps have no measurable cognitive benefit.",
+        "Naps are superior to a full night's sleep."
+      ],
+      "correct_answer": "Naps of 20–30 minutes provide partial benefits but cannot replace a full night's sleep.",
+      "explanation": "Teks eksplisit: 'naps of 20 to 30 minutes appear to provide partial cognitive benefits, though they cannot substitute for a full night's sleep'. B salah ('may actually worsen morning alertness'). C salah (ada partial benefits). D salah (cannot substitute)." },
+    { "id": "q6", "type": "multiple_choice", "method": "reading", "difficulty": "hard",
+      "prompt": "The word 'consolidates' in paragraph 1 is closest in meaning to:",
+      "options": ["strengthens and stabilizes", "deletes or removes", "transfers quickly", "increases in quantity"],
+      "correct_answer": "strengthens and stabilizes",
+      "explanation": "Consolidate memory = memperkuat/memantapkan memori. Ini istilah teknis neuroscience. 'Deletes' adalah kebalikan (yang terjadi saat sleep deprivation). 'Increases in quantity' salah karena consolidation tentang kualitas/stabilitas, bukan kuantitas." },
+    { "id": "q7", "type": "multiple_choice", "method": "reading", "difficulty": "hard",
+      "prompt": "In the final paragraph, what does 'such initiatives' refer to?",
+      "options": [
+        "Pilot 'sleep hygiene' programs by some companies.",
+        "Scientific studies on sleep deprivation.",
+        "Government policies about work hours.",
+        "Personal habits of employees."
+      ],
+      "correct_answer": "Pilot 'sleep hygiene' programs by some companies.",
+      "explanation": "Ini soal reference. Kalimat sebelumnya: 'Some forward-thinking companies have begun to pilot sleep hygiene programs, offering employees flexible start times and education on sleep quality. Whether such initiatives will spread...'. 'Such initiatives' = inisiatif 'sleep hygiene' programs. Distractor lain tidak disebutkan di kalimat sebelumnya." },
+    { "id": "q8", "type": "multiple_choice", "method": "reading", "difficulty": "hard",
+      "prompt": "What is the author's attitude toward 'hustle culture'?",
+      "options": [
+        "Critical — it may undermine the productivity it seeks.",
+        "Supportive — it drives success in high-stakes environments.",
+        "Neutral — the author presents both sides equally.",
+        "Indifferent — the author avoids taking a stance."
+      ],
+      "correct_answer": "Critical — it may undermine the productivity it seeks.",
+      "explanation": "Kata kunci: 'challenge the longstanding cultural glorification of hustle culture' + 'paradoxically, be sabotaging the very productivity they seek'. Ini kritik eksplisit. C & D salah karena penulis jelas berpihak. B salah karena berlawanan." },
+    { "id": "q9", "type": "sentence_arrangement", "method": "game", "difficulty": "hard",
+      "prompt": "Susun kata menjadi kalimat yang sesuai argumen penulis:",
+      "options": ["is", "not", "Sleep", "for", "optional", "peak", "performance"],
+      "correct_answer": "Sleep is not optional for peak performance",
+      "explanation": "Kalimat penutup paragraf terakhir. Struktur: Subject + be + not + adjective + for + noun. Kalau Anda susun 'Sleep not is optional...' salah grammar. 'Peak performance' = performa puncak, frasa baku." },
+    { "id": "q10", "type": "multiple_choice", "method": "reading", "difficulty": "hard",
+      "prompt": "What can be inferred about companies that encourage longer work hours at the expense of sleep?",
+      "options": [
+        "They may be harming their own productivity goals.",
+        "They are more profitable than companies that don't.",
+        "They are supported by scientific evidence.",
+        "They have higher employee satisfaction."
+      ],
+      "correct_answer": "They may be harming their own productivity goals.",
+      "explanation": "Ini inference test. Teks bilang 'paradoxically, be sabotaging the very productivity they seek' — kalimat ini adalah inference yang di-encode jadi pernyataan, jadi kita harus mengenali bahwa 'sabotaging productivity' = 'harming their own goals'. Opsi lain tidak didukung teks." }
+  ]
+}

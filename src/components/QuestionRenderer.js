@@ -1,4 +1,12 @@
 import { el } from '../utils/dom.js';
+function shuffle(arr) {
+  const a = [...arr];
+  for (let i = a.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [a[i], a[j]] = [a[j], a[i]];
+  }
+  return a;
+}
 export function renderQuestion(question, onAnswer) {
   const wrap = el('div', { class: 'card' });
   wrap.appendChild(el('div', { class: 'text-sm muted mb-2' },
@@ -8,7 +16,7 @@ export function renderQuestion(question, onAnswer) {
   if (question.type === 'multiple_choice' || question.type === 'error_correction') {
     let selected = null;
     const list = el('div', { class: 'choice-list' });
-    for (const opt of question.options || []) {
+    for (const opt of shuffle(question.options || [])) {
       const btn = el('button', { class: 'choice', type: 'button' }, opt);
       btn.addEventListener('click', () => {
         selected = opt;
@@ -28,15 +36,12 @@ export function renderQuestion(question, onAnswer) {
   } else if (question.type === 'sentence_arrangement') {
     const words = [...(question.options || (question.correct_answer || '').split(' '))];
     const shuffled = words.map((w, i) => ({ w, i })).sort(() => Math.random() - 0.5);
-    const selected = []; // [{ w, poolIdx }]
+    const selected = [];
     const used = new Set();
     const box = el('div', { class: 'arrange-box' });
     function paintBox() {
-      if (selected.length === 0) {
-        box.innerHTML = '<span class="placeholder">Klik kata di bawah untuk menyusun...</span>';
-      } else {
-        box.textContent = selected.map(s => s.w).join(' ');
-      }
+      if (selected.length === 0) box.innerHTML = '<span class="placeholder">Klik kata di bawah untuk menyusun...</span>';
+      else box.textContent = selected.map(s => s.w).join(' ');
     }
     paintBox();
     const pool = el('div', { class: 'arrange-pool' });

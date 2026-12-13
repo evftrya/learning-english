@@ -1,0 +1,76 @@
+{
+  "lesson_id": "b1-reading-remote-work",
+  "passage_text": "Before 2020, only about 5% of the full-time workforce in most developed countries worked from home. Today, that number has risen to nearly 30% in many industries, and it shows no sign of returning to its previous level. Remote work, once seen as a special privilege for a lucky few, has become a mainstream expectation.\n\nThe shift has not been entirely smooth. Many companies report that productivity has remained stable or even improved, but managers often struggle to maintain team cohesion. Employees save time and money on commuting, yet some admit to feeling isolated after months of working alone. A common compromise is the hybrid model: three days in the office and two at home. This arrangement attempts to balance the flexibility of remote work with the social and collaborative benefits of face-to-face interaction.\n\nNot all jobs can be done remotely, of course. Healthcare, manufacturing, hospitality, and retail require physical presence. Critics point out that remote work benefits mostly white-collar professionals, widening the gap between them and front-line workers. Still, for many office-based industries, the office is unlikely to disappear entirely; instead, it is being reimagined as a place for collaboration and training rather than solitary focus work.\n\nFor job seekers, this shift means that digital communication skills are now as important as technical qualifications. Candidates who can demonstrate effective online collaboration are increasingly preferred.",
+  "questions": [
+    { "id": "q1", "type": "multiple_choice", "method": "reading", "difficulty": "easy",
+      "prompt": "What is the main idea of the passage?",
+      "options": [
+        "Remote work has become widespread and is reshaping how companies operate.",
+        "Most companies are forcing employees to return to the office.",
+        "Remote work is less productive than office work.",
+        "All jobs can now be done remotely."
+      ],
+      "correct_answer": "Remote work has become widespread and is reshaping how companies operate.",
+      "explanation": "Paragraf 1 & 3 keduanya menekankan 'widespread' dan 'reshaping' (office 'being reimagined'). Opsi B & C salah (berlawanan dengan teks). Opsi D salah karena paragraf 3 jelas bilang 'not all jobs'." },
+    { "id": "q2", "type": "multiple_choice", "method": "reading", "difficulty": "medium",
+      "prompt": "According to the passage, what percentage of the workforce currently works from home?",
+      "options": ["About 5%", "About 15%", "Nearly 30%", "Over 50%"],
+      "correct_answer": "Nearly 30%",
+      "explanation": "Teks eksplisit: 'that number has risen to nearly 30%'. '5%' adalah angka SEBELUM 2020 — distractor klasik untuk yang baca cepat." },
+    { "id": "q3", "type": "multiple_choice", "method": "reading", "difficulty": "medium",
+      "prompt": "The word 'cohesion' in paragraph 2 is closest in meaning to:",
+      "options": ["unity and connection", "productivity", "independence", "profitability"],
+      "correct_answer": "unity and connection",
+      "explanation": "Cohesion = kekompakan/keutuhan. Konteks: 'struggle to maintain team cohesion' — masalahnya adalah tim jadi kurang kompak saat WFH. 'Independence' menjebak karena related ke remote work, tapi berlawanan makna." },
+    { "id": "q4", "type": "multiple_choice", "method": "reading", "difficulty": "medium",
+      "prompt": "Which industries are mentioned as unable to fully adopt remote work?",
+      "options": [
+        "Healthcare, manufacturing, hospitality, and retail.",
+        "Technology, finance, and consulting.",
+        "Education, law, and marketing.",
+        "All industries can be remote."
+      ],
+      "correct_answer": "Healthcare, manufacturing, hospitality, and retail.",
+      "explanation": "Teks paragraf 3 eksplisit menyebut 4 industri tersebut karena 'require physical presence'. Distractor lain tidak disebutkan." },
+    { "id": "q5", "type": "multiple_choice", "method": "reading", "difficulty": "hard",
+      "prompt": "Based on the passage, what is the author's view of the office in the future?",
+      "options": [
+        "It will disappear completely.",
+        "It will remain but serve a different purpose.",
+        "It will return to pre-2020 conditions.",
+        "It will become larger and more centralized."
+      ],
+      "correct_answer": "It will remain but serve a different purpose.",
+      "explanation": "Kunci: 'being reimagined as a place for collaboration and training rather than solitary focus work' → tetap ada, tapi fungsi berubah. Opsi A ('disappear completely') salah karena ada 'unlikely to disappear entirely'. Ini inference test." },
+    { "id": "q6", "type": "multiple_choice", "method": "reading", "difficulty": "hard",
+      "prompt": "The word 'reimagined' in paragraph 3 is closest in meaning to:",
+      "options": ["redesigned with a new purpose", "demolished and rebuilt", "enlarged significantly", "returned to original form"],
+      "correct_answer": "redesigned with a new purpose",
+      "explanation": "Reimagined = dibayangkan ulang = didesain dengan fungsi baru. Konteksnya bukan renovasi fisik, tapi perubahan konsep. 'Demolished and rebuilt' menjebak karena kedengarannya dramatis, tapi artinya fisikal." },
+    { "id": "q7", "type": "multiple_choice", "method": "reading", "difficulty": "hard",
+      "prompt": "What can be inferred about the gap between white-collar and front-line workers?",
+      "options": [
+        "It has widened because remote work benefits mainly professionals.",
+        "It has closed because all workers can work from home now.",
+        "It is the same as before 2020.",
+        "It only affects healthcare workers."
+      ],
+      "correct_answer": "It has widened because remote work benefits mainly professionals.",
+      "explanation": "Kalimat kunci: 'Critics point out that remote work benefits mostly white-collar professionals, widening the gap'. Ini inference karena harus menyimpulkan dari kritik. B salah karena bertentangan dengan 'not all jobs'." },
+    { "id": "q8", "type": "multiple_choice", "method": "reading", "difficulty": "medium",
+      "prompt": "According to the final paragraph, what is now increasingly required from job seekers?",
+      "options": [
+        "Digital communication skills on par with technical qualifications.",
+        "Physical presence in the office every day.",
+        "Only technical qualifications.",
+        "Fluency in multiple languages."
+      ],
+      "correct_answer": "Digital communication skills on par with technical qualifications.",
+      "explanation": "Paragraf terakhir eksplisit: 'digital communication skills are now as important as technical qualifications'. 'Only technical qualifications' salah karena berlawanan langsung." },
+    { "id": "q9", "type": "sentence_arrangement", "method": "game", "difficulty": "hard",
+      "prompt": "Susun kata menjadi kalimat yang sesuai dengan passage:",
+      "options": ["reimagined", "The", "is", "as", "office", "a", "place", "collaboration", "for"],
+      "correct_answer": "The office is reimagined as a place for collaboration",
+      "explanation": "Passive voice present tense: 'is reimagined as'. Urutan Subject + be + V3 + as + Object. Kalau Anda susun 'The office reimagined...' (tanpa 'is'), itu grammatically salah." }
+  ]
+}

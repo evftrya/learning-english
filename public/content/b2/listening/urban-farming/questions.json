@@ -1,0 +1,101 @@
+{
+  "lesson_id": "b2-listening-urban-farming",
+  "transcript_text": "Host: Welcome back to Future Forward. I'\''m joined today by Dr. Elena Vasquez, an urban agriculture researcher. Dr. Vasquez, urban farming has been hyped for years. Is it actually scalable?\n\nVasquez: Great question. The honest answer is: it depends on what you mean by scalable. If you mean producing enough food to feed a city, urban farming alone can'\''t do that. But if you mean supplementing traditional agriculture and reducing food miles, then yes, absolutely. In Singapore, for example, urban farms currently supply about 10% of the city-state'\''s leafy vegetables. That'\''s not trivial for a country that imports over 90% of its food.\n\nHost: So urban farming has real impact, but limited scale.\n\nVasquez: Exactly. And there'\''s another dimension most people overlook. Vertical farms — the big indoor facilities with stacked shelves — use enormous amounts of electricity. Some studies suggest that a head of lettuce grown in a vertical farm can have a carbon footprint up to five times higher than one grown in a field and shipped across the country. This isn'\''t because vertical farming is inherently bad; it'\''s because the electricity often comes from fossil fuels.\n\nHost: So the technology isn'\''t the bottleneck, the energy source is.\n\nVasquez: Precisely. And this is where policy becomes more important than innovation. Cities that invest in renewable energy infrastructure will see far greater benefits from vertical farming than cities that don'\''t. We'\''re seeing this in Denmark, where wind-powered vertical farms are achieving carbon neutrality.\n\nHost: What about community gardens? They don'\''t have the same energy concerns.\n\nVasquez: Right, but they'\''re small. A typical community garden produces maybe a few hundred kilograms of food per year. That'\''s valuable for community cohesion and education, but not for food security. Still, I'\''d argue these initiatives have outsized social value even if their agricultural contribution is minimal.\n\nHost: So the future of urban farming is... diversified?\n\nVasquez: Diversified and pragmatic. Not a silver bullet, but a useful tool in a larger toolkit. The mistake is treating it as either a panacea or a failure.",
+  "questions": [
+    { "id": "q1", "type": "multiple_choice", "method": "auditory", "difficulty": "medium",
+      "prompt": "What is the main topic of the podcast?",
+      "options": [
+        "The realistic role and limitations of urban farming.",
+        "How to start a personal garden at home.",
+        "The superiority of vertical farms over traditional agriculture.",
+        "Why Singapore imports most of its food."
+      ],
+      "correct_answer": "The realistic role and limitations of urban farming.",
+      "explanation": "Seluruh diskusi menekankan nuansa: 'it depends', 'not a silver bullet', 'diversified and pragmatic'. Opsi C salah karena Vasquez justru kritik vertical farms (electricity issue). Opsi D hanya satu contoh kecil, bukan topik utama." },
+    { "id": "q2", "type": "multiple_choice", "method": "auditory", "difficulty": "medium",
+      "prompt": "According to Dr. Vasquez, urban farming alone can:",
+      "options": [
+        "supplement traditional agriculture but not fully feed a city.",
+        "fully replace traditional agriculture within a decade.",
+        "only work in Singapore.",
+        "produce more food than traditional farms."
+      ],
+      "correct_answer": "supplement traditional agriculture but not fully feed a city.",
+      "explanation": "Eksplisit: 'urban farming alone can't do that [feed a city]... but if you mean supplementing traditional agriculture... yes, absolutely'. Distractor B & D berlawanan langsung." },
+    { "id": "q3", "type": "multiple_choice", "method": "auditory", "difficulty": "medium",
+      "prompt": "What data does Dr. Vasquez give about Singapore?",
+      "options": [
+        "Urban farms supply about 10% of leafy vegetables, while over 90% of food is imported.",
+        "Singapore produces 50% of its own food.",
+        "Singapore has banned vertical farming.",
+        "Singapore imports only 10% of its food."
+      ],
+      "correct_answer": "Urban farms supply about 10% of leafy vegetables, while over 90% of food is imported.",
+      "explanation": "Dua angka ini adalah kunci. '10% leafy vegetables' + 'imports over 90%'. Ini contoh bagaimana satu negara mengombinasikan urban farming dengan impor. Distractor C & D adalah distorsi angka." },
+    { "id": "q4", "type": "multiple_choice", "method": "auditory", "difficulty": "hard",
+      "prompt": "What is the main problem with vertical farms, according to the podcast?",
+      "options": [
+        "They use enormous amounts of electricity, often from fossil fuels.",
+        "They produce lower-quality vegetables.",
+        "They cannot be built in cities.",
+        "They require too much water."
+      ],
+      "correct_answer": "They use enormous amounts of electricity, often from fossil fuels.",
+      "explanation": "Vasquez eksplisit: 'use enormous amounts of electricity... because the electricity often comes from fossil fuels'. Distractor B salah — kualitas tidak dibahas. C & D tidak disebutkan sama sekali." },
+    { "id": "q5", "type": "multiple_choice", "method": "auditory", "difficulty": "hard",
+      "prompt": "The phrase 'this isn't because vertical farming is inherently bad' suggests that:",
+      "options": [
+        "The problem is the energy source, not the technology itself.",
+        "Vertical farming is fundamentally flawed.",
+        "Vertical farming should be banned.",
+        "The carbon footprint issue is exaggerated."
+      ],
+      "correct_answer": "The problem is the energy source, not the technology itself.",
+      "explanation": "Ini inference dari kalimat negation: 'isn't because X is bad; it's because Y'. Vasquez memisahkan teknologi dari eksekusi. Opsi B & C salah karena berlawanan dengan 'isn't inherently bad'. Opsi D salah karena Vasquez tidak menyangkal masalahnya, hanya menjelaskan penyebabnya." },
+    { "id": "q6", "type": "multiple_choice", "method": "auditory", "difficulty": "medium",
+      "prompt": "What example does Dr. Vasquez give for successful vertical farming?",
+      "options": [
+        "Denmark, where wind-powered vertical farms achieve carbon neutrality.",
+        "Singapore, which bans fossil fuels entirely.",
+        "The US, which leads in vertical farm innovation.",
+        "Japan, which uses nuclear energy for farming."
+      ],
+      "correct_answer": "Denmark, where wind-powered vertical farms achieve carbon neutrality.",
+      "explanation": "Eksplisit: 'this in Denmark, where wind-powered vertical farms are achieving carbon neutrality'. Distractor 'Singapore' adalah contoh yang sudah dipakai untuk topik berbeda — jebakan umum karena listener mudah tertukar dua contoh." },
+    { "id": "q7", "type": "multiple_choice", "method": "auditory", "difficulty": "hard",
+      "prompt": "The word 'outsized' as used in 'these initiatives have outsized social value' means:",
+      "options": [
+        "Disproportionately large relative to their scale.",
+        "Extremely small.",
+        "Equal to their agricultural contribution.",
+        "Difficult to measure."
+      ],
+      "correct_answer": "Disproportionately large relative to their scale.",
+      "explanation": "Outsized = melebihi ukuran seharusnya / tidak proporsional besar. Vasquez bilang community garden kecil secara pertanian tapi nilainya BESAR secara sosial. Distractor 'equal to' salah karena kontradiksi: kontribusi pertanian minimal, tapi nilai sosial besar." },
+    { "id": "q8", "type": "multiple_choice", "method": "auditory", "difficulty": "hard",
+      "prompt": "What does 'these initiatives' in the phrase 'these initiatives have outsized social value' refer to?",
+      "options": [
+        "Community gardens.",
+        "Vertical farms.",
+        "Government food policies.",
+        "Singapore's agricultural program."
+      ],
+      "correct_answer": "Community gardens.",
+      "explanation": "Kalimat sebelumnya: 'A typical community garden produces maybe a few hundred kilograms of food per year. That's valuable for community cohesion and education, but not for food security. Still, I'd argue these initiatives have outsized social value...'. 'These initiatives' merujuk ke community gardens. Ini reference test khas IELTS/TOEFL." },
+    { "id": "q9", "type": "multiple_choice", "method": "auditory", "difficulty": "hard",
+      "prompt": "What is Dr. Vasquez's overall stance on urban farming?",
+      "options": [
+        "Pragmatic: not a silver bullet, but a useful tool in a larger system.",
+        "Enthusiastic: urban farming will solve global food security.",
+        "Dismissive: urban farming is largely ineffective.",
+        "Neutral: she refuses to take a position."
+      ],
+      "correct_answer": "Pragmatic: not a silver bullet, but a useful tool in a larger system.",
+      "explanation": "Penutup eksplisit: 'Diversified and pragmatic. Not a silver bullet, but a useful tool in a larger toolkit'. Distractor B (enthusiastic) dan C (dismissive) adalah dua ekstrem yang dikritik langsung oleh Vasquez: 'The mistake is treating it as either a panacea or a failure'." },
+    { "id": "q10", "type": "sentence_arrangement", "method": "game", "difficulty": "hard",
+      "prompt": "Susun frasa yang menjadi kesimpulan Dr. Vasquez:",
+      "options": ["not", "a", "silver", "bullet", "but", "a", "useful", "tool"],
+      "correct_answer": "not a silver bullet but a useful tool",
+      "explanation": "Struktur contrast: 'not X but Y'. 'Silver bullet' adalah idiom = solusi tunggal ajaib. Vasquez menolak framing itu. Kalau disusun 'a useful tool but not a silver bullet' juga bermakna sama, tapi urutan yang baku dalam teks aslinya adalah 'not X but Y'." }
+  ]
+}

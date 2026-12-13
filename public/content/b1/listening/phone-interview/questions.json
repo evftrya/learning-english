@@ -1,0 +1,66 @@
+{
+  "lesson_id": "b1-listening-phone-interview",
+  "transcript_text": "[Phone rings]\n\nInterviewer: Good morning, thank you for calling. This is Ms. Chen from BrightWave Marketing. Am I speaking with Ryan?\n\nRyan: Yes, good morning Ms. Chen. Thank you for scheduling this call.\n\nInterviewer: Of course. So, you applied for the Marketing Coordinator position, correct?\n\nRyan: Yes, that'\''s right. I saw the job posting on LinkedIn last Tuesday.\n\nInterviewer: Great. Before we begin, let me confirm the details. We'\''ll do a 30-minute phone interview today. If it goes well, we'\''ll invite you for an in-person interview on Thursday at our downtown office on 5th Avenue.\n\nRyan: Sounds good.\n\nInterviewer: Can I ask, why are you leaving your current role?\n\nRyan: I'\''ve been at my current company for three years as a Marketing Assistant. I feel I'\''ve grown a lot, but there'\''s no clear path for promotion, and I'\''m looking for a role with more responsibility.\n\nInterviewer: That makes sense. Now, one thing about this position: it'\''s mostly remote, with one day a week in the office. Is that something that works for you?\n\nRyan: Yes, absolutely. I actually prefer hybrid schedules because they offer flexibility.\n\nInterviewer: Perfect. We'\''ll discuss salary later, but just so you know, the range is between $45,000 and $55,000 depending on experience. Does that align with your expectations?\n\nRyan: Yes, that'\''s within my range.\n\nInterviewer: Excellent. Let'\''s move on to your portfolio...",
+  "questions": [
+    { "id": "q1", "type": "multiple_choice", "method": "auditory", "difficulty": "easy",
+      "prompt": "Who is Ryan speaking with?",
+      "options": ["Ms. Chen from BrightWave Marketing", "The Marketing Coordinator", "A recruiter from LinkedIn", "His current manager"],
+      "correct_answer": "Ms. Chen from BrightWave Marketing",
+      "explanation": "Ms. Chen memperkenalkan diri di awal: 'This is Ms. Chen from BrightWave Marketing'. LinkedIn hanya tempat Ryan melihat lowongan, bukan siapa yang menelepon." },
+    { "id": "q2", "type": "multiple_choice", "method": "auditory", "difficulty": "easy",
+      "prompt": "What position is Ryan applying for?",
+      "options": ["Marketing Coordinator", "Marketing Assistant", "Marketing Manager", "Sales Representative"],
+      "correct_answer": "Marketing Coordinator",
+      "explanation": "Eksplisit: 'you applied for the Marketing Coordinator position'. Distractor 'Marketing Assistant' menjebak karena itu posisi Ryan SAAT INI (bukan yang dilamar)." },
+    { "id": "q3", "type": "multiple_choice", "method": "auditory", "difficulty": "medium",
+      "prompt": "How long will today's phone interview be?",
+      "options": ["15 minutes", "30 minutes", "45 minutes", "1 hour"],
+      "correct_answer": "30 minutes",
+      "explanation": "Ms. Chen: 'We will do a 30-minute phone interview today'. Ini detail angka yang mudah terlewat karena diselipkan di tengah percakapan." },
+    { "id": "q4", "type": "multiple_choice", "method": "auditory", "difficulty": "medium",
+      "prompt": "Where is the in-person interview located?",
+      "options": [
+        "Downtown office on 5th Avenue",
+        "BrightWave headquarters in another city",
+        "LinkedIn office",
+        "Remote via video call"
+      ],
+      "correct_answer": "Downtown office on 5th Avenue",
+      "explanation": "Eksplisit: 'in-person interview on Thursday at our downtown office on 5th Avenue'. Ini gabungan dua info (lokasi + waktu)." },
+    { "id": "q5", "type": "multiple_choice", "method": "auditory", "difficulty": "medium",
+      "prompt": "Why is Ryan leaving his current job?",
+      "options": [
+        "There is no clear path for promotion and he wants more responsibility.",
+        "He was fired from his last position.",
+        "He wants a higher salary only.",
+        "He is relocating to another city."
+      ],
+      "correct_answer": "There is no clear path for promotion and he wants more responsibility.",
+      "explanation": "Ryan eksplisit: 'no clear path for promotion, and I'm looking for a role with more responsibility'. Dua alasan digabung. 'Higher salary only' salah karena Ryan tidak menyebut gaji sebagai alasan resign." },
+    { "id": "q6", "type": "multiple_choice", "method": "auditory", "difficulty": "medium",
+      "prompt": "What is the work arrangement for this position?",
+      "options": [
+        "Mostly remote with one day per week in the office.",
+        "Fully remote with no office attendance.",
+        "Fully in-office five days per week.",
+        "Three days in office, two days remote."
+      ],
+      "correct_answer": "Mostly remote with one day per week in the office.",
+      "explanation": "Eksplisit: 'it's mostly remote, with one day a week in the office'. Distractor D ('three days in office') adalah hybrid model umum — tapi BUKAN yang ditawarkan di sini. Ini kesalahan inference karena asumsi." },
+    { "id": "q7", "type": "multiple_choice", "method": "auditory", "difficulty": "medium",
+      "prompt": "What is the salary range mentioned?",
+      "options": ["$35,000 – $45,000", "$45,000 – $55,000", "$55,000 – $65,000", "$65,000 – $75,000"],
+      "correct_answer": "$45,000 – $55,000",
+      "explanation": "Eksplisit: 'the range is between $45,000 and $55,000'. Ini detail numerik — kesalahan umum adalah tertukar dengan range lain atau salah dengar satu digit." },
+    { "id": "q8", "type": "multiple_choice", "method": "auditory", "difficulty": "hard",
+      "prompt": "Based on the conversation, what can be inferred about Ryan?",
+      "options": [
+        "He has about three years of experience in marketing and is looking to advance.",
+        "He is a fresh graduate with no work experience.",
+        "He has been unemployed for several years.",
+        "He dislikes hybrid work arrangements."
+      ],
+      "correct_answer": "He has about three years of experience in marketing and is looking to advance.",
+      "explanation": "Inference dari 'three years as a Marketing Assistant' + 'looking for a role with more responsibility'. Opsi B & C bertentangan langsung. Opsi D salah karena Ryan bilang 'prefer hybrid schedules'." }
+  ]
+}

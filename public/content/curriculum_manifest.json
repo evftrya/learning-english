@@ -32,6 +32,36 @@
       "path": "/content/b1/grammar/present-perfect-vs-past-simple/lesson.json"
     },
     {
+      "id": "b1-listening-phone-interview",
+      "level": "B1",
+      "domain": "listening",
+      "topic": "Job Interview Phone Call",
+      "title": "Phone Interview: Marketing Coordinator",
+      "prerequisites": [],
+      "is_pre_assessable": true,
+      "path": "/content/b1/listening/phone-interview/lesson.json"
+    },
+    {
+      "id": "b1-reading-remote-work",
+      "level": "B1",
+      "domain": "reading",
+      "topic": "Remote Work",
+      "title": "The Rise of Remote Work",
+      "prerequisites": [],
+      "is_pre_assessable": true,
+      "path": "/content/b1/reading/remote-work/lesson.json"
+    },
+    {
+      "id": "b1-speaking-daily-conversation",
+      "level": "B1",
+      "domain": "speaking",
+      "topic": "Daily Conversation",
+      "title": "Daily Conversation Practice",
+      "prerequisites": [],
+      "is_pre_assessable": true,
+      "path": "/content/b1/speaking/daily-conversation/lesson.json"
+    },
+    {
       "id": "b1-vocabulary-work-career",
       "level": "B1",
       "domain": "vocabulary",
@@ -42,6 +72,46 @@
       "path": "/content/b1/vocabulary/work-career/lesson.json"
     },
     {
+      "id": "b1-writing-emails-messages",
+      "level": "B1",
+      "domain": "writing",
+      "topic": "Emails & Messages",
+      "title": "Professional Emails & Messages",
+      "prerequisites": [],
+      "is_pre_assessable": true,
+      "path": "/content/b1/writing/emails-messages/lesson.json"
+    },
+    {
+      "id": "b2-listening-urban-farming",
+      "level": "B2",
+      "domain": "listening",
+      "topic": "Urban Farming",
+      "title": "Podcast: The Future of Urban Farming",
+      "prerequisites": [],
+      "is_pre_assessable": true,
+      "path": "/content/b2/listening/urban-farming/lesson.json"
+    },
+    {
+      "id": "b2-reading-sleep-performance",
+      "level": "B2",
+      "domain": "reading",
+      "topic": "Sleep & Cognitive Performance",
+      "title": "The Science of Sleep and Productivity",
+      "prerequisites": [],
+      "is_pre_assessable": true,
+      "path": "/content/b2/reading/sleep-performance/lesson.json"
+    },
+    {
+      "id": "b2-speaking-professional-discussion",
+      "level": "B2",
+      "domain": "speaking",
+      "topic": "Professional Discussion",
+      "title": "Professional Discussion & Presentation",
+      "prerequisites": [],
+      "is_pre_assessable": true,
+      "path": "/content/b2/speaking/professional-discussion/lesson.json"
+    },
+    {
       "id": "b2-vocabulary-academic-words",
       "level": "B2",
       "domain": "vocabulary",
@@ -50,6 +120,16 @@
       "prerequisites": [],
       "is_pre_assessable": true,
       "path": "/content/b2/vocabulary/academic-words/lesson.json"
+    },
+    {
+      "id": "b2-writing-argumentative-essay",
+      "level": "B2",
+      "domain": "writing",
+      "topic": "Argumentative Essay",
+      "title": "Argumentative Essay Structure",
+      "prerequisites": [],
+      "is_pre_assessable": true,
+      "path": "/content/b2/writing/argumentative-essay/lesson.json"
     },
     {
       "id": "pre-a1-alphabet",

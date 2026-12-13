@@ -1,0 +1,27 @@
+{
+  "id": "b1-writing-emails-messages",
+  "level": "B1",
+  "domain": "writing",
+  "category": "Professional Communication",
+  "topic": "Emails & Messages",
+  "subtopic": "Formal vs informal writing",
+  "title": "Professional Emails & Messages",
+  "learning_objectives": [
+    "Menulis email formal dengan struktur yang benar (salutation, body, closing).",
+    "Memilih register yang tepat antara formal (Mr./Ms.) dan informal.",
+    "Menghindari kesalahan umum dalam frasa email profesional."
+  ],
+  "prerequisites": [],
+  "estimated_minutes": 18,
+  "difficulty": "medium",
+  "tags": ["b1", "writing", "email", "professional"],
+  "content_blocks": [
+    { "type": "explanation", "title": "Struktur Email Profesional", "text": "Email formal memiliki 5 bagian: (1) Subject line yang jelas, (2) Salutation (Dear Mr./Ms. + last name), (3) Body: pembuka -> tujuan -> penutup, (4) Closing (Best regards / Sincerely), (5) Signature. Untuk email profesional, hindari kontraksi (I'm -> I am), slang, dan emoji." },
+    { "type": "example", "title": "Frasa Kunci", "items": ["Opening: I am writing to inquire about... / Thank you for your email.", "Request: I would like to request... / Could you please...?", "Apology: I sincerely apologize for... / I regret to inform you...", "Closing: I look forward to hearing from you. / Please do not hesitate to contact me."] },
+    { "type": "common_mistake", "title": "Kesalahan Umum", "text": "SALAH: 'I am look forward to hear from you.' BENAR: 'I look forward to hearing from you.' Perhatikan: 'look forward to' + VERB-ing." }
+  ],
+  "learning_methods": ["visual", "reading", "interactive"],
+  "assessment_ref": "/content/b1/writing/emails-messages/questions.json",
+  "mastery_config": { "threshold": 0.85, "required_attempts": 3, "retention_days": 7 },
+  "is_pre_assessable": true
+}
