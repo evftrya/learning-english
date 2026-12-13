@@ -7,14 +7,11 @@ export async function PracticePage(container, { id }) {
   const manifest = await loadManifest();
   const meta = getLessonById(manifest, id);
   if (!meta) { container.innerHTML = '<p>Lesson tidak ditemukan</p>'; return; }
-  // FIX: strip leading slash agar tidak jadi protocol-relative URL (//content/...)
   const base = import.meta.env.BASE_URL || '/';
-  const cleanPath = meta.path
-    .replace(/^\//, '')
-    .replace('lesson.json', 'questions.json');
+  const cleanPath = meta.path.replace(/^\//, '').replace('lesson.json', 'questions.json');
   const res = await fetch(`${base}${cleanPath}`);
   if (!res.ok) {
-    container.innerHTML = '<div class="card"><p>Soal tidak ditemukan.</p><p class="text-sm muted">' + cleanPath + '</p></div>';
+    container.innerHTML = '<div class="card"><p>Soal tidak ditemukan.</p></div>';
     return;
   }
   const bank = await res.json();
@@ -38,20 +35,32 @@ export async function PracticePage(container, { id }) {
     const card = renderQuestion(q, async (answer) => {
       const correct = isCorrect(q, answer);
       state.results.push({ question: q, answer, correct });
-      await saveQuestionAttempt({ lesson_id: id, question_id: q.id, answer, is_correct: correct, method: q.method || 'reading' });
-      showFeedback(q, answer, correct);
+      await saveQuestionAttempt({
+        lesson_id: id, question_id: q.id, answer, is_correct: correct, method: q.method || 'reading'
+      });
+      showPopup(q, answer, correct);
     });
     questionContainer.appendChild(card);
   }
-  function showFeedback(q, answer, correct) {
-    const fb = el('div', { class: 'card', style: `border-left:3px solid ${correct ? 'var(--success)' : 'var(--danger)'}` },
-      el('p', { class: 'mb-2' }, correct ? 'Benar!' : `Salah. Jawaban: ${Array.isArray(q.correct_answer) ? q.correct_answer[0] : q.correct_answer}`),
-      el('p', { class: 'text-sm muted' }, 'Penjelasan: ' + (q.explanation || ''))
+  function showPopup(q, answer, correct) {
+    const isLast = state.idx + 1 >= bank.questions.length;
+    const correctAnswer = Array.isArray(q.correct_answer) ? q.correct_answer[0] : q.correct_answer;
+    const nextBtn = el('button', { class: 'btn btn-block' }, isLast ? 'Lihat Hasil' : 'Lanjut');
+    const overlay = el('div', { class: 'modal-overlay' },
+      el('div', { class: 'modal-card' },
+        el('div', { class: 'modal-icon' }, correct ? '✅' : '❌'),
+        el('h2', { class: 'modal-title' }, correct ? 'Benar!' : 'Salah'),
+        !correct ? el('p', { class: 'modal-answer' }, `Jawaban benar: ${correctAnswer}`) : null,
+        el('p', { class: 'modal-explanation' }, q.explanation || ''),
+        nextBtn
+      )
     );
-    questionContainer.appendChild(fb);
-    const next = el('button', { class: 'btn btn-block mt-4' }, state.idx + 1 < bank.questions.length ? 'Lanjut' : 'Lihat Hasil');
-    next.addEventListener('click', () => { state.idx++; renderNext(); });
-    questionContainer.appendChild(next);
+    nextBtn.addEventListener('click', () => {
+      overlay.remove();
+      state.idx++;
+      renderNext();
+    });
+    document.body.appendChild(overlay);
   }
   async function showResults() {
     clear(questionContainer);
@@ -61,9 +70,11 @@ export async function PracticePage(container, { id }) {
     const accuracy = total ? Math.round((correct / total) * 100) : 0;
     const mastery = await evaluateLessonMastery(id);
     questionContainer.appendChild(el('div', { class: 'card text-center' },
+      el('div', { style: 'font-size:3rem;margin-bottom:8px' }, accuracy >= 85 ? '🎉' : accuracy >= 60 ? '👍' : '💪'),
       el('h2', { class: 'text-xl mb-2' }, `${correct}/${total} benar`),
       el('p', { class: 'muted' }, `Akurasi: ${accuracy}%`),
-      el('p', { class: 'text-sm mt-4', style: `color:${mastery.status === 'Mastered' ? 'var(--success)' : 'var(--warning)'}` }, `Status: ${mastery.status}`)
+      el('p', { class: 'text-sm mt-4', style: `color:${mastery.status === 'Mastered' ? 'var(--success)' : 'var(--warning)'}` },
+        `Status: ${mastery.status}`)
     ));
     questionContainer.appendChild(el('div', { class: 'card' },
       el('div', { class: 'flex-col gap-2' },

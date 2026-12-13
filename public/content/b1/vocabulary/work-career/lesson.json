@@ -1,0 +1,36 @@
+{
+  "id": "b1-vocabulary-work-career",
+  "level": "B1",
+  "domain": "vocabulary",
+  "category": "Professional English",
+  "topic": "Work & Career",
+  "subtopic": "Confusable words in workplace English",
+  "title": "Work & Career Vocabulary",
+  "learning_objectives": [
+    "Membedakan pasangan kata yang sering tertukar di dunia kerja (affect/effect, borrow/lend, apply for/apply to).",
+    "Menggunakan kolokasi verb-noun yang tepat (make a decision, do a task).",
+    "Memilih kata dengan register/arti yang sesuai untuk konteks profesional."
+  ],
+  "prerequisites": [],
+  "estimated_minutes": 15,
+  "difficulty": "medium",
+  "tags": ["b1", "vocabulary", "business", "career"],
+  "content_blocks": [
+    { "type": "explanation", "title": "Kenapa Confusable Words Berbahaya", "text": "Di level B1, kosakata Anda sudah cukup banyak. Yang membuat tulisan terasa 'tidak native' bukan kata yang tidak tahu, tapi kata yang mirip — sering salah pilih. Contoh: 'economic' vs 'economical', 'sensible' vs 'sensitive', 'affect' vs 'effect'. Di dunia kerja, satu kata salah bisa mengubah arti keseluruhan email." },
+    { "type": "table", "headers": ["Kata", "Arti", "Contoh"], "rows": [
+      ["affect (verb)", "memengaruhi", "The new policy will affect all employees."],
+      ["effect (noun)", "efek/dampak", "The effect was immediate."],
+      ["borrow (verb)", "meminjam (dari orang)", "Can I borrow your stapler?"],
+      ["lend (verb)", "meminjamkan (ke orang)", "Can you lend me your stapler?"],
+      ["apply for (a job)", "melamar posisi", "I applied for the manager role."],
+      ["apply to (a company)", "mengajukan ke institusi", "I applied to Google."],
+      ["sensible", "masuk akal/bijaksana", "That's a sensible plan."],
+      ["sensitive", "peka/sensitif", "She's sensitive to criticism."]
+    ]},
+    { "type": "common_mistake", "title": "Kesalahan Klasik B1", "text": "❌ 'Can you borrow me your pen?' → ✅ 'Can you lend me your pen?' Ini kesalahan #1 di antara learner Indonesia. Aturannya: BORROW = ambil dari orang lain (you take). LEND = beri ke orang lain (you give). Subjek yang BORROW menerima; subjek yang LEND memberi." }
+  ],
+  "learning_methods": ["visual", "reading", "interactive"],
+  "assessment_ref": "/content/b1/vocabulary/work-career/questions.json",
+  "mastery_config": { "threshold": 0.85, "required_attempts": 3, "retention_days": 7 },
+  "is_pre_assessable": true
+}

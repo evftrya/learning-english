@@ -1,0 +1,36 @@
+{
+  "id": "b2-vocabulary-academic-words",
+  "level": "B2",
+  "domain": "vocabulary",
+  "category": "Academic English",
+  "topic": "Academic & Professional Vocabulary",
+  "subtopic": "Precision words and false friends",
+  "title": "Academic & Professional Vocabulary",
+  "learning_objectives": [
+    "Membedakan pasangan academic word yang sering tertukar (ambiguous/ambivalent, comprehensive/compromising).",
+    "Menggunakan kata Latin-derived dengan tepat sesuai register akademik.",
+    "Menghindari false friends yang umum pada level advanced."
+  ],
+  "prerequisites": [],
+  "estimated_minutes": 15,
+  "difficulty": "hard",
+  "tags": ["b2", "vocabulary", "academic", "professional"],
+  "content_blocks": [
+    { "type": "explanation", "title": "Tantangan Level B2", "text": "Di B2, Anda tahu banyak kata. Masalahnya bukan kekurangan kosakata, tapi presisi. Pasangan seperti 'complement' vs 'compliment', 'principal' vs 'principle', 'elicit' vs 'illicit' — semuanya terdengar mirip tapi artinya sangat berbeda. Kesalahan ini yang membuat tulisan akademik terasa 'off' di mata reviewer." },
+    { "type": "table", "headers": ["Kata", "Arti", "Jebakan"], "rows": [
+      ["ambiguous", "punya lebih dari satu arti (ambigu)", "vs ambivalent = punya dua perasaan berlawanan"],
+      ["empirical", "berdasarkan observasi/eksperimen", "vs imperial = berkaitan kekaisaran"],
+      ["comprehensive", "menyeluruh/lengkap", "vs comprehensible = bisa dipahami"],
+      ["substantial", "besar/cukup signifikan", "vs substantive = berkaitan isi pokok"],
+      ["complement", "melengkapi", "vs compliment = pujian"],
+      ["principal", "utama/kepala sekolah", "vs principle = prinsip"],
+      ["elicit", "mengeluarkan (respons/informasi)", "vs illicit = ilegal"],
+      ["explicit", "dinyatakan terang-terangan", "vs implicit = tersirat"]
+    ]},
+    { "type": "common_mistake", "title": "False Friend Latin", "text": "Kata-kata Latin-derived sering disalahgunakan karena kedengarannya 'canggih'. Contoh: 'The analysis was very comprehensive' (benar). 'The analysis was very comprehensible' (salah kalau maksudnya 'lengkap', karena 'comprehensible' = bisa dipahami). Hafalkan pasangan-pasangannya, bukan kata individual." }
+  ],
+  "learning_methods": ["visual", "reading", "interactive"],
+  "assessment_ref": "/content/b2/vocabulary/academic-words/questions.json",
+  "mastery_config": { "threshold": 0.85, "required_attempts": 3, "retention_days": 7 },
+  "is_pre_assessable": true
+}

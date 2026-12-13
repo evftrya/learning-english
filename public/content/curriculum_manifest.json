@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-12",
+  "version": "2026-12-13",
   "lessons": [
     {
       "id": "a1-grammar-to-be",
@@ -12,6 +12,16 @@
       "path": "/content/a1/grammar/to-be/lesson.json"
     },
     {
+      "id": "a1-vocabulary-family-daily-life",
+      "level": "A1",
+      "domain": "vocabulary",
+      "topic": "Family & Daily Routines",
+      "title": "Family & Daily Life Vocabulary",
+      "prerequisites": [],
+      "is_pre_assessable": true,
+      "path": "/content/a1/vocabulary/family-daily-life/lesson.json"
+    },
+    {
       "id": "b1-grammar-tenses-present-perfect-vs-past-simple",
       "level": "B1",
       "domain": "grammar",
@@ -20,6 +30,26 @@
       "prerequisites": [],
       "is_pre_assessable": false,
       "path": "/content/b1/grammar/present-perfect-vs-past-simple/lesson.json"
+    },
+    {
+      "id": "b1-vocabulary-work-career",
+      "level": "B1",
+      "domain": "vocabulary",
+      "topic": "Work & Career",
+      "title": "Work & Career Vocabulary",
+      "prerequisites": [],
+      "is_pre_assessable": true,
+      "path": "/content/b1/vocabulary/work-career/lesson.json"
+    },
+    {
+      "id": "b2-vocabulary-academic-words",
+      "level": "B2",
+      "domain": "vocabulary",
+      "topic": "Academic & Professional Vocabulary",
+      "title": "Academic & Professional Vocabulary",
+      "prerequisites": [],
+      "is_pre_assessable": true,
+      "path": "/content/b2/vocabulary/academic-words/lesson.json"
     },
     {
       "id": "pre-a1-alphabet",
@@ -36,6 +66,7 @@
   "levels": [
     "A1",
     "B1",
+    "B2",
     "Pre-A1"
   ],
   "pre_a1_lessons": [

@@ -147,4 +147,54 @@ button { font-family: inherit; cursor: pointer; border: none; }
   .app-main { padding: 24px; }
   .bottom-nav { display: none; }
   .app-header .header-actions { display: flex; }
+}/* ===== Modal Feedback ===== */
+.modal-overlay {
+  position: fixed; inset: 0;
+  background: rgba(0,0,0,0.82);
+  display: flex; align-items: center; justify-content: center;
+  padding: 20px; z-index: 1000;
+  animation: fadeIn 0.18s ease;
+}
+.modal-card {
+  background: var(--surface);
+  border-radius: var(--radius);
+  padding: 24px;
+  max-width: 440px; width: 100%;
+  max-height: 88vh; overflow-y: auto;
+  border: 1px solid var(--surface-2);
+  box-shadow: 0 20px 60px rgba(0,0,0,0.5);
+  animation: slideUp 0.22s ease;
+}
+.modal-icon { text-align: center; font-size: 3.5rem; line-height: 1; margin-bottom: 12px; }
+.modal-title { text-align: center; font-size: 1.4rem; margin-bottom: 12px; }
+.modal-answer {
+  text-align: center; color: var(--warning); font-weight: 600;
+  margin-bottom: 14px; padding: 10px 12px;
+  background: rgba(245,158,11,0.12); border-radius: var(--radius-sm);
+  word-break: break-word;
+}
+.modal-explanation {
+  font-size: 0.9rem; color: var(--muted); line-height: 1.65;
+  margin-bottom: 20px;
+}
+@keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+@keyframes slideUp { from { transform: translateY(20px); opacity: 0; } to { transform: translateY(0); opacity: 1; } }
+/* ===== Sentence arrangement ===== */
+.arrange-box {
+  min-height: 54px; padding: 12px;
+  background: var(--bg); border: 2px dashed var(--surface-2);
+  border-radius: var(--radius-sm); margin-bottom: 12px;
+  color: var(--text); word-spacing: 4px; line-height: 1.8;
+}
+.arrange-box .placeholder { color: var(--muted); font-style: italic; }
+.arrange-pool { display: flex; flex-wrap: wrap; gap: 8px; }
+.word-chip {
+  padding: 8px 14px; background: var(--surface-2); color: var(--text);
+  border-radius: var(--radius-sm); font-size: 0.95rem;
+  border: 2px solid transparent; transition: all 0.15s;
+}
+.word-chip:hover { border-color: var(--primary); }
+.word-chip.used {
+  opacity: 0.35; text-decoration: line-through;
+  border-color: transparent; cursor: pointer;
 }

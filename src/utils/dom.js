@@ -9,7 +9,8 @@ export function el(tag, attrs = {}, ...children) {
   }
   for (const child of children.flat()) {
     if (child == null || child === false) continue;
-    node.appendChild(typeof child === 'string' ? document.createTextNode(child) : child);
+    if (child instanceof Node) node.appendChild(child);
+    else node.appendChild(document.createTextNode(String(child)));
   }
   return node;
 }

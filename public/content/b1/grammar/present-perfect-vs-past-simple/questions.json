@@ -3,94 +3,95 @@
   "questions": [
     {
       "id": "q1", "type": "multiple_choice", "method": "reading", "difficulty": "easy",
-      "prompt": "I ___ my keys. I can't find them anywhere.",
-      "options": ["lose", "lost", "have lost", "am losing"],
-      "correct_answer": "have lost",
-      "explanation": "Fokus pada status sekarang (kunci hilang dan belum ditemukan). Tidak ada waktu spesifik → present perfect."
+      "prompt": "I ___ this movie three times.",
+      "options": ["saw", "have seen", "see", "am seeing"],
+      "correct_answer": "have seen",
+      "explanation": "Pengalaman hidup tanpa waktu spesifik → present perfect. 'Saw' menjebak karena kejadian lampau, tapi di sini yang ditekankan adalah pengalaman, bukan waktunya."
     },
     {
       "id": "q2", "type": "multiple_choice", "method": "reading", "difficulty": "easy",
-      "prompt": "She ___ to the meeting yesterday.",
-      "options": ["comes", "came", "has come", "is coming"],
-      "correct_answer": "came",
-      "explanation": "'Yesterday' adalah waktu lampau spesifik → past simple."
+      "prompt": "She ___ to Paris last summer.",
+      "options": ["has gone", "has been", "went", "goes"],
+      "correct_answer": "went",
+      "explanation": "'Last summer' = waktu lampau spesifik → past simple. 'Has been' sangat menjebak karena artinya 'pernah ke', tapi tidak boleh dipakai dengan waktu lampau spesifik."
     },
     {
       "id": "q3", "type": "fill_in_blank", "method": "interactive", "difficulty": "medium",
-      "prompt": "They ___ (live) in Jakarta since 2015.",
-      "correct_answer": "have lived",
-      "explanation": "'Since 2015' menandakan mulai di masa lalu dan berlanjut → present perfect."
+      "prompt": "We ___ (live) here since 2018.",
+      "correct_answer": ["have lived", "Have lived"],
+      "explanation": "'Since' + tahun → present perfect. 'Lived' menjebak karena kelihatan lampau, tapi 'since' menandakan masih berlanjut."
     },
     {
-      "id": "q4", "type": "fill_in_blank", "method": "interactive", "difficulty": "medium",
-      "prompt": "I ___ (see) that movie last week.",
-      "correct_answer": ["saw", "Saw"],
-      "explanation": "'Last week' adalah waktu lampau spesifik → past simple."
+      "id": "q4", "type": "multiple_choice", "method": "reading", "difficulty": "medium",
+      "prompt": "When ___ you ___ your first job?",
+      "options": ["have / gotten", "did / get", "do / get", "had / got"],
+      "correct_answer": "did / get",
+      "explanation": "Pertanyaan dengan 'When' menanyakan waktu spesifik → past simple. 'Have / gotten' adalah kesalahan paling umum: people pakai present perfect padahal ada 'When'."
     },
     {
       "id": "q5", "type": "multiple_choice", "method": "reading", "difficulty": "medium",
-      "prompt": "Which sentence is correct?",
-      "options": [
-        "I have finished the project last Friday.",
-        "I finished the project last Friday.",
-        "I finished the project since Friday.",
-        "I have finish the project last Friday."
-      ],
-      "correct_answer": "I finished the project last Friday.",
-      "explanation": "'Last Friday' adalah waktu lampau spesifik → past simple. Present perfect tidak boleh dengan waktu lampau spesifik."
+      "prompt": "Look! Someone ___ the window!",
+      "options": ["broke", "breaks", "has broken", "is breaking"],
+      "correct_answer": "has broken",
+      "explanation": "Fokus pada hasil sekarang (jendela masih pecah) → present perfect. 'Broke' menjebak karena memang kejadian lampau, tapi konteks 'Look!' menekankan hasil saat ini."
     },
     {
-      "id": "q6", "type": "sentence_arrangement", "method": "game", "difficulty": "medium",
+      "id": "q6", "type": "fill_in_blank", "method": "interactive", "difficulty": "hard",
+      "prompt": "I ___ (lose) my keys this morning, and I still can't find them.",
+      "correct_answer": ["lost", "Lost"],
+      "explanation": "INI SOAL JEBAKAN. 'This morning' + 'still can't find' bikin bingung: pakai 'lost' atau 'have lost'? Karena ada 'this morning' (waktu lampau spesifik), jawaban yang benar adalah 'lost'. Tapi kalau tanpa 'this morning', 'I have lost my keys' juga benar. Konteks menentukan."
+    },
+    {
+      "id": "q7", "type": "multiple_choice", "method": "reading", "difficulty": "hard",
+      "prompt": "How long ___ you ___ English?",
+      "options": ["did / study", "have / studied", "are / studying", "do / study"],
+      "correct_answer": "have / studied",
+      "explanation": "'How long' menanyakan durasi yang masih berlanjut → present perfect. 'Did / study' menjebak karena menanyakan masa lampau, tapi di sini durasinya masih berjalan sampai sekarang."
+    },
+    {
+      "id": "q8", "type": "multiple_choice", "method": "reading", "difficulty": "medium",
+      "prompt": "The train ___ at 8 AM yesterday.",
+      "options": ["has left", "left", "leaves", "is leaving"],
+      "correct_answer": "left",
+      "explanation": "'Yesterday' + 'at 8 AM' = waktu lampau spesifik → past simple. 'Has left' menjebak karena terasa 'baru saja', tapi ada penanda waktu lampau."
+    },
+    {
+      "id": "q9", "type": "multiple_choice", "method": "reading", "difficulty": "hard",
+      "prompt": "This is the best book I ___ ever ___.",
+      "options": ["had / read", "did / read", "have / read", "am / reading"],
+      "correct_answer": "have / read",
+      "explanation": "Struktur 'the best X I have ever Y' adalah pola baku present perfect. 'Had / read' menjebak karena terasa lampau, padahal yang benar adalah pengalaman sampai sekarang."
+    },
+    {
+      "id": "q10", "type": "sentence_arrangement", "method": "game", "difficulty": "medium",
       "prompt": "Susun kata menjadi kalimat yang benar:",
       "options": ["have", "We", "already", "the", "report", "sent"],
       "correct_answer": "We have already sent the report",
-      "explanation": "Present perfect dengan 'already' di antara have dan past participle."
+      "explanation": "Present perfect + 'already' (di antara have dan past participle). Kalau 'already' ditaruh di akhir juga boleh, tapi urutan paling natural adalah setelah 'have'."
     },
     {
-      "id": "q7", "type": "error_correction", "method": "visual", "difficulty": "hard",
-      "prompt": "Temukan dan perbaiki kesalahan: 'I have seen him at the conference last week.'",
-      "options": ["I saw him at the conference last week.", "I have seen him at the conference last week.", "I am seeing him at the conference last week.", "I see him at the conference last week."],
-      "correct_answer": "I saw him at the conference last week.",
-      "explanation": "'Last week' = waktu spesifik → past simple 'saw', bukan present perfect."
-    },
-    {
-      "id": "q8", "type": "error_correction", "method": "visual", "difficulty": "hard",
-      "prompt": "Temukan dan perbaiki: 'She has finished her degree in 2020.'",
-      "options": ["She finished her degree in 2020.", "She has finish her degree in 2020.", "She finished her degree since 2020.", "She has finished her degree since 2020."],
-      "correct_answer": "She finished her degree in 2020.",
-      "explanation": "'In 2020' menunjuk tahun spesifik → past simple."
-    },
-    {
-      "id": "q9", "type": "fill_in_blank", "method": "reading", "difficulty": "easy",
-      "prompt": "I have ___ eaten, thank you. (baru saja)",
-      "correct_answer": ["just", "Just"],
-      "explanation": "'Just' adalah penanda khas present perfect."
-    },
-    {
-      "id": "q10", "type": "multiple_choice", "method": "game", "difficulty": "medium",
-      "prompt": "___ you ever ___ to Japan?",
-      "options": ["Did / go", "Have / been", "Have / went", "Do / go"],
-      "correct_answer": "Have / been",
-      "explanation": "'Ever' menanyakan pengalaman hidup → present perfect 'have you ever been'."
-    },
-    {
-      "id": "q11", "type": "sentence_arrangement", "method": "game", "difficulty": "hard",
-      "prompt": "Susun:",
-      "options": ["ago", "three", "started", "We", "years", "project", "the"],
-      "correct_answer": "We started the project three years ago",
-      "explanation": "'Ago' adalah penanda waktu lampau spesifik → past simple."
-    },
-    {
-      "id": "q12", "type": "multiple_choice", "method": "reading", "difficulty": "hard",
-      "prompt": "Which pair correctly contrasts the tenses?",
+      "id": "q11", "type": "error_correction", "method": "visual", "difficulty": "hard",
+      "prompt": "Temukan dan perbaiki kesalahan: 'I have visited Rome last year.'",
       "options": [
-        "I have worked here for 5 years. / I worked here for 5 years.",
-        "I worked here since 5 years. / I have worked here ago.",
-        "I have worked here yesterday. / I worked here since.",
-        "All pairs are incorrect."
+        "I visited Rome last year.",
+        "I have visit Rome last year.",
+        "I am visiting Rome last year.",
+        "I had visited Rome last year."
       ],
-      "correct_answer": "I have worked here for 5 years. / I worked here for 5 years.",
-      "explanation": "Present perfect + 'for' = masih bekerja. Past simple = sudah tidak bekerja. Perbedaan fokus ini adalah inti topik."
+      "correct_answer": "I visited Rome last year.",
+      "explanation": "'Last year' = waktu lampau spesifik → past simple. 'Had visited' (past perfect) juga salah karena tidak ada kejadian lain setelahnya. Distractor 'had visited' menjebak untuk yang sudah advance."
+    },
+    {
+      "id": "q12", "type": "error_correction", "method": "visual", "difficulty": "hard",
+      "prompt": "Perbaiki: 'Did you ever eat sushi?'",
+      "options": [
+        "Have you ever eaten sushi?",
+        "Did you ever ate sushi?",
+        "Do you ever eat sushi?",
+        "Have you ever ate sushi?"
+      ],
+      "correct_answer": "Have you ever eaten sushi?",
+      "explanation": "'Ever' menanyakan pengalaman hidup → present perfect + past participle 'eaten'. Distractor 'Have you ever ate' sangat menjebak karena pakai present perfect tapi verb-nya salah (V2 bukan V3)."
     }
   ]
 }

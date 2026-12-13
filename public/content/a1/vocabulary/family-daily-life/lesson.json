@@ -1,0 +1,39 @@
+{
+  "id": "a1-vocabulary-family-daily-life",
+  "level": "A1",
+  "domain": "vocabulary",
+  "category": "Everyday Life",
+  "topic": "Family & Daily Routines",
+  "subtopic": "People, time, and routine words",
+  "title": "Family & Daily Life Vocabulary",
+  "learning_objectives": [
+    "Mengenali kosakata anggota keluarga inti dan luas.",
+    "Menggunakan kolokasi umum seputar rutinitas harian (have breakfast, take a shower).",
+    "Membedakan pasangan kata yang sering tertukar (borrow/lend, aunt/uncle)."
+  ],
+  "prerequisites": [],
+  "estimated_minutes": 12,
+  "difficulty": "easy",
+  "tags": ["a1", "vocabulary", "family", "routine"],
+  "content_blocks": [
+    { "type": "explanation", "title": "Kenapa Vocab Ini Penting", "text": "Kosakata keluarga & rutinitas adalah fondasi percakapan sehari-hari. Banyak learner A1 sudah tahu katanya, tapi sering salah pada (1) kolokasi verb-noun (mis. 'do breakfast' vs 'have breakfast'), dan (2) pasangan kata berlawanan arah (borrow vs lend). Lesson ini melatih keduanya." },
+    { "type": "table", "headers": ["Kategori", "Kata"], "rows": [
+      ["Orang tua", "mother, father, parents"],
+      ["Saudara", "brother, sister, sibling"],
+      ["Keluarga luas", "uncle, aunt, cousin, nephew, niece"],
+      ["Kakek-nenek", "grandfather, grandmother, grandparents"]
+    ]},
+    { "type": "example", "title": "Kolokasi Rutin", "items": [
+      "have breakfast / have lunch / have dinner",
+      "take a shower / take a bath",
+      "brush my teeth",
+      "go to work / go to school",
+      "wake up (bangun) / get up (beranjak dari kasur)"
+    ]},
+    { "type": "common_mistake", "title": "Kesalahan Klasik A1", "text": "❌ 'I do breakfast at 7.' → ✅ 'I have breakfast at 7.' Verb yang paling sering salah: 'do' vs 'have' vs 'make'. Untuk makanan & minum: 'have'. Untuk tugas: 'do'. Untuk keputusan/kesalahan: 'make'." }
+  ],
+  "learning_methods": ["visual", "reading", "interactive"],
+  "assessment_ref": "/content/a1/vocabulary/family-daily-life/questions.json",
+  "mastery_config": { "threshold": 0.85, "required_attempts": 3, "retention_days": 7 },
+  "is_pre_assessable": true
+}
