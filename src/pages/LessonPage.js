@@ -101,6 +101,11 @@ export async function LessonPage(container, { id }) {
       body
     ));
   }
+  if (meta.domain === 'listening' && bank && !bank.transcript_text) {
+    container.appendChild(el('div', { class: 'card', style: 'border-left:3px solid var(--primary)' },
+      el('p', { class: 'text-sm' }, '🔊 Audio listening tersedia saat Practice — klik tombol 🔊 Putar Soal di setiap soal.')
+    ));
+  }
   // Practice button
   container.appendChild(el('div', { class: 'card text-center' },
     el('p', { class: 'muted mb-4' }, hasDiag
@@ -112,41 +117,53 @@ export async function LessonPage(container, { id }) {
   return () => { stopSpeak(); };
 }
 function renderBlock(block, weakDiffs = []) {
+  const para = (text) => String(text || '').split(/\n\n+/).map(p => el('p', { style: 'margin-bottom:10px;line-height:1.7' }, p.trim())).filter(p => p.textContent);
+  const pre = (text) => el('pre', {
+    style: 'white-space:pre;overflow-x:auto;font-family:monospace;font-size:0.72rem;line-height:1.4;background:var(--bg);padding:12px;border-radius:8px;margin-top:8px;-webkit-overflow-scrolling:touch'
+  }, text || '');
   const text = ((block.title || '') + ' ' + (block.text || '')).toLowerCase();
   const isWeak = weakDiffs.length > 0 && weakDiffs.some(d => text.includes(d.toLowerCase()));
   const focusBadge = isWeak ? '🎯 ' : '';
   switch (block.type) {
     case 'explanation':
       return el('div', { class: 'card', style: isWeak ? 'border-left:3px solid var(--warning)' : '' },
-        el('h3', { class: 'card-title' }, focusBadge + (block.title || 'Penjelasan')),
-        el('p', {}, block.text || block.content || '')
+        block.title ? el('h3', { class: 'card-title' }, focusBadge + block.title) : null,
+        ...para(block.text || block.content || '')
       );
     case 'example':
       return el('div', { class: 'card' },
         el('h3', { class: 'card-title' }, block.title || 'Contoh'),
-        el('ul', { style: 'padding-left:20px' },
-          ...(block.items || [block.text || block.content || '']).map(i => el('li', {}, i))
+        el('ul', { style: 'padding-left:20px;line-height:1.8' },
+          ...(block.items || [block.text || block.content || '']).flatMap(i => String(i).includes('\n') ? String(i).split('\n').filter(Boolean) : [i]).map(i => el('li', { style: 'margin-bottom:6px' }, i))
         )
       );
     case 'common_mistake':
-      return el('div', { class: 'card', style: 'border-left:3px solid var(--warning)' },
+      return el('div', { class: 'card', style: 'border-left:3px solid var(--warning);background:rgba(245,158,11,0.04)' },
         el('h3', { class: 'card-title' }, '⚠️ ' + (block.title || 'Kesalahan Umum')),
-        el('p', {}, block.text || block.content || '')
+        ...para(block.text || block.content || '')
       );
     case 'note':
-      return el('div', { class: 'card', style: 'border-left:3px solid var(--primary)' },
-        el('p', { class: 'text-sm' }, '💡 ' + (block.text || block.content || ''))
+      return el('div', { class: 'card', style: 'border-left:3px solid var(--primary);background:rgba(59,130,246,0.04)' },
+        ...para('💡 ' + (block.text || block.content || ''))
+      );
+    case 'diagram':
+      return el('div', { class: 'card' },
+        block.title ? el('h3', { class: 'card-title' }, block.title) : null,
+        pre(block.text || block.content || '')
       );
     case 'table':
       return el('div', { class: 'card' },
-        el('table', { style: 'width:100%;border-collapse:collapse;font-size:0.9rem' },
-          el('thead', {}, el('tr', {},
-            ...(block.headers || []).map(h => el('th', { style: 'text-align:left;padding:8px;border-bottom:1px solid var(--surface-2)' }, h))
-          )),
-          el('tbody', {},
-            ...(block.rows || []).map(row => el('tr', {},
-              ...row.map(cell => el('td', { style: 'padding:8px;border-bottom:1px solid var(--surface-2)' }, cell))
-            ))
+        block.title ? el('h3', { class: 'card-title' }, block.title) : null,
+        el('div', { style: 'overflow-x:auto;-webkit-overflow-scrolling:touch' },
+          el('table', { style: 'width:100%;border-collapse:collapse;font-size:0.85rem;min-width:400px' },
+            el('thead', {}, el('tr', {},
+              ...(block.headers || []).map(h => el('th', { style: 'text-align:left;padding:8px;border-bottom:2px solid var(--primary);white-space:nowrap;font-weight:600' }, h))
+            )),
+            el('tbody', {},
+              ...(block.rows || []).map(row => el('tr', {},
+                ...row.map(cell => el('td', { style: 'padding:8px;border-bottom:1px solid var(--surface-2);vertical-align:top;line-height:1.5' }, cell))
+              ))
+            )
           )
         )
       );

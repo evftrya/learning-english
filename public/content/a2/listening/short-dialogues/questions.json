@@ -1,9 +1,101 @@
 {
   "lesson_id": "a2-listening-short-dialogues",
-  "questions": [{"id": "q1", "type": "multiple_choice", "method": "reading", "difficulty": "easy", "prompt": "A: Can I help you? B: Yes, I am looking for a jacket. What does B want?", "options": ["Shoes", "Jacket", "Shirt", "Hat"], "correct_answer": "Jacket", "explanation": "B looking for a jacket."},
-{"id": "q2", "type": "multiple_choice", "method": "reading", "difficulty": "easy", "prompt": "A: Can I help you? B: Yes, I am looking for a jacket. Where does this happen?", "options": ["Clothing store", "Restaurant", "Bank", "Hospital"], "correct_answer": "Clothing store", "explanation": "Looking for a jacket -> toko pakaian."},
-{"id": "q3", "type": "multiple_choice", "method": "reading", "difficulty": "medium", "prompt": "A: What time is the meeting? B: It is at 2 PM in Room A. Where is the meeting?", "options": ["Room A", "Room B", "Cafeteria", "Lobby"], "correct_answer": "Room A", "explanation": "Room A."},
-{"id": "q4", "type": "multiple_choice", "method": "reading", "difficulty": "medium", "prompt": "A: What time is the meeting? B: It is at 2 PM in Room A. What time is the meeting?", "options": ["1 PM", "2 PM", "3 PM", "4 PM"], "correct_answer": "2 PM", "explanation": "At 2 PM."},
-{"id": "q5", "type": "multiple_choice", "method": "reading", "difficulty": "hard", "prompt": "A: Are you ready to order? B: Not yet, could you give us five more minutes? What does B want?", "options": ["More time to decide", "The bill", "A different table", "A menu"], "correct_answer": "More time to decide", "explanation": "Five more minutes = waktu tambahan untuk memutuskan."},
-{"id": "q6", "type": "multiple_choice", "method": "reading", "difficulty": "hard", "prompt": "A: Are you ready to order? B: Not yet, could you give us five more minutes? What is A job?", "options": ["Waiter", "Chef", "Customer", "Manager"], "correct_answer": "Waiter", "explanation": "A asks ready to order -> pelayan (waiter)."}]
+  "questions": [
+    {
+      "id": "q1",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "easy",
+      "prompt": "A: Can I help you? B: Yes, I am looking for a jacket. What does B want?",
+      "options": [
+        "Shoes",
+        "Jacket",
+        "Shirt",
+        "Hat"
+      ],
+      "correct_answer": "Jacket",
+      "explanation": "B looking for a jacket.",
+      "audio_text": "Can I help you? Yes, I am looking for a jacket."
+    },
+    {
+      "id": "q2",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "easy",
+      "prompt": "A: Can I help you? B: Yes, I am looking for a jacket. Where does this happen?",
+      "options": [
+        "Clothing store",
+        "Restaurant",
+        "Bank",
+        "Hospital"
+      ],
+      "correct_answer": "Clothing store",
+      "explanation": "Looking for a jacket -> toko pakaian.",
+      "audio_text": "Can I help you? Yes, I am looking for a jacket."
+    },
+    {
+      "id": "q3",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "medium",
+      "prompt": "A: What time is the meeting? B: It is at 2 PM in Room A. Where is the meeting?",
+      "options": [
+        "Room A",
+        "Room B",
+        "Cafeteria",
+        "Lobby"
+      ],
+      "correct_answer": "Room A",
+      "explanation": "Room A.",
+      "audio_text": "What time is the meeting? It is at 2 PM in Room A."
+    },
+    {
+      "id": "q4",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "medium",
+      "prompt": "A: What time is the meeting? B: It is at 2 PM in Room A. What time is the meeting?",
+      "options": [
+        "1 PM",
+        "2 PM",
+        "3 PM",
+        "4 PM"
+      ],
+      "correct_answer": "2 PM",
+      "explanation": "At 2 PM.",
+      "audio_text": "What time is the meeting? It is at 2 PM in Room A."
+    },
+    {
+      "id": "q5",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "hard",
+      "prompt": "A: Are you ready to order? B: Not yet, could you give us five more minutes? What does B want?",
+      "options": [
+        "More time to decide",
+        "The bill",
+        "A different table",
+        "A menu"
+      ],
+      "correct_answer": "More time to decide",
+      "explanation": "Five more minutes = waktu tambahan untuk memutuskan.",
+      "audio_text": "Are you ready to order? Not yet, could you give us five more minutes?"
+    },
+    {
+      "id": "q6",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "hard",
+      "prompt": "A: Are you ready to order? B: Not yet, could you give us five more minutes? What is A job?",
+      "options": [
+        "Waiter",
+        "Chef",
+        "Customer",
+        "Manager"
+      ],
+      "correct_answer": "Waiter",
+      "explanation": "A asks ready to order -> pelayan (waiter).",
+      "audio_text": "Are you ready to order? Not yet, could you give us five more minutes?"
+    }
+  ]
 }

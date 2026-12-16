@@ -1,9 +1,101 @@
 {
   "lesson_id": "c1-listening-academic-lectures",
-  "questions": [{"id": "q1", "type": "multiple_choice", "method": "reading", "difficulty": "easy", "prompt": "A lecture begins: 'Today I will argue that X is more important than Y.' What is this?", "options": ["Introduction of topic", "Conclusion", "Counter-argument", "Example"], "correct_answer": "Introduction of topic", "explanation": "I will argue that... = thesis atau tujuan ceramah."},
-{"id": "q2", "type": "multiple_choice", "method": "reading", "difficulty": "easy", "prompt": "The phrase 'in other words' signals:", "options": ["A contradiction", "A paraphrase", "A conclusion", "A new topic"], "correct_answer": "A paraphrase", "explanation": "In other words = mengulang dengan cara lain."},
-{"id": "q3", "type": "multiple_choice", "method": "reading", "difficulty": "medium", "prompt": "The speaker says 'This is not to say that X is wrong, but rather that...' The speaker is:", "options": ["Agreeing fully with X", "Rejecting X completely", "Acknowledging X while presenting alternative", "Ignoring X"], "correct_answer": "Acknowledging X while presenting alternative", "explanation": "Not to say X is wrong, but rather = acknowledgment + pivot."},
-{"id": "q4", "type": "multiple_choice", "method": "reading", "difficulty": "medium", "prompt": "The lecturer says 'To illustrate this point, consider...' What follows is likely:", "options": ["An example", "A conclusion", "A counter-argument", "An unrelated topic"], "correct_answer": "An example", "explanation": "To illustrate = akan memberi contoh."},
-{"id": "q5", "type": "multiple_choice", "method": "reading", "difficulty": "hard", "prompt": "A lecture mentions 'Studies A and B found X. However, study C found the opposite.' What can we infer?", "options": ["X is definitively true", "X is definitively false", "Evidence is mixed", "C is wrong"], "correct_answer": "Evidence is mixed", "explanation": "However + opposite = bukti bertentangan."},
-{"id": "q6", "type": "multiple_choice", "method": "reading", "difficulty": "hard", "prompt": "The speaker says 'This finding has important implications for policy.' What does this mean?", "options": ["The finding is irrelevant", "The finding may affect policy decisions", "The finding is about to be published", "The finding is certain"], "correct_answer": "The finding may affect policy decisions", "explanation": "Implications for policy = berdampak pada kebijakan."}]
+  "questions": [
+    {
+      "id": "q1",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "easy",
+      "prompt": "A lecture begins: 'Today I will argue that X is more important than Y.' What is this?",
+      "options": [
+        "Introduction of topic",
+        "Conclusion",
+        "Counter-argument",
+        "Example"
+      ],
+      "correct_answer": "Introduction of topic",
+      "explanation": "I will argue that... = thesis atau tujuan ceramah.",
+      "audio_text": "Today I will argue that X is more important than Y."
+    },
+    {
+      "id": "q2",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "easy",
+      "prompt": "The phrase 'in other words' signals:",
+      "options": [
+        "A contradiction",
+        "A paraphrase",
+        "A conclusion",
+        "A new topic"
+      ],
+      "correct_answer": "A paraphrase",
+      "explanation": "In other words = mengulang dengan cara lain.",
+      "audio_text": "In other words, the evidence is clear."
+    },
+    {
+      "id": "q3",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "medium",
+      "prompt": "The speaker says 'This is not to say that X is wrong, but rather that...' The speaker is:",
+      "options": [
+        "Agreeing fully with X",
+        "Rejecting X completely",
+        "Acknowledging X while presenting alternative",
+        "Ignoring X"
+      ],
+      "correct_answer": "Acknowledging X while presenting alternative",
+      "explanation": "Not to say X is wrong, but rather = acknowledgment + pivot.",
+      "audio_text": "This is not to say that X is wrong, but rather that it needs consideration."
+    },
+    {
+      "id": "q4",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "medium",
+      "prompt": "The lecturer says 'To illustrate this point, consider...' What follows is likely:",
+      "options": [
+        "An example",
+        "A conclusion",
+        "A counter-argument",
+        "An unrelated topic"
+      ],
+      "correct_answer": "An example",
+      "explanation": "To illustrate = akan memberi contoh.",
+      "audio_text": "To illustrate this point, consider the following example."
+    },
+    {
+      "id": "q5",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "hard",
+      "prompt": "A lecture mentions 'Studies A and B found X. However, study C found the opposite.' What can we infer?",
+      "options": [
+        "X is definitively true",
+        "X is definitively false",
+        "Evidence is mixed",
+        "C is wrong"
+      ],
+      "correct_answer": "Evidence is mixed",
+      "explanation": "However + opposite = bukti bertentangan.",
+      "audio_text": "Studies A and B found X. However, study C found the opposite."
+    },
+    {
+      "id": "q6",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "hard",
+      "prompt": "The speaker says 'This finding has important implications for policy.' What does this mean?",
+      "options": [
+        "The finding is irrelevant",
+        "The finding may affect policy decisions",
+        "The finding is about to be published",
+        "The finding is certain"
+      ],
+      "correct_answer": "The finding may affect policy decisions",
+      "explanation": "Implications for policy = berdampak pada kebijakan.",
+      "audio_text": "This finding has important implications for policy."
+    }
+  ]
 }

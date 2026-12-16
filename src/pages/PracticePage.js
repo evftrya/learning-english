@@ -130,6 +130,16 @@ export async function PracticePage(container, { id }) {
       const q = sessionQuestions[state.idx];
       document.getElementById('progress-label').textContent = `${state.idx + 1}/${sessionQuestions.length}`;
       document.getElementById('progress-fill').style.width = `${(state.idx / sessionQuestions.length) * 100}%`;
+      if (q.audio_text) {
+        const ab = el('button', { class: 'btn btn-secondary', type: 'button', style: 'width:auto;padding:10px 16px;margin-bottom:12px' }, '🔊 Putar Soal');
+        ab.addEventListener('click', () => {
+          ab.textContent = '🔊 Memutar...';
+          const u = speak(q.audio_text, { rate: 0.9 });
+          if (u) { u.onend = () => ab.textContent = '🔊 Putar Ulang'; u.onerror = () => ab.textContent = '🔊 Putar Ulang'; }
+          else ab.textContent = '🔊 Putar Soal';
+        });
+        questionContainer.appendChild(ab);
+      }
       const card = renderQuestion(q, async (answer) => {
         if (q.self_assess) {
           await handleSelfAssess(q, answer);

@@ -7,56 +7,117 @@
   "subtopic": "Contrastive usage",
   "title": "Present Perfect vs Past Simple",
   "learning_objectives": [
-    "Membedakan kapan menggunakan present perfect dan past simple berdasarkan konteks waktu.",
-    "Menggunakan time markers yang tepat (just, already, yet, ago, last week, since, for).",
-    "Menghindari kesalahan umum mencampur kedua tense dalam satu konteks."
+    "Membedakan kapan pakai Present Perfect dan Past Simple berdasarkan konteks waktu",
+    "Mengenali 8 signal words kunci dan tahu tense yang tepat untuk masing-masing",
+    "Menghindari 5 kesalahan paling umum yang dilakukan learner Indonesia",
+    "Bisa menjelaskan perbedaan keduanya ke orang lain dalam 30 detik"
   ],
   "prerequisites": [],
-  "estimated_minutes": 15,
+  "estimated_minutes": 25,
   "difficulty": "medium",
   "tags": ["tense", "b1", "grammar", "professional"],
   "content_blocks": [
     {
       "type": "explanation",
-      "title": "Konsep Inti",
-      "text": "Present perfect (have/has + V3) menghubungkan masa lalu dengan sekarang — waktunya tidak spesifik atau masih relevan. Past simple (V2) menyatakan aksi yang selesai di waktu lampau yang spesifik. Aturan praktis: jika ada penanda waktu spesifik di masa lalu (yesterday, last week, in 2020, ago), gunakan past simple. Jika fokus pada hasil/status sekarang tanpa waktu spesifik, gunakan present perfect."
+      "title": "🎬 Kenapa Ini Penting",
+      "text": "Bayangkan Anda kirim email ke atasan: \"I have sent the report.\" Atasan cek inbox, tidak ada. Anda salah — harusnya \"I sent the report this morning.\"\n\nAtau dalam interview kerja: \"I have worked in marketing for 3 years.\" HR dengar: Anda masih kerja. Padahal Anda mau bilang sudah resign — harusnya \"I worked in marketing for 3 years.\"\n\nBedanya tipis di telinga tapi besar di makna. Salah tense = atasan atau HR salah paham tentang status Anda. Pelajaran ini akan melatih Anda mendengar konteks, bukan cuma mengingat rumus."
+    },
+    {
+      "type": "diagram",
+      "title": "📊 Gambaran Besar — Dua Tense, Dua Cara Pandang Waktu",
+      "text": "PAST SIMPLE = KEJADIAN SELESAI DI MASA LALU\n\n    PAST ────────────────────► NOW ─────────────────► FUTURE\n          X\n        (visited)\n     \"I visited Paris in 2019.\"\n     ★ Fokus: KAPAN peristiwanya (2019 = spesifik)\n     ★ Tidak ada hubungan dengan sekarang\n\n\nPRESENT PERFECT = KEJADIAN LAMPau YANG MASIH BERHUBUNGAN DENGAN SEKARANG\n\n    PAST ──────────●═════════► NOW ─────────────────► FUTURE\n             (have visited)\n     \"I have visited Paris.\"\n     ★ Fokus: HASIL sekarang (pengalaman yang Anda miliki)\n     ★ Tidak peduli kapan — yang penting statusnya sekarang\n\n┌─────────────────────────────────────────────────────────┐\n│  PERTANYAAN KUNCI: \"Kapan?\" bisa dijawab spesifik?      │\n│                                                         │\n│  YA → PAST SIMPLE  (yesterday, 2019, last week, ...)   │\n│  TIDAK → PRESENT PERFECT  (pengalaman, hasil, status)  │\n└─────────────────────────────────────────────────────────┘"
+    },
+    {
+      "type": "explanation",
+      "title": "1️⃣ PAST SIMPLE — Kejadian Selesai di Masa Lalu",
+      "text": "BENTUK: Subjek + Verb-2 (V2). Untuk negatif dan tanya → pakai did/didn't + V1.\n\nVerb regular: kerja → worked (tambah -ed)\nVerb irregular: go → went, see → saw, buy → bought, lose → lost (harus dihafal)\n\nNegatif: I did not work. / She didn't go.\nTanya: Did you work? / Did she go?\n\nTIGA KEGUNAAN UTAMA:\n\n① Kejadian yang selesai pada waktu spesifik di masa lalu\n   → penanda waktu: yesterday, last week, in 2019, two days ago, this morning (sudah lewat)\n\n② Urutan kejadian di masa lalu\n   → dipakai saat menceritakan kisah berurutan\n\n③ Kebiasaan di masa lalu (sudah tidak lagi)\n   → sering pakai 'used to' atau 'when I was a child'"
     },
     {
       "type": "example",
-      "title": "Contoh Kontras",
+      "title": "Contoh Penggunaan Past Simple",
       "items": [
-        "I have lost my keys. (Present Perfect) → hasilnya: sekarang saya tidak punya kunci.",
-        "I lost my keys yesterday. (Past Simple) → waktu spesifik di masa lalu.",
-        "She has worked here since 2019. (Present Perfect) → masih bekerja sekarang.",
-        "She worked there for two years. (Past Simple) → sudah tidak bekerja lagi."
+        "① SELESAI DI WAKTU SPESIFIK:\n   • I visited Paris in 2019. (kapan: 2019, sudah lewat)\n   • She called me yesterday. (kapan: kemarin)\n   • We bought this house three years ago. (kapan: 3 tahun lalu)\n   • He finished the report this morning. (pagi sudah lewat)\n\n② URUTAN KEJADIAN:\n   • I woke up, ate breakfast, and went to work.\n   • She opened the door, saw the mess, and called the police.\n\n③ KEBIASAAN MASA LALU:\n   • I played football every Saturday when I was a kid.\n   • She always walked to school when she lived in Bandung."
+      ]
+    },
+    {
+      "type": "explanation",
+      "title": "2️⃣ PRESENT PERFECT — Kejadian Lampau yang Masih Relevan Sekarang",
+      "text": "BENTUK: Subjek + have/has + Verb-3 (V3). Untuk negatif tambah 'not', untuk tanya tukar have/has ke depan.\n\nhave/has: I/you/we/they → have | he/she/it → has\n\nVerb-3 (past participle): regular = sama dengan V2 (worked → worked)\nVerb irregular: go → gone, see → seen, buy → bought, lose → lost\n\nNegatif: I have not finished. / She hasn't arrived.\nTanya: Have you finished? / Has she arrived?\n\nTIGA KEGUNAAN UTAMA:\n\n① PENGALAMAN HIDUP (pernah/belum pernah)\n   → yang penting apakah Anda pernah mengalaminya, tidak soal kapan\n   → penanda: ever, never, once, twice, three times\n\n② KEJADIAN BARU YANG MASIH BERDAMPAK SEKARANG\n   → penanda: just, already, yet, recently\n   → fokus pada HASIL/STATUS sekarang, bukan kejadiannya\n\n③ SITUASI YANG MASIH BERLANJUT (dari dulu sampai sekarang)\n   → penanda: since + titik waktu, for + durasi\n   → kejadian masih berlangsung saat ini"
+    },
+    {
+      "type": "example",
+      "title": "Contoh Penggunaan Present Perfect",
+      "items": [
+        "① PENGALAMAN HIDUP:\n   • I have visited Paris three times. (berapa kali — tidak peduli kapan)\n   • Have you ever eaten sushi? (pernah atau belum?)\n   • She has never been to Japan. (belum pernah — pengalaman kosong)\n   • I have tried bungee jumping once. (pernah, sekali)\n\n② KEJADIAN BARU + DAMPAK SEKARANG:\n   • I have lost my keys. (= sekarang saya tidak punya kunci)\n   • She has just finished her homework. (= PR baru saja selesai, masih hangat)\n   • I haven't eaten yet. (= sekarang masih lapar)\n   • He has already sent the email. (= email sudah terkirim sekarang)\n\n③ SITUASI BERLANJUT (sampai sekarang):\n   • I have lived in Jakarta since 2020. (masih tinggal di Jakarta)\n   • She has worked here for three years. (masih kerja di sini)\n   • We have known each other since high school. (masih saling kenal)"
       ]
     },
     {
       "type": "table",
-      "headers": ["Aspek", "Present Perfect", "Past Simple"],
+      "title": "🔄 Perbandingan Samping — Satu Peristiwa, Dua Tense, Arti Berbeda",
+      "headers": ["Situasi", "PAST SIMPLE — selesai", "PRESENT PERFECT — berlanjut/berdampak", "Apa bedanya"],
       "rows": [
-        ["Waktu", "Tidak spesifik / masih relevan", "Spesifik di masa lalu"],
-        ["Penanda", "just, already, yet, ever, never, since, for", "yesterday, ago, last week, in 2020"],
-        ["Fokus", "Hasil / status sekarang", "Kejadian itu sendiri"],
-        ["Contoh", "I have finished the report.", "I finished the report at 3 PM."]
+        ["Kunci hilang", "I lost my keys yesterday. (kemarin)", "I have lost my keys. (sekarang tidak punya)", "Kemarin (spesifik) vs sekarang masih hilang (status)"],
+        ["Tinggal di London", "I lived in London for 5 years. (dulu, sekarang tidak)", "I have lived in London for 5 years. (masih tinggal)", "For + past simple = selesai, for + present perfect = masih"],
+        ["Telepon dia", "I called her last night. (kemarin)", "I have called her. (baru saja / sudah)", "Waktu spesifik vs hasil sekarang"],
+        ["Baca buku", "I read three books last month. (bulan lalu)", "I have read three books this month. (bulan ini)", "Last month (selesai) vs this month (masih berjalan)"],
+        ["Lihat film", "I saw that movie in 2020. (2020)", "I have seen that movie three times. (pengalaman)", "Kapan spesifik vs berapa kali (pengalaman)"],
+        ["Kerja di sana", "She worked here in 2019. (2019)", "She has worked here for two years. (masih)", "In 2019 (lewat) vs for two years (masih berjalan)"],
+        ["Makan siang", "I ate lunch at noon. (jam 12 tadi)", "I have eaten lunch. (sudah selesai)", "Jam spesifik vs status sudah/belum"],
+        ["Kirim email", "I sent the email yesterday. (kemarin)", "I have sent the email. (sekarang sudah terkirim)", "Kapan vs status email Anda bisa cek inbox"]
+      ]
+    },
+    {
+      "type": "table",
+      "title": "🔑 Signal Words — Kata Kunci yang Menentukan Tense",
+      "headers": ["Signal Word", "Tense", "Kenapa"],
+      "rows": [
+        ["yesterday, last night, last week, last month, last year", "PAST SIMPLE", "Waktu sudah lewat — bisa dijawab dengan kalender"],
+        ["...ago (two days ago, three years ago)", "PAST SIMPLE", "Menghitung mundur dari sekarang, waktu spesifik"],
+        ["in 2019, in 2020, on Monday (lampau)", "PAST SIMPLE", "Tahun/tanggal spesifik yang sudah lewat"],
+        ["this morning (kalau pagi sudah lewat)", "PAST SIMPLE", "Pagi adalah waktu spesifik yang sudah selesai"],
+        ["just, already, yet", "PRESENT PERFECT", "Baru saja / sudah / belum — fokus pada hasil sekarang"],
+        ["ever, never, once, twice, three times", "PRESENT PERFECT", "Pengalaman hidup — tidak peduli kapan"],
+        ["since + titik waktu (since 2020, since Monday)", "PRESENT PERFECT", "Dari titik waktu di lampau → sekarang (masih)"],
+        ["for + durasi (for 3 years, for two hours)", "PRESENT PERFECT", "Durasi yang masih berjalan → sekarang"],
+        ["recently, lately", "PRESENT PERFECT", "Baru-baru ini — periode yang belum selesai"],
+        ["this week, this month, this year", "PRESENT PERFECT", "Periode waktu yang masih berjalan"],
+        ["this morning (kalau masih pagi)", "PRESENT PERFECT", "Pagi belum lewat — periode yang masih berlangsung"]
       ]
     },
     {
       "type": "common_mistake",
-      "title": "Kesalahan Umum",
-      "text": "❌ 'I have seen him yesterday.' — 'yesterday' menandakan waktu lampau spesifik, jadi harus 'I saw him yesterday.' Present perfect tidak boleh dipakai dengan penanda waktu lampau yang spesifik."
+      "title": "❌ Kesalahan #1: Present Perfect + Waktu Spesifik",
+      "text": "SALAH: \"I have seen him yesterday.\"\nBENAR: \"I saw him yesterday.\"\n\nKENAPA SALAH: Present perfect artinya \"tidak ada waktu spesifik\" — itulah kekuatannya. Begitu Anda tambahkan 'yesterday', 'last week', 'in 2019', Anda memaksa waktu spesifik → tense yang benar adalah past simple.\n\nCara mengingat: kalau di kalimat ada kata jawaban untuk \"Kapan?\", itu pasti PAST SIMPLE.\n\nLebih banyak contoh:\n• SALAH: \"I have bought it last week.\" → BENAR: \"I bought it last week.\"\n• SALAH: \"She has arrived at 9 PM.\" → BENAR: \"She arrived at 9 PM.\"\n• SALAH: \"They have finished the project in 2020.\" → BENAR: \"They finished the project in 2020.\"\n\nKesalahan ini adalah #1 di antara learner B1 Indonesia. Hafalkan: Present Perfect TIDAK BOLEH dengan waktu spesifik."
+    },
+    {
+      "type": "common_mistake",
+      "title": "❌ Kesalahan #2: 'Have been' vs 'Have gone'",
+      "text": "PENGALAMAN (pernah ke, sudah kembali): \"I have been to Japan.\"\nPERGI DAN MASIH DI SANA: \"She has gone to Japan.\"\n\nKENAPA BEDA:\n• 'Been to' = Anda pernah ke sana → sekarang Anda di sini → pengalaman\n• 'Gone to' = dia pergi ke sana → sekarang dia masih di sana → status sekarang\n\nJebakan umum:\n• \"She is not here — she has gone to the store.\" (benar, masih di toko)\n• \"She has been to the store — she will be back soon.\" (salah, kalau sudah kembali)\n\nCara mengingat: been = PERNAH dan sudah kembali | gone = pergi dan masih di sana\n\nKalau ditanya \"Have you ever ___ to Japan?\" → jawab 'been'. Karena yang ditanya pengalaman, bukan posisi sekarang."
+    },
+    {
+      "type": "common_mistake",
+      "title": "❌ Kesalahan #3: 'This morning' — Bisa Dua Tense!",
+      "text": "KASUS KHUSUS YANG MEMBINGUNGKAN:\n\nKalau sekarang jam 11 siang (pagi sudah lewat):\n→ \"I lost my keys this morning.\" (BENAR) — pagi sudah lewat = waktu spesifik\n\nKalau sekarang jam 8 pagi (masih pagi):\n→ \"I have lost my keys this morning.\" (BENAR) — masih pagi = periode berjalan\n\nKENAPA: 'This morning' adalah periode yang boleh dianggap selesai (kalau sudah siang) atau masih berjalan (kalau masih pagi). Konteks menentukan.\n\nKata yang sama berlaku untuk 'this week', 'this month', 'this year', 'today':\n• Kalau minggu sudah lewat → 'last week' → past simple\n• Kalau masih minggu ini → 'this week' → present perfect\n\nPertanyaan cepat: 'Waktunya sudah lewat belum?' Kalau sudah → past simple.\n\nIni adalah salah satu kasus paling tricky di B1. Wajar kalau Anda bingung awalnya — dengan latihan, telinga Anda akan otomatis tahu."
+    },
+    {
+      "type": "diagram",
+      "title": "🌳 Decision Tree — Cara Cepat Menentukan Tense",
+      "text": "┌─────────────────────────────────────────────────────┐\n│  Ada kata waktu spesifik di kalimat?                │\n│  (yesterday, 2019, last week, ago, ...)             │\n└──────────┬────────────────────────┬─────────────────┘\n           │ YA                     │ TIDAK\n           ▼                        ▼\n      PAST SIMPLE         ┌─────────────────────────┐\n                          │ Ada hasil/status        │\n                          │ sekarang yang relevan?  │\n                          └────┬────────────┬───────┘\n                               │ YA         │ TIDAK\n                               ▼            ▼\n                       PRESENT PERFECT   Lihat konteks\n                       (have/has + V3)   (biasanya past\n                                          simple kalau\n                                          cerita)\n\n──────────────────────────────────────────────────────\n\nCONTOH PRAKTIS:\n\n\"I ___ (lose) my keys yesterday.\"\n  → Ada 'yesterday' = waktu spesifik → PAST SIMPLE\n  → 'I lost my keys yesterday.' ✓\n\n\"I ___ (lose) my keys. I can't find them.\"\n  → Tidak ada waktu spesifik. Ada hasil sekarang (can't find) → PRESENT PERFECT\n  → 'I have lost my keys.' ✓\n\n\"When ___ you ___ (get) your first job?\"\n  → 'When' menanyakan waktu spesifik → PAST SIMPLE\n  → 'When did you get your first job?' ✓\n\n\"How long ___ you ___ (know) him?\"\n  → 'How long' menanyakan durasi masih berjalan → PRESENT PERFECT\n  → 'How long have you known him?' ✓"
+    },
+    {
+      "type": "example",
+      "title": "💼 Di Dunia Nyata — Email, Interview, IELTS",
+      "items": [
+        "📧 EMAIL PROFESIONAL:\n   • \"I have attached the report.\" (sekarang report ada di attachment — fokus status)\n   • BUKAN: \"I attached the report.\" (ini terdengar seperti kejadian lampau, atasan bingung)\n   • \"I sent the report this morning.\" (kapan: pagi tadi — past simple)\n\n💼 INTERVIEW KERJA:\n   • \"I have worked in marketing for 3 years.\" (masih kerja di marketing sekarang)\n   • \"I worked in marketing for 3 years.\" (sudah tidak, mungkin sekarang di posisi lain)\n   • Salah pilih tense di sini = HR salah paham tentang status Anda\n\n📚 IELTS SPEAKING:\n   • \"I have visited many countries.\" (pengalaman — jawaban standar untuk \"Tell me about your travel experience\")\n   • \"I visited Japan last year.\" (kalau ditanya \"When did you go?\")\n   • Grammar range yang luas (termasuk present perfect) meningkatkan band score\n\n📱 MEDIA SOSIAL / PESAN SINGKAT:\n   • \"Have you eaten?\" (status sekarang — mau tahu kamu lapar atau tidak)\n   • \"Did you eat at that restaurant?\" (menanyakan kejadian spesifik — kemarin misalnya)"
+      ]
     },
     {
       "type": "note",
-      "text": "Tip cepat: jika Anda bisa menjawab pertanyaan 'Kapan?' dengan waktu spesifik di masa lalu, gunakan past simple."
+      "text": "🎯 RULE OF THUMB (pegangan cepat):\n\n1. Ada kata 'yesterday / last / ago / in [tahun] / [jam] tadi' → PAST SIMPLE\n2. Ada kata 'since / for / just / already / yet / ever / never' → PRESENT PERFECT\n3. Tidak ada kata penanda → tanya diri: 'Ada hasil/status sekarang?'\n   • YA → PRESENT PERFECT\n   • TIDAK → PAST SIMPLE (biasanya cerita)\n\nKalau masih ragu: 'Kapan?' bisa dijawab dengan kata spesifik (kemarin, 2019, jam 3) → PAST SIMPLE. Tidak bisa dijawab spesifik (pernah, sudah, belum) → PRESENT PERFECT.\n\nLatihan: sebelum jawab soal, cari kata penanda waktu dulu. Kalau ada, itu kuncinya. Kalau tidak ada, pikirkan hasil sekarang."
     }
   ],
   "learning_methods": ["visual", "reading", "interactive", "game"],
   "assessment_ref": "/content/b1/grammar/present-perfect-vs-past-simple/questions.json",
-  "mastery_config": {
-    "threshold": 0.85,
-    "required_attempts": 3,
-    "retention_days": 7
-  },
+  "mastery_config": { "threshold": 0.85, "required_attempts": 3, "retention_days": 7 },
   "is_pre_assessable": false
 }
