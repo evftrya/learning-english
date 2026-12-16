@@ -1,0 +1,9 @@
+{
+  "lesson_id": "pre-a1-grammar-basic-sentences",
+  "questions": [{"id": "q1", "type": "multiple_choice", "method": "reading", "difficulty": "easy", "prompt": "I ___ every morning.", "options": ["run", "am run", "runs", "running"], "correct_answer": "run", "explanation": "Subject I + verb dasar."},
+{"id": "q2", "type": "multiple_choice", "method": "reading", "difficulty": "easy", "prompt": "She ___ to school.", "options": ["go", "goes", "going", "is go"], "correct_answer": "goes", "explanation": "Subject she + verb-s."},
+{"id": "q3", "type": "multiple_choice", "method": "reading", "difficulty": "medium", "prompt": "They ___ dinner at 7 PM.", "options": ["eat", "eats", "is eat", "eating"], "correct_answer": "eat", "explanation": "Subject they (jamak) + verb dasar."},
+{"id": "q4", "type": "multiple_choice", "method": "reading", "difficulty": "medium", "prompt": "My dog ___ very loud.", "options": ["bark", "barks", "barking", "is bark"], "correct_answer": "barks", "explanation": "My dog tunggal + verb-s."},
+{"id": "q5", "type": "multiple_choice", "method": "reading", "difficulty": "hard", "prompt": "Which is correct?", "options": ["I am like pizza.", "I like pizza.", "I liking pizza.", "I likes pizza."], "correct_answer": "I like pizza.", "explanation": "Like sudah verb, tidak perlu am."},
+{"id": "q6", "type": "multiple_choice", "method": "reading", "difficulty": "hard", "prompt": "My cats ___ in the garden.", "options": ["play", "plays", "is play", "playing"], "correct_answer": "play", "explanation": "My cats jamak + verb dasar."}]
+}

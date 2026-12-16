@@ -144,6 +144,7 @@ export async function PracticePage(container, { id }) {
       document.body.appendChild(overlay);
     }
     async function handleSelfAssess(q, answer) {
+      if (q.type === 'speaking_prompt') { return handleSpeakingPopup(q, answer); }
       const analysis = analyzeWriting(answer, {
         type: q.writing_type || (q.type === 'speaking_prompt' ? 'speech' : 'general'),
         register: q.writing_register || 'formal',
@@ -195,6 +196,33 @@ export async function PracticePage(container, { id }) {
       ));
       document.body.appendChild(overlay);
     }
+    function handleSpeakingPopup(q, answer) {
+      const overlay = el('div', { class: 'modal-overlay' });
+      const save = async (isGood) => {
+        state.results.push({ question: q, answer, correct: isGood, self_assessed: true });
+        await saveQuestionAttempt({ lesson_id: id, question_id: q.id, answer, is_correct: isGood, method: 'speaking', difficulty: q.difficulty, self_assessed: true });
+        overlay.remove(); state.idx++; renderNext();
+      };
+      const passBtn = el('button', { class: 'btn btn-block mb-2' }, '✓ Sesuai rubric');
+      const failBtn = el('button', { class: 'btn btn-secondary btn-block' }, '✗ Perlu latihan');
+      passBtn.addEventListener('click', () => save(true));
+      failBtn.addEventListener('click', () => save(false));
+      overlay.appendChild(el('div', { class: 'modal-card' },
+        el('div', { class: 'modal-icon' }, '🎤'),
+        el('h2', { class: 'modal-title' }, 'Evaluasi Diri'),
+        q.model_answer ? el('div', { style: 'margin-bottom:14px' },
+          el('p', { class: 'text-sm muted mb-2', style: 'font-weight:600' }, 'Contoh jawaban:'),
+          el('p', { style: 'background:var(--bg);padding:10px;border-radius:8px;font-style:italic;font-size:0.88rem;line-height:1.6' }, q.model_answer)
+        ) : null,
+        q.rubric && q.rubric.length ? el('div', { style: 'margin-bottom:14px' },
+          el('p', { class: 'text-sm muted mb-2', style: 'font-weight:600' }, 'Checklist:'),
+          el('ul', { style: 'padding-left:20px;font-size:0.88rem;line-height:1.7' }, ...q.rubric.map(r => el('li', {}, r)))
+        ) : null,
+        passBtn, failBtn
+      ));
+      document.body.appendChild(overlay);
+    }
+
     async function showResults() {
       clear(questionContainer);
       stopSpeak();

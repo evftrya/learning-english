@@ -1,0 +1,9 @@
+{
+  "lesson_id": "a1-listening-simple-instructions",
+  "questions": [{"id": "q1", "type": "multiple_choice", "method": "reading", "difficulty": "easy", "prompt": "Turn ___ at the bank.", "options": ["left", "right", "up", "down"], "correct_answer": "left", "explanation": "Turn left = belok kiri."},
+{"id": "q2", "type": "multiple_choice", "method": "reading", "difficulty": "easy", "prompt": "Go ___.", "options": ["left", "right", "straight", "back"], "correct_answer": "straight", "explanation": "Go straight = jalan lurus."},
+{"id": "q3", "type": "multiple_choice", "method": "reading", "difficulty": "medium", "prompt": "The bank is ___ the left.", "options": ["on", "in", "at", "of"], "correct_answer": "on", "explanation": "on the left = di sebelah kiri."},
+{"id": "q4", "type": "multiple_choice", "method": "reading", "difficulty": "medium", "prompt": "___ at the traffic light.", "options": ["Stop", "Go", "Turn", "Wait"], "correct_answer": "Stop", "explanation": "Stop at the traffic light = berhenti di lampu merah."},
+{"id": "q5", "type": "multiple_choice", "method": "reading", "difficulty": "hard", "prompt": "Wait here ___ 5 minutes.", "options": ["for", "at", "in", "to"], "correct_answer": "for", "explanation": "Wait for 5 minutes = tunggu selama 5 menit."},
+{"id": "q6", "type": "multiple_choice", "method": "reading", "difficulty": "hard", "prompt": "Turn right at the ___.", "options": ["bank", "banking", "banked", "banks"], "correct_answer": "bank", "explanation": "the bank (singular). Banking=bisnis bank, banked=bentuk lampau."}]
+}

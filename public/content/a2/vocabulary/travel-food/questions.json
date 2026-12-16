@@ -1,0 +1,9 @@
+{
+  "lesson_id": "a2-vocabulary-travel-food",
+  "questions": [{"id": "q1", "type": "multiple_choice", "method": "reading", "difficulty": "easy", "prompt": "You need this to enter another country.", "options": ["passport", "menu", "bill", "receipt"], "correct_answer": "passport", "explanation": "Passport = paspor, syarat masuk negara lain."},
+{"id": "q2", "type": "multiple_choice", "method": "reading", "difficulty": "easy", "prompt": "You pay at the end of a meal. This paper is called ___.", "options": ["menu", "receipt", "bill", "ticket"], "correct_answer": "bill", "explanation": "Bill = tagihan (yang Anda bayar). Receipt = bukti bayar yang Anda terima setelah bayar."},
+{"id": "q3", "type": "multiple_choice", "method": "reading", "difficulty": "medium", "prompt": "A ___ reservation means you have booked a table in advance.", "options": ["hotel", "restaurant", "airport", "flight"], "correct_answer": "restaurant", "explanation": "Restaurant reservation = pesan meja di restoran."},
+{"id": "q4", "type": "multiple_choice", "method": "reading", "difficulty": "medium", "prompt": "My ___ was very heavy at the airport.", "options": ["passport", "luggage", "menu", "recipe"], "correct_answer": "luggage", "explanation": "Luggage = koper/barang bawaan. Bisa berat."},
+{"id": "q5", "type": "multiple_choice", "method": "reading", "difficulty": "hard", "prompt": "I asked for the ___, but the waiter brought the bill instead.", "options": ["receipt", "recipe", "menu", "reservation"], "correct_answer": "receipt", "explanation": "Receipt = bukti bayar. Bill = tagihan. Waiter bawa tagihan, tapi Anda minta bukti bayar -> receipt. Jebakan klasik."},
+{"id": "q6", "type": "multiple_choice", "method": "reading", "difficulty": "hard", "prompt": "This soup is too ___ — my mouth is burning!", "options": ["spicy", "sweet", "sour", "bitter"], "correct_answer": "spicy", "explanation": "Spicy = pedas, bikin mulut panas."}]
+}

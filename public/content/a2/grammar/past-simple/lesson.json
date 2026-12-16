@@ -1,0 +1,22 @@
+{
+  "id": "a2-grammar-past-simple",
+  "level": "A2",
+  "domain": "grammar",
+  "category": "Tense System",
+  "topic": "Past Simple Tense",
+  "subtopic": "Regular & irregular past",
+  "title": "Past Simple Tense",
+  "learning_objectives": ["Menguasai Past Simple Tense"],
+  "prerequisites": [],
+  "estimated_minutes": 12,
+  "difficulty": "medium",
+  "tags": ["a2", "grammar"],
+  "content_blocks": [
+    {"type": "explanation", "title": "Konsep", "text": "Past simple menyatakan kejadian selesai di masa lalu: I worked, she went, they saw. Penanda waktu: yesterday, last week, two days ago, in 2019."},
+    {"type": "common_mistake", "title": "Kesalahan", "text": "Kata kerja regular +ed (worked), irregular berubah total (go-went, see-saw). Jangan tambah did di kalimat positif."}
+  ],
+  "learning_methods": ["visual", "reading"],
+  "assessment_ref": "/content/a2/grammar/past-simple/questions.json",
+  "mastery_config": {"threshold": 0.85, "required_attempts": 3, "retention_days": 7},
+  "is_pre_assessable": true
+}

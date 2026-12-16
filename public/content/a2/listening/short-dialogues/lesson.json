@@ -1,0 +1,22 @@
+{
+  "id": "a2-listening-short-dialogues",
+  "level": "A2",
+  "domain": "listening",
+  "category": "Everyday Listening",
+  "topic": "Short Dialogues",
+  "subtopic": "Conversation comprehension",
+  "title": "Short Dialogues",
+  "learning_objectives": ["Menguasai Short Dialogues"],
+  "prerequisites": [],
+  "estimated_minutes": 12,
+  "difficulty": "medium",
+  "tags": ["a2", "listening"],
+  "content_blocks": [
+    {"type": "explanation", "title": "Konsep", "text": "Dialog pendek antara 2 orang: di toko, di kantor, di restoran, di bandara."},
+    {"type": "common_mistake", "title": "Kesalahan", "text": "Fokus pada siapa berbicara dan apa yang mereka butuhkan."}
+  ],
+  "learning_methods": ["visual", "reading"],
+  "assessment_ref": "/content/a2/listening/short-dialogues/questions.json",
+  "mastery_config": {"threshold": 0.85, "required_attempts": 3, "retention_days": 7},
+  "is_pre_assessable": true
+}

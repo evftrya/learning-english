@@ -1,0 +1,22 @@
+{
+  "id": "c2-grammar-nuanced-conditionals",
+  "level": "C2",
+  "domain": "grammar",
+  "category": "Mastery Grammar",
+  "topic": "Nuanced Conditionals & Inversion",
+  "subtopic": "Complex inversion",
+  "title": "Nuanced Conditionals & Inversion",
+  "learning_objectives": ["Menguasai Nuanced Conditionals & Inversion"],
+  "prerequisites": [],
+  "estimated_minutes": 15,
+  "difficulty": "hard",
+  "tags": ["c2", "grammar"],
+  "content_blocks": [
+    {"type": "explanation", "title": "Konsep", "text": "Conditionals tingkat tinggi: mixed conditionals (If I had studied, I would be a doctor now), inversion dalam formal writing (Were I you..., Had she known..., Should you need...)."},
+    {"type": "common_mistake", "title": "Kesalahan", "text": "Mixed conditional: gabungan type 2 + type 3. If + had + V3 (past), would + V1 (present). Inversion formal: Were I you (bukan If I were you)."}
+  ],
+  "learning_methods": ["visual", "reading"],
+  "assessment_ref": "/content/c2/grammar/nuanced-conditionals/questions.json",
+  "mastery_config": {"threshold": 0.85, "required_attempts": 3, "retention_days": 7},
+  "is_pre_assessable": true
+}

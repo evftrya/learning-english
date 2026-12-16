@@ -1,0 +1,9 @@
+{
+  "lesson_id": "a2-grammar-past-simple",
+  "questions": [{"id": "q1", "type": "multiple_choice", "method": "reading", "difficulty": "easy", "prompt": "I ___ to the cinema yesterday.", "options": ["go", "went", "goes", "going"], "correct_answer": "went", "explanation": "yesterday = past simple, go -> went."},
+{"id": "q2", "type": "multiple_choice", "method": "reading", "difficulty": "easy", "prompt": "She ___ a new dress last week.", "options": ["buy", "buys", "bought", "buying"], "correct_answer": "bought", "explanation": "last week = past simple, buy -> bought."},
+{"id": "q3", "type": "multiple_choice", "method": "reading", "difficulty": "medium", "prompt": "They ___ at home all day yesterday.", "options": ["stay", "stayed", "stays", "staying"], "correct_answer": "stayed", "explanation": "stay regular +ed."},
+{"id": "q4", "type": "multiple_choice", "method": "reading", "difficulty": "medium", "prompt": "We ___ a great movie last night.", "options": ["see", "saw", "seen", "sees"], "correct_answer": "saw", "explanation": "see -> saw (irregular). 'seen' salah karena past participle butuh have/has."},
+{"id": "q5", "type": "multiple_choice", "method": "reading", "difficulty": "hard", "prompt": "___ you ___ your homework yesterday?", "options": ["Did/do", "Did/did", "Did/done", "Do/do"], "correct_answer": "Did/do", "explanation": "Question past: Did + subject + V1. Do bukan did/done."},
+{"id": "q6", "type": "multiple_choice", "method": "reading", "difficulty": "hard", "prompt": "I did not ___ anything last weekend.", "options": ["do", "did", "done", "doing"], "correct_answer": "do", "explanation": "Negatif past: did not + V1 (do bukan did/done)."}]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "c2-writing-persuasive-advanced",
+  "level": "C2",
+  "domain": "writing",
+  "category": "Mastery Writing",
+  "topic": "Advanced Persuasive Writing",
+  "subtopic": "Nuanced arguments",
+  "title": "Advanced Persuasive Writing",
+  "learning_objectives": ["Menguasai Advanced Persuasive Writing"],
+  "prerequisites": [],
+  "estimated_minutes": 15,
+  "difficulty": "hard",
+  "tags": ["c2", "writing"],
+  "content_blocks": [
+    {"type": "explanation", "title": "Konsep", "text": "Tulisan persuasif C2: posisi jelas tanpa dogmatis, argumen nuanced, acknowledgment limitasi, retorika terkendali, tidak hiperbola."},
+    {"type": "common_mistake", "title": "Kesalahan", "text": "C2 writing menolak simplifikasi: 'The truth is more nuanced', 'It would be naive to suggest', 'A more defensible position would be...'"}
+  ],
+  "learning_methods": ["visual", "reading"],
+  "assessment_ref": "/content/c2/writing/persuasive-advanced/questions.json",
+  "mastery_config": {"threshold": 0.85, "required_attempts": 3, "retention_days": 7},
+  "is_pre_assessable": true
+}

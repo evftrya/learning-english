@@ -1,0 +1,22 @@
+{
+  "id": "c1-reading-academic-articles",
+  "level": "C1",
+  "domain": "reading",
+  "category": "Academic Reading",
+  "topic": "Academic Articles",
+  "subtopic": "Complex comprehension",
+  "title": "Academic Articles",
+  "learning_objectives": ["Menguasai Academic Articles"],
+  "prerequisites": [],
+  "estimated_minutes": 15,
+  "difficulty": "hard",
+  "tags": ["c1", "reading"],
+  "content_blocks": [
+    {"type": "explanation", "title": "Konsep", "text": "Artikel akademik 250-350 kata: abstrak, argumen, bukti, implikasi. Mengandung hedge (arguably, may, suggests) dan sinonim teknis."},
+    {"type": "common_mistake", "title": "Kesalahan", "text": "Perhatikan: 'arguably' = bisa diperdebatkan, bukan afirmasi kuat. 'Suggests' lebih lemah dari 'proves'."}
+  ],
+  "learning_methods": ["visual", "reading"],
+  "assessment_ref": "/content/c1/reading/academic-articles/questions.json",
+  "mastery_config": {"threshold": 0.85, "required_attempts": 3, "retention_days": 7},
+  "is_pre_assessable": true
+}

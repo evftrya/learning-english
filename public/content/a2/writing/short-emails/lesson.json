@@ -1,0 +1,22 @@
+{
+  "id": "a2-writing-short-emails",
+  "level": "A2",
+  "domain": "writing",
+  "category": "Everyday Writing",
+  "topic": "Short Emails",
+  "subtopic": "Informal emails",
+  "title": "Short Emails",
+  "learning_objectives": ["Menguasai Short Emails"],
+  "prerequisites": [],
+  "estimated_minutes": 12,
+  "difficulty": "medium",
+  "tags": ["a2", "writing"],
+  "content_blocks": [
+    {"type": "explanation", "title": "Konsep", "text": "Email pendek A2: 3-5 kalimat. Salam, isi, penutup. Bisa informal (Hi) atau semiformal (Dear)."},
+    {"type": "common_mistake", "title": "Kesalahan", "text": "Struktur: Hi [nama], ... Thanks, [nama]. Jangan lupa salam dan penutup."}
+  ],
+  "learning_methods": ["visual", "reading"],
+  "assessment_ref": "/content/a2/writing/short-emails/questions.json",
+  "mastery_config": {"threshold": 0.85, "required_attempts": 3, "retention_days": 7},
+  "is_pre_assessable": true
+}

@@ -1,0 +1,9 @@
+{
+  "lesson_id": "pre-a1-reading-simple-words",
+  "questions": [{"id": "q1", "type": "multiple_choice", "method": "reading", "difficulty": "easy", "prompt": "Which word means a fruit?", "options": ["apple", "cat", "book", "dog"], "correct_answer": "apple", "explanation": "Apple = apel, sejenis buah."},
+{"id": "q2", "type": "multiple_choice", "method": "reading", "difficulty": "easy", "prompt": "Which word is an animal?", "options": ["book", "cat", "apple", "egg"], "correct_answer": "cat", "explanation": "Cat = kucing, hewan."},
+{"id": "q3", "type": "multiple_choice", "method": "reading", "difficulty": "medium", "prompt": "You read a ___.", "options": ["apple", "book", "cat", "fish"], "correct_answer": "book", "explanation": "Book = buku, benda yang dibaca."},
+{"id": "q4", "type": "multiple_choice", "method": "reading", "difficulty": "medium", "prompt": "Which word starts with letter B?", "options": ["apple", "dog", "book", "cat"], "correct_answer": "book", "explanation": "Book dimulai dengan B. Apple=A, dog=D, cat=C."},
+{"id": "q5", "type": "multiple_choice", "method": "reading", "difficulty": "hard", "prompt": "Which word means something you eat?", "options": ["cat", "apple", "book", "dog"], "correct_answer": "apple", "explanation": "Apple dimakan. Cat, book, dog tidak dimakan."},
+{"id": "q6", "type": "multiple_choice", "method": "reading", "difficulty": "hard", "prompt": "Which word lives in water?", "options": ["dog", "book", "fish", "apple"], "correct_answer": "fish", "explanation": "Fish = ikan, hidup di air."}]
+}

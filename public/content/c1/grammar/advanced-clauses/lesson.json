@@ -1,0 +1,22 @@
+{
+  "id": "c1-grammar-advanced-clauses",
+  "level": "C1",
+  "domain": "grammar",
+  "category": "Advanced Grammar",
+  "topic": "Advanced Clause Structures",
+  "subtopic": "Inversion, cleft, relative",
+  "title": "Advanced Clause Structures",
+  "learning_objectives": ["Menguasai Advanced Clause Structures"],
+  "prerequisites": [],
+  "estimated_minutes": 15,
+  "difficulty": "hard",
+  "tags": ["c1", "grammar"],
+  "content_blocks": [
+    {"type": "explanation", "title": "Konsep", "text": "Struktur lanjutan: inversion (Never have I seen such beauty), cleft sentence (It was John who broke it), non-defining relative (The book, which was written in 1980, is a classic)."},
+    {"type": "common_mistake", "title": "Kesalahan", "text": "Inversion: setelah negative adverb di awal (Never, Rarely, Seldom), auxiliary sebelum subject. Rarely does she speak seperti ini."}
+  ],
+  "learning_methods": ["visual", "reading"],
+  "assessment_ref": "/content/c1/grammar/advanced-clauses/questions.json",
+  "mastery_config": {"threshold": 0.85, "required_attempts": 3, "retention_days": 7},
+  "is_pre_assessable": true
+}

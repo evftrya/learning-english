@@ -1,0 +1,22 @@
+{
+  "id": "c1-speaking-debates-presentations",
+  "level": "C1",
+  "domain": "speaking",
+  "category": "Advanced Speaking",
+  "topic": "Debates & Presentations",
+  "subtopic": "Formal argumentation",
+  "title": "Debates & Presentations",
+  "learning_objectives": ["Menguasai Debates & Presentations"],
+  "prerequisites": [],
+  "estimated_minutes": 15,
+  "difficulty": "hard",
+  "tags": ["c1", "speaking"],
+  "content_blocks": [
+    {"type": "explanation", "title": "Konsep", "text": "Presentasi dan debat C1: struktur klarifikasi (firstly, secondly, in contrast, to conclude), argumen berbukti, handling questions, rebuffing opposition."},
+    {"type": "common_mistake", "title": "Kesalahan", "text": "Jangan menyerang personal (ad hominem). Fokus pada argumen: 'Your point about X is valid, but Y evidence suggests...'"}
+  ],
+  "learning_methods": ["visual", "reading"],
+  "assessment_ref": "/content/c1/speaking/debates-presentations/questions.json",
+  "mastery_config": {"threshold": 0.85, "required_attempts": 3, "retention_days": 7},
+  "is_pre_assessable": true
+}

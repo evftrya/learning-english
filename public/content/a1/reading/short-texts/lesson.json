@@ -1,0 +1,22 @@
+{
+  "id": "a1-reading-short-texts",
+  "level": "A1",
+  "domain": "reading",
+  "category": "Everyday Reading",
+  "topic": "Short Daily Texts",
+  "subtopic": "Simple comprehension",
+  "title": "Short Daily Texts",
+  "learning_objectives": ["Menguasai Short Daily Texts"],
+  "prerequisites": [],
+  "estimated_minutes": 12,
+  "difficulty": "easy",
+  "tags": ["a1", "reading"],
+  "content_blocks": [
+    {"type": "explanation", "title": "Konsep", "text": "Teks pendek tentang rutinitas: bangun pagi, sarapan, bekerja, tidur."},
+    {"type": "common_mistake", "title": "Kesalahan", "text": "Baca cepat untuk main idea, bukan kata per kata."}
+  ],
+  "learning_methods": ["visual", "reading"],
+  "assessment_ref": "/content/a1/reading/short-texts/questions.json",
+  "mastery_config": {"threshold": 0.85, "required_attempts": 3, "retention_days": 7},
+  "is_pre_assessable": true
+}

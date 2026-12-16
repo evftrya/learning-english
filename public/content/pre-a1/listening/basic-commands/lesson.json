@@ -1,0 +1,22 @@
+{
+  "id": "pre-a1-listening-basic-commands",
+  "level": "Pre-A1",
+  "domain": "listening",
+  "category": "Foundations",
+  "topic": "Basic Commands",
+  "subtopic": "Listen and follow",
+  "title": "Basic Commands",
+  "learning_objectives": ["Menguasai Basic Commands"],
+  "prerequisites": [],
+  "estimated_minutes": 12,
+  "difficulty": "easy",
+  "tags": ["pre-a1", "listening"],
+  "content_blocks": [
+    {"type": "explanation", "title": "Konsep", "text": "Perintah dasar: sit down, stand up, open the door, close the book, come here."},
+    {"type": "common_mistake", "title": "Kesalahan", "text": "Perhatikan kata kunci: open/close = buka/tutup."}
+  ],
+  "learning_methods": ["visual", "reading"],
+  "assessment_ref": "/content/pre-a1/listening/basic-commands/questions.json",
+  "mastery_config": {"threshold": 0.85, "required_attempts": 3, "retention_days": 7},
+  "is_pre_assessable": true
+}

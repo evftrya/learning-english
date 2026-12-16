@@ -1,0 +1,22 @@
+{
+  "id": "c1-writing-academic-essays",
+  "level": "C1",
+  "domain": "writing",
+  "category": "Academic Writing",
+  "topic": "Academic Essays",
+  "subtopic": "Structured arguments",
+  "title": "Academic Essays",
+  "learning_objectives": ["Menguasai Academic Essays"],
+  "prerequisites": [],
+  "estimated_minutes": 15,
+  "difficulty": "hard",
+  "tags": ["c1", "writing"],
+  "content_blocks": [
+    {"type": "explanation", "title": "Konsep", "text": "Essay akademik C1: thesis spesifik, argumen berbukti, counter + rebuttal, kesimpulan dengan implikasi."},
+    {"type": "common_mistake", "title": "Kesalahan", "text": "Setiap klaim butuh bukti (data, citation, contoh). Thesis di akhir intro. Hindari 'I think' di essay akademik."}
+  ],
+  "learning_methods": ["visual", "reading"],
+  "assessment_ref": "/content/c1/writing/academic-essays/questions.json",
+  "mastery_config": {"threshold": 0.85, "required_attempts": 3, "retention_days": 7},
+  "is_pre_assessable": true
+}

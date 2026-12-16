@@ -1,0 +1,22 @@
+{
+  "id": "c2-speaking-nuanced-argumentation",
+  "level": "C2",
+  "domain": "speaking",
+  "category": "Mastery Speaking",
+  "topic": "Nuanced Argumentation",
+  "subtopic": "Precision & nuance",
+  "title": "Nuanced Argumentation",
+  "learning_objectives": ["Menguasai Nuanced Argumentation"],
+  "prerequisites": [],
+  "estimated_minutes": 15,
+  "difficulty": "hard",
+  "tags": ["c2", "speaking"],
+  "content_blocks": [
+    {"type": "explanation", "title": "Konsep", "text": "Argumentasi C2: menolak dikotomi, gunakan qualification, acknowledgment, dan reframing. Frasa khas: 'that rests on a questionable premise', 'a more defensible position would be', 'it would be naive to suggest'."},
+    {"type": "common_mistake", "title": "Kesalahan", "text": "Hindari absolut dan retorika. Kekuatan argumen C2 justru di acknowledgment dan reframe, bukan di nada yakin berlebihan."}
+  ],
+  "learning_methods": ["visual", "reading"],
+  "assessment_ref": "/content/c2/speaking/nuanced-argumentation/questions.json",
+  "mastery_config": {"threshold": 0.85, "required_attempts": 3, "retention_days": 7},
+  "is_pre_assessable": true
+}

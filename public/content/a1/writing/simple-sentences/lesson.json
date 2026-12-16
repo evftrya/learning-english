@@ -1,0 +1,22 @@
+{
+  "id": "a1-writing-simple-sentences",
+  "level": "A1",
+  "domain": "writing",
+  "category": "Basic Writing",
+  "topic": "Simple Sentences about Yourself",
+  "subtopic": "Personal intro",
+  "title": "Simple Sentences about Yourself",
+  "learning_objectives": ["Menguasai Simple Sentences about Yourself"],
+  "prerequisites": [],
+  "estimated_minutes": 12,
+  "difficulty": "easy",
+  "tags": ["a1", "writing"],
+  "content_blocks": [
+    {"type": "explanation", "title": "Konsep", "text": "Tulis kalimat sederhana: nama, umur, pekerjaan, hobi, alamat."},
+    {"type": "common_mistake", "title": "Kesalahan", "text": "Jangan lupa subject + verb + object: I have a brother (bukan I brother)."}
+  ],
+  "learning_methods": ["visual", "reading"],
+  "assessment_ref": "/content/a1/writing/simple-sentences/questions.json",
+  "mastery_config": {"threshold": 0.85, "required_attempts": 3, "retention_days": 7},
+  "is_pre_assessable": true
+}

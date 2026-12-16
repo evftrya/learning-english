@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-13",
+  "version": "2026-12-16",
   "lessons": [
     {
       "id": "a1-grammar-to-be",
@@ -12,6 +12,36 @@
       "path": "/content/a1/grammar/to-be/lesson.json"
     },
     {
+      "id": "a1-listening-simple-instructions",
+      "level": "A1",
+      "domain": "listening",
+      "topic": "Simple Instructions",
+      "title": "Simple Instructions",
+      "prerequisites": [],
+      "is_pre_assessable": true,
+      "path": "/content/a1/listening/simple-instructions/lesson.json"
+    },
+    {
+      "id": "a1-reading-short-texts",
+      "level": "A1",
+      "domain": "reading",
+      "topic": "Short Daily Texts",
+      "title": "Short Daily Texts",
+      "prerequisites": [],
+      "is_pre_assessable": true,
+      "path": "/content/a1/reading/short-texts/lesson.json"
+    },
+    {
+      "id": "a1-speaking-basic-conversations",
+      "level": "A1",
+      "domain": "speaking",
+      "topic": "Basic Conversations",
+      "title": "Basic Conversations",
+      "prerequisites": [],
+      "is_pre_assessable": true,
+      "path": "/content/a1/speaking/basic-conversations/lesson.json"
+    },
+    {
       "id": "a1-vocabulary-family-daily-life",
       "level": "A1",
       "domain": "vocabulary",
@@ -20,6 +50,76 @@
       "prerequisites": [],
       "is_pre_assessable": true,
       "path": "/content/a1/vocabulary/family-daily-life/lesson.json"
+    },
+    {
+      "id": "a1-writing-simple-sentences",
+      "level": "A1",
+      "domain": "writing",
+      "topic": "Simple Sentences about Yourself",
+      "title": "Simple Sentences about Yourself",
+      "prerequisites": [],
+      "is_pre_assessable": true,
+      "path": "/content/a1/writing/simple-sentences/lesson.json"
+    },
+    {
+      "id": "a2-grammar-past-simple",
+      "level": "A2",
+      "domain": "grammar",
+      "topic": "Past Simple Tense",
+      "title": "Past Simple Tense",
+      "prerequisites": [],
+      "is_pre_assessable": true,
+      "path": "/content/a2/grammar/past-simple/lesson.json"
+    },
+    {
+      "id": "a2-listening-short-dialogues",
+      "level": "A2",
+      "domain": "listening",
+      "topic": "Short Dialogues",
+      "title": "Short Dialogues",
+      "prerequisites": [],
+      "is_pre_assessable": true,
+      "path": "/content/a2/listening/short-dialogues/lesson.json"
+    },
+    {
+      "id": "a2-reading-everyday-stories",
+      "level": "A2",
+      "domain": "reading",
+      "topic": "Everyday Stories",
+      "title": "Everyday Stories",
+      "prerequisites": [],
+      "is_pre_assessable": true,
+      "path": "/content/a2/reading/everyday-stories/lesson.json"
+    },
+    {
+      "id": "a2-speaking-everyday-topics",
+      "level": "A2",
+      "domain": "speaking",
+      "topic": "Everyday Topics",
+      "title": "Everyday Topics",
+      "prerequisites": [],
+      "is_pre_assessable": true,
+      "path": "/content/a2/speaking/everyday-topics/lesson.json"
+    },
+    {
+      "id": "a2-vocabulary-travel-food",
+      "level": "A2",
+      "domain": "vocabulary",
+      "topic": "Travel & Food",
+      "title": "Travel & Food",
+      "prerequisites": [],
+      "is_pre_assessable": true,
+      "path": "/content/a2/vocabulary/travel-food/lesson.json"
+    },
+    {
+      "id": "a2-writing-short-emails",
+      "level": "A2",
+      "domain": "writing",
+      "topic": "Short Emails",
+      "title": "Short Emails",
+      "prerequisites": [],
+      "is_pre_assessable": true,
+      "path": "/content/a2/writing/short-emails/lesson.json"
     },
     {
       "id": "b1-grammar-tenses-present-perfect-vs-past-simple",
@@ -82,6 +182,16 @@
       "path": "/content/b1/writing/emails-messages/lesson.json"
     },
     {
+      "id": "b2-grammar-passive-conditionals",
+      "level": "B2",
+      "domain": "grammar",
+      "topic": "Passive Voice & Conditionals",
+      "title": "Passive Voice & Conditionals",
+      "prerequisites": [],
+      "is_pre_assessable": true,
+      "path": "/content/b2/grammar/passive-conditionals/lesson.json"
+    },
+    {
       "id": "b2-listening-urban-farming",
       "level": "B2",
       "domain": "listening",
@@ -132,6 +242,126 @@
       "path": "/content/b2/writing/argumentative-essay/lesson.json"
     },
     {
+      "id": "c1-grammar-advanced-clauses",
+      "level": "C1",
+      "domain": "grammar",
+      "topic": "Advanced Clause Structures",
+      "title": "Advanced Clause Structures",
+      "prerequisites": [],
+      "is_pre_assessable": true,
+      "path": "/content/c1/grammar/advanced-clauses/lesson.json"
+    },
+    {
+      "id": "c1-listening-academic-lectures",
+      "level": "C1",
+      "domain": "listening",
+      "topic": "Academic Lectures",
+      "title": "Academic Lectures",
+      "prerequisites": [],
+      "is_pre_assessable": true,
+      "path": "/content/c1/listening/academic-lectures/lesson.json"
+    },
+    {
+      "id": "c1-reading-academic-articles",
+      "level": "C1",
+      "domain": "reading",
+      "topic": "Academic Articles",
+      "title": "Academic Articles",
+      "prerequisites": [],
+      "is_pre_assessable": true,
+      "path": "/content/c1/reading/academic-articles/lesson.json"
+    },
+    {
+      "id": "c1-speaking-debates-presentations",
+      "level": "C1",
+      "domain": "speaking",
+      "topic": "Debates & Presentations",
+      "title": "Debates & Presentations",
+      "prerequisites": [],
+      "is_pre_assessable": true,
+      "path": "/content/c1/speaking/debates-presentations/lesson.json"
+    },
+    {
+      "id": "c1-vocabulary-academic-collocations",
+      "level": "C1",
+      "domain": "vocabulary",
+      "topic": "Academic Collocations",
+      "title": "Academic Collocations",
+      "prerequisites": [],
+      "is_pre_assessable": true,
+      "path": "/content/c1/vocabulary/academic-collocations/lesson.json"
+    },
+    {
+      "id": "c1-writing-academic-essays",
+      "level": "C1",
+      "domain": "writing",
+      "topic": "Academic Essays",
+      "title": "Academic Essays",
+      "prerequisites": [],
+      "is_pre_assessable": true,
+      "path": "/content/c1/writing/academic-essays/lesson.json"
+    },
+    {
+      "id": "c2-grammar-nuanced-conditionals",
+      "level": "C2",
+      "domain": "grammar",
+      "topic": "Nuanced Conditionals & Inversion",
+      "title": "Nuanced Conditionals & Inversion",
+      "prerequisites": [],
+      "is_pre_assessable": true,
+      "path": "/content/c2/grammar/nuanced-conditionals/lesson.json"
+    },
+    {
+      "id": "c2-listening-complex-discussions",
+      "level": "C2",
+      "domain": "listening",
+      "topic": "Complex Academic Discussions",
+      "title": "Complex Academic Discussions",
+      "prerequisites": [],
+      "is_pre_assessable": true,
+      "path": "/content/c2/listening/complex-discussions/lesson.json"
+    },
+    {
+      "id": "c2-reading-literary-passages",
+      "level": "C2",
+      "domain": "reading",
+      "topic": "Complex Literary Passages",
+      "title": "Complex Literary Passages",
+      "prerequisites": [],
+      "is_pre_assessable": true,
+      "path": "/content/c2/reading/literary-passages/lesson.json"
+    },
+    {
+      "id": "c2-speaking-nuanced-argumentation",
+      "level": "C2",
+      "domain": "speaking",
+      "topic": "Nuanced Argumentation",
+      "title": "Nuanced Argumentation",
+      "prerequisites": [],
+      "is_pre_assessable": true,
+      "path": "/content/c2/speaking/nuanced-argumentation/lesson.json"
+    },
+    {
+      "id": "c2-vocabulary-nuanced-words",
+      "level": "C2",
+      "domain": "vocabulary",
+      "topic": "Nuanced Academic Vocabulary",
+      "title": "Nuanced Academic Vocabulary",
+      "prerequisites": [],
+      "is_pre_assessable": true,
+      "path": "/content/c2/vocabulary/nuanced-words/lesson.json"
+    },
+    {
+      "id": "c2-writing-persuasive-advanced",
+      "level": "C2",
+      "domain": "writing",
+      "topic": "Advanced Persuasive Writing",
+      "title": "Advanced Persuasive Writing",
+      "prerequisites": [],
+      "is_pre_assessable": true,
+      "path": "/content/c2/writing/persuasive-advanced/lesson.json"
+    },
+    {
       "id": "pre-a1-alphabet",
       "level": "Pre-A1",
       "domain": "vocabulary",
@@ -140,16 +370,74 @@
       "prerequisites": [],
       "is_pre_assessable": true,
       "path": "/content/pre-a1/alphabet/lesson.json"
+    },
+    {
+      "id": "pre-a1-grammar-basic-sentences",
+      "level": "Pre-A1",
+      "domain": "grammar",
+      "topic": "Basic Sentence Structure",
+      "title": "Basic Sentence Structure",
+      "prerequisites": [],
+      "is_pre_assessable": true,
+      "path": "/content/pre-a1/grammar/basic-sentences/lesson.json"
+    },
+    {
+      "id": "pre-a1-listening-basic-commands",
+      "level": "Pre-A1",
+      "domain": "listening",
+      "topic": "Basic Commands",
+      "title": "Basic Commands",
+      "prerequisites": [],
+      "is_pre_assessable": true,
+      "path": "/content/pre-a1/listening/basic-commands/lesson.json"
+    },
+    {
+      "id": "pre-a1-reading-simple-words",
+      "level": "Pre-A1",
+      "domain": "reading",
+      "topic": "Simple Words",
+      "title": "Simple Words",
+      "prerequisites": [],
+      "is_pre_assessable": true,
+      "path": "/content/pre-a1/reading/simple-words/lesson.json"
+    },
+    {
+      "id": "pre-a1-speaking-greetings",
+      "level": "Pre-A1",
+      "domain": "speaking",
+      "topic": "Say Hello & Greet",
+      "title": "Say Hello & Greet",
+      "prerequisites": [],
+      "is_pre_assessable": true,
+      "path": "/content/pre-a1/speaking/greetings/lesson.json"
+    },
+    {
+      "id": "pre-a1-writing-name-words",
+      "level": "Pre-A1",
+      "domain": "writing",
+      "topic": "Write Your Name & Simple Words",
+      "title": "Write Your Name & Simple Words",
+      "prerequisites": [],
+      "is_pre_assessable": true,
+      "path": "/content/pre-a1/writing/name-words/lesson.json"
     }
   ],
   "prerequisite_for": {},
   "levels": [
     "A1",
+    "A2",
     "B1",
     "B2",
+    "C1",
+    "C2",
     "Pre-A1"
   ],
   "pre_a1_lessons": [
-    "pre-a1-alphabet"
+    "pre-a1-alphabet",
+    "pre-a1-grammar-basic-sentences",
+    "pre-a1-listening-basic-commands",
+    "pre-a1-reading-simple-words",
+    "pre-a1-speaking-greetings",
+    "pre-a1-writing-name-words"
   ]
 }

@@ -1,0 +1,22 @@
+{
+  "id": "c2-reading-literary-passages",
+  "level": "C2",
+  "domain": "reading",
+  "category": "Advanced Reading",
+  "topic": "Complex Literary Passages",
+  "subtopic": "Literary nuance",
+  "title": "Complex Literary Passages",
+  "learning_objectives": ["Menguasai Complex Literary Passages"],
+  "prerequisites": [],
+  "estimated_minutes": 15,
+  "difficulty": "hard",
+  "tags": ["c2", "reading"],
+  "content_blocks": [
+    {"type": "explanation", "title": "Konsep", "text": "Teks sastra 300-400 kata dengan majas, ironi, dan nuansa. Soal menguji inferensi, tone, dan konteks historis."},
+    {"type": "common_mistake", "title": "Kesalahan", "text": "Perhatikan: ironi sering ditandai kata-kata positif tapi konteks negatif (atau sebaliknya). Tone: satirical, elegiac, sardonic."}
+  ],
+  "learning_methods": ["visual", "reading"],
+  "assessment_ref": "/content/c2/reading/literary-passages/questions.json",
+  "mastery_config": {"threshold": 0.85, "required_attempts": 3, "retention_days": 7},
+  "is_pre_assessable": true
+}

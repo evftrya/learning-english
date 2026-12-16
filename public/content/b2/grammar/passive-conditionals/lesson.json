@@ -1,0 +1,22 @@
+{
+  "id": "b2-grammar-passive-conditionals",
+  "level": "B2",
+  "domain": "grammar",
+  "category": "Advanced Grammar",
+  "topic": "Passive Voice & Conditionals",
+  "subtopic": "Complex structures",
+  "title": "Passive Voice & Conditionals",
+  "learning_objectives": ["Menguasai Passive Voice & Conditionals"],
+  "prerequisites": [],
+  "estimated_minutes": 12,
+  "difficulty": "hard",
+  "tags": ["b2", "grammar"],
+  "content_blocks": [
+    {"type": "explanation", "title": "Konsep", "text": "Passive voice: be + past participle (The report was written). Conditionals: 0 (general truths), 1 (real future), 2 (hypothetical present), 3 (hypothetical past)."},
+    {"type": "common_mistake", "title": "Kesalahan", "text": "Passive butuh V3 (written, made, done). Conditionals: If + past, would + V1 (tipe 2). If + had + V3, would have + V3 (tipe 3)."}
+  ],
+  "learning_methods": ["visual", "reading"],
+  "assessment_ref": "/content/b2/grammar/passive-conditionals/questions.json",
+  "mastery_config": {"threshold": 0.85, "required_attempts": 3, "retention_days": 7},
+  "is_pre_assessable": true
+}

@@ -1,0 +1,22 @@
+{
+  "id": "pre-a1-grammar-basic-sentences",
+  "level": "Pre-A1",
+  "domain": "grammar",
+  "category": "Foundations",
+  "topic": "Basic Sentence Structure",
+  "subtopic": "Subject + Verb",
+  "title": "Basic Sentence Structure",
+  "learning_objectives": ["Menguasai Basic Sentence Structure"],
+  "prerequisites": [],
+  "estimated_minutes": 12,
+  "difficulty": "easy",
+  "tags": ["pre-a1", "grammar"],
+  "content_blocks": [
+    {"type": "explanation", "title": "Konsep", "text": "Kalimat Inggris sederhana: Subject + Verb. Contoh: I run. She sings. They eat."},
+    {"type": "common_mistake", "title": "Kesalahan", "text": "Jangan tambah is/am sebelum verb: SALAH I am run, BENAR I run."}
+  ],
+  "learning_methods": ["visual", "reading"],
+  "assessment_ref": "/content/pre-a1/grammar/basic-sentences/questions.json",
+  "mastery_config": {"threshold": 0.85, "required_attempts": 3, "retention_days": 7},
+  "is_pre_assessable": true
+}

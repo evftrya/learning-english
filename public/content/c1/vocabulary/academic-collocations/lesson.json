@@ -1,0 +1,22 @@
+{
+  "id": "c1-vocabulary-academic-collocations",
+  "level": "C1",
+  "domain": "vocabulary",
+  "category": "Advanced Vocabulary",
+  "topic": "Academic Collocations",
+  "subtopic": "Precision words",
+  "title": "Academic Collocations",
+  "learning_objectives": ["Menguasai Academic Collocations"],
+  "prerequisites": [],
+  "estimated_minutes": 15,
+  "difficulty": "hard",
+  "tags": ["c1", "vocabulary"],
+  "content_blocks": [
+    {"type": "explanation", "title": "Konsep", "text": "Collocations akademik: conduct research, draw a conclusion, make an assumption, take into account, bridge the gap, shed light on."},
+    {"type": "common_mistake", "title": "Kesalahan", "text": "Kata kerja yang tepat untuk kata benda yang tepat: 'do research' SALAH, 'conduct research' BENAR."}
+  ],
+  "learning_methods": ["visual", "reading"],
+  "assessment_ref": "/content/c1/vocabulary/academic-collocations/questions.json",
+  "mastery_config": {"threshold": 0.85, "required_attempts": 3, "retention_days": 7},
+  "is_pre_assessable": true
+}

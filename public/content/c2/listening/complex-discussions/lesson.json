@@ -1,0 +1,22 @@
+{
+  "id": "c2-listening-complex-discussions",
+  "level": "C2",
+  "domain": "listening",
+  "category": "Advanced Listening",
+  "topic": "Complex Academic Discussions",
+  "subtopic": "Panel comprehension",
+  "title": "Complex Academic Discussions",
+  "learning_objectives": ["Menguasai Complex Academic Discussions"],
+  "prerequisites": [],
+  "estimated_minutes": 15,
+  "difficulty": "hard",
+  "tags": ["c2", "listening"],
+  "content_blocks": [
+    {"type": "explanation", "title": "Konsep", "text": "Diskusi panel: multi-speaker, argumen berbenturan, tone akademik. Mengandung hedging (could be argued, might be construed), qualifications."},
+    {"type": "common_mistake", "title": "Kesalahan", "text": "Perhatikan siapa yang setuju, siapa yang kontra. Hedge: 'it could be argued that', 'to some extent', 'arguably'."}
+  ],
+  "learning_methods": ["visual", "reading"],
+  "assessment_ref": "/content/c2/listening/complex-discussions/questions.json",
+  "mastery_config": {"threshold": 0.85, "required_attempts": 3, "retention_days": 7},
+  "is_pre_assessable": true
+}

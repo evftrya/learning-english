@@ -1,0 +1,22 @@
+{
+  "id": "a1-listening-simple-instructions",
+  "level": "A1",
+  "domain": "listening",
+  "category": "Everyday Listening",
+  "topic": "Simple Instructions",
+  "subtopic": "Listen and follow",
+  "title": "Simple Instructions",
+  "learning_objectives": ["Menguasai Simple Instructions"],
+  "prerequisites": [],
+  "estimated_minutes": 12,
+  "difficulty": "easy",
+  "tags": ["a1", "listening"],
+  "content_blocks": [
+    {"type": "explanation", "title": "Konsep", "text": "Instruksi sederhana: turn left, turn right, go straight, stop, wait."},
+    {"type": "common_mistake", "title": "Kesalahan", "text": "Perhatikan arah: left=kiri, right=kanan."}
+  ],
+  "learning_methods": ["visual", "reading"],
+  "assessment_ref": "/content/a1/listening/simple-instructions/questions.json",
+  "mastery_config": {"threshold": 0.85, "required_attempts": 3, "retention_days": 7},
+  "is_pre_assessable": true
+}

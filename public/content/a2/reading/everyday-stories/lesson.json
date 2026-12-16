@@ -1,0 +1,22 @@
+{
+  "id": "a2-reading-everyday-stories",
+  "level": "A2",
+  "domain": "reading",
+  "category": "Everyday Reading",
+  "topic": "Everyday Stories",
+  "subtopic": "Story comprehension",
+  "title": "Everyday Stories",
+  "learning_objectives": ["Menguasai Everyday Stories"],
+  "prerequisites": [],
+  "estimated_minutes": 12,
+  "difficulty": "medium",
+  "tags": ["a2", "reading"],
+  "content_blocks": [
+    {"type": "explanation", "title": "Konsep", "text": "Cerita pendek tentang kejadian sehari-hari: pergi ke toko, bertemu teman, kehilangan barang."},
+    {"type": "common_mistake", "title": "Kesalahan", "text": "Fokus pada siapa, apa, di mana, kapan, kenapa."}
+  ],
+  "learning_methods": ["visual", "reading"],
+  "assessment_ref": "/content/a2/reading/everyday-stories/questions.json",
+  "mastery_config": {"threshold": 0.85, "required_attempts": 3, "retention_days": 7},
+  "is_pre_assessable": true
+}

@@ -1,0 +1,22 @@
+{
+  "id": "pre-a1-reading-simple-words",
+  "level": "Pre-A1",
+  "domain": "reading",
+  "category": "Foundations",
+  "topic": "Simple Words",
+  "subtopic": "Word recognition",
+  "title": "Simple Words",
+  "learning_objectives": ["Menguasai Simple Words"],
+  "prerequisites": [],
+  "estimated_minutes": 12,
+  "difficulty": "easy",
+  "tags": ["pre-a1", "reading"],
+  "content_blocks": [
+    {"type": "explanation", "title": "Konsep", "text": "Kosakata dasar: apple, book, cat, dog, egg, fish. Baca kata dan pahami artinya."},
+    {"type": "common_mistake", "title": "Kesalahan", "text": "Jangan bingung huruf besar/kecil: Apple dan apple sama."}
+  ],
+  "learning_methods": ["visual", "reading"],
+  "assessment_ref": "/content/pre-a1/reading/simple-words/questions.json",
+  "mastery_config": {"threshold": 0.85, "required_attempts": 3, "retention_days": 7},
+  "is_pre_assessable": true
+}

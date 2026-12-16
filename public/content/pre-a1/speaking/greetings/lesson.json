@@ -1,0 +1,22 @@
+{
+  "id": "pre-a1-speaking-greetings",
+  "level": "Pre-A1",
+  "domain": "speaking",
+  "category": "Foundations",
+  "topic": "Say Hello & Greet",
+  "subtopic": "Basic greetings",
+  "title": "Say Hello & Greet",
+  "learning_objectives": ["Menguasai Say Hello & Greet"],
+  "prerequisites": [],
+  "estimated_minutes": 12,
+  "difficulty": "easy",
+  "tags": ["pre-a1", "speaking"],
+  "content_blocks": [
+    {"type": "explanation", "title": "Konsep", "text": "Sapaan dasar: Hello, Hi, Good morning, Good afternoon, Good night, Goodbye, Thank you."},
+    {"type": "common_mistake", "title": "Kesalahan", "text": "Good morning dipakai sampai jam 12, setelahnya good afternoon."}
+  ],
+  "learning_methods": ["visual", "reading"],
+  "assessment_ref": "/content/pre-a1/speaking/greetings/questions.json",
+  "mastery_config": {"threshold": 0.85, "required_attempts": 3, "retention_days": 7},
+  "is_pre_assessable": true
+}

@@ -1,0 +1,9 @@
+{
+  "lesson_id": "pre-a1-listening-basic-commands",
+  "questions": [{"id": "q1", "type": "multiple_choice", "method": "reading", "difficulty": "easy", "prompt": "Stand ___.", "options": ["down", "up", "here", "there"], "correct_answer": "up", "explanation": "Stand up = berdiri. Stand down = tidak umum di perintah dasar."},
+{"id": "q2", "type": "multiple_choice", "method": "reading", "difficulty": "easy", "prompt": "Sit ___.", "options": ["up", "down", "here", "over"], "correct_answer": "down", "explanation": "Sit down = duduk."},
+{"id": "q3", "type": "multiple_choice", "method": "reading", "difficulty": "medium", "prompt": "___ the door.", "options": ["Open", "Sit", "Stand", "Read"], "correct_answer": "Open", "explanation": "Open the door = buka pintu."},
+{"id": "q4", "type": "multiple_choice", "method": "reading", "difficulty": "medium", "prompt": "___ the book.", "options": ["Close", "Stand", "Sit", "Come"], "correct_answer": "Close", "explanation": "Close the book = tutup buku."},
+{"id": "q5", "type": "multiple_choice", "method": "reading", "difficulty": "hard", "prompt": "Which command means 'come to me'?", "options": ["Come here", "Go there", "Sit down", "Stand up"], "correct_answer": "Come here", "explanation": "Come here = datang ke sini."},
+{"id": "q6", "type": "multiple_choice", "method": "reading", "difficulty": "hard", "prompt": "Teacher says 'Listen!' What do you do?", "options": ["Talk loudly", "Pay attention to sounds", "Run around", "Close eyes"], "correct_answer": "Pay attention to sounds", "explanation": "Listen = dengarkan, perhatikan suara."}]
+}

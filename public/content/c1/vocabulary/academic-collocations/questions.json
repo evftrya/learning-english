@@ -1,0 +1,9 @@
+{
+  "lesson_id": "c1-vocabulary-academic-collocations",
+  "questions": [{"id": "q1", "type": "multiple_choice", "method": "reading", "difficulty": "easy", "prompt": "The researchers ___ extensive research on climate change.", "options": ["did", "conducted", "made", "took"], "correct_answer": "conducted", "explanation": "Collocation: conduct research (bukan do/make)."},
+{"id": "q2", "type": "multiple_choice", "method": "reading", "difficulty": "easy", "prompt": "From the data, we can ___ a conclusion.", "options": ["do", "draw", "make", "take"], "correct_answer": "draw", "explanation": "Collocation: draw a conclusion."},
+{"id": "q3", "type": "multiple_choice", "method": "reading", "difficulty": "medium", "prompt": "The study ___ light on the causes of the disease.", "options": ["sheds", "makes", "does", "takes"], "correct_answer": "sheds", "explanation": "Collocation: shed light on = menjelaskan/menerangi."},
+{"id": "q4", "type": "multiple_choice", "method": "reading", "difficulty": "medium", "prompt": "We must ___ all factors into account.", "options": ["bring", "take", "put", "make"], "correct_answer": "take", "explanation": "Collocation: take into account = mempertimbangkan."},
+{"id": "q5", "type": "multiple_choice", "method": "reading", "difficulty": "hard", "prompt": "Her research helps ___ the gap between theory and practice.", "options": ["close", "bridge", "build", "cross"], "correct_answer": "bridge", "explanation": "Collocation: bridge the gap (bukan close/build/cross)."},
+{"id": "q6", "type": "multiple_choice", "method": "reading", "difficulty": "hard", "prompt": "The committee ___ an assumption that proved incorrect.", "options": ["made", "did", "conducted", "drew"], "correct_answer": "made", "explanation": "Collocation: make an assumption. Bukan do/conduct/draw."}]
+}

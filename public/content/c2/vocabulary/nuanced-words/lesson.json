@@ -1,0 +1,22 @@
+{
+  "id": "c2-vocabulary-nuanced-words",
+  "level": "C2",
+  "domain": "vocabulary",
+  "category": "Mastery Vocabulary",
+  "topic": "Nuanced Academic Vocabulary",
+  "subtopic": "C2 precision",
+  "title": "Nuanced Academic Vocabulary",
+  "learning_objectives": ["Menguasai Nuanced Academic Vocabulary"],
+  "prerequisites": [],
+  "estimated_minutes": 15,
+  "difficulty": "hard",
+  "tags": ["c2", "vocabulary"],
+  "content_blocks": [
+    {"type": "explanation", "title": "Konsep", "text": "Kata-kata bernuansa mirip: cogent vs coherent, egregious vs flagrant, precarious vs vulnerable, corroborate vs collaborate, obfuscate vs obscure, salient vs prominent, ubiquitous vs prevalent, unctuous vs uncouth."},
+    {"type": "common_mistake", "title": "Kesalahan", "text": "Cogent = meyakinkan (argumen). Coherent = koheren (terstruktur). Egregious = sangat buruk (biasanya tentang pelanggaran). Flagrant = terang-terangan (pelanggaran)."}
+  ],
+  "learning_methods": ["visual", "reading"],
+  "assessment_ref": "/content/c2/vocabulary/nuanced-words/questions.json",
+  "mastery_config": {"threshold": 0.85, "required_attempts": 3, "retention_days": 7},
+  "is_pre_assessable": true
+}

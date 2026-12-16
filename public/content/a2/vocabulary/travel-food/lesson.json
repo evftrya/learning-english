@@ -1,0 +1,22 @@
+{
+  "id": "a2-vocabulary-travel-food",
+  "level": "A2",
+  "domain": "vocabulary",
+  "category": "Everyday Topics",
+  "topic": "Travel & Food",
+  "subtopic": "Travel vocab",
+  "title": "Travel & Food",
+  "learning_objectives": ["Menguasai Travel & Food"],
+  "prerequisites": [],
+  "estimated_minutes": 12,
+  "difficulty": "medium",
+  "tags": ["a2", "vocabulary"],
+  "content_blocks": [
+    {"type": "explanation", "title": "Konsep", "text": "Kosakata travel: airport, ticket, luggage, passport, hotel, restaurant, menu, reservation, bill, receipt. Kosakata food: appetizer, main course, dessert, vegetarian, spicy, bill."},
+    {"type": "common_mistake", "title": "Kesalahan", "text": "Perhatikan: 'receipt' diucapkan /ri-SIT/ (p diam), beda dengan 'recipe' /RE-si-pi/."}
+  ],
+  "learning_methods": ["visual", "reading"],
+  "assessment_ref": "/content/a2/vocabulary/travel-food/questions.json",
+  "mastery_config": {"threshold": 0.85, "required_attempts": 3, "retention_days": 7},
+  "is_pre_assessable": true
+}

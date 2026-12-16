@@ -1,0 +1,9 @@
+{
+  "lesson_id": "c1-grammar-advanced-clauses",
+  "questions": [{"id": "q1", "type": "multiple_choice", "method": "reading", "difficulty": "easy", "prompt": "Never ___ such a beautiful sunset.", "options": ["I have seen", "have I seen", "I saw", "did I see"], "correct_answer": "have I seen", "explanation": "Inversion: Never + auxiliary + subject + V3."},
+{"id": "q2", "type": "multiple_choice", "method": "reading", "difficulty": "easy", "prompt": "The book, ___ was written in 1980, is a classic.", "options": ["that", "which", "who", "what"], "correct_answer": "which", "explanation": "Non-defining relative (ada koma) gunakan which untuk benda, bukan that."},
+{"id": "q3", "type": "multiple_choice", "method": "reading", "difficulty": "medium", "prompt": "It was John ___ broke the vase.", "options": ["that", "who", "which", "what"], "correct_answer": "who", "explanation": "Cleft sentence untuk orang: It was John who. 'That' juga bisa tapi formal."},
+{"id": "q4", "type": "multiple_choice", "method": "reading", "difficulty": "medium", "prompt": "Rarely ___ such dedication in young people.", "options": ["we see", "do we see", "we do see", "see we"], "correct_answer": "do we see", "explanation": "Inversion: Rarely + do/does + subject + V1."},
+{"id": "q5", "type": "multiple_choice", "method": "reading", "difficulty": "hard", "prompt": "Not only ___ the exam, but she also got the highest score.", "options": ["she passed", "did she pass", "she did pass", "passed she"], "correct_answer": "did she pass", "explanation": "Inversion dengan Not only: Not only + did + subject + V1."},
+{"id": "q6", "type": "multiple_choice", "method": "reading", "difficulty": "hard", "prompt": "The proposal, ___ was submitted last week, is still under review.", "options": ["that", "which", "what", "who"], "correct_answer": "which", "explanation": "Non-defining relative (ada koma) - selalu which untuk benda. 'That' tidak boleh setelah koma."}]
+}
