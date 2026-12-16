@@ -3,6 +3,7 @@ import { getLatestAssessment, getAllLessonProgress, getProfile } from '../storag
 import { loadManifest } from '../adaptive-engine/curriculum.js';
 import { generateLearningPath } from '../adaptive-engine/learning-path.js';
 const ALL_DOMAINS = ['grammar', 'vocabulary', 'reading', 'listening', 'writing', 'speaking'];
+const SELF_ASSESSED = new Set(['writing', 'speaking']);
 export async function PathPage(container) {
   const [assessment, progressList, profile, manifest] = await Promise.all([
     getLatestAssessment(), getAllLessonProgress(), getProfile(), loadManifest()
@@ -27,13 +28,12 @@ export async function PathPage(container) {
     el('div', { class: 'domain-grid' },
       ...ALL_DOMAINS.map(d => {
         const lvl = assessment.domain_levels?.[d];
-        const isMeasured = !!lvl;
+        const isSelf = SELF_ASSESSED.has(d);
         return el('div', { class: 'domain-card' + (focusSet.has(d) ? ' focus' : '') },
           el('div', { class: 'dom-name' }, d),
-          el('div', { class: 'dom-level' }, isMeasured ? lvl : '—'),
-          !isMeasured
-            ? el('div', { class: 'text-sm muted', style: 'font-size:0.65rem;margin-top:2px' }, 'belum diukur')
-            : (focusSet.has(d) ? el('div', { class: 'text-sm', style: 'color:var(--warning)' }, 'Fokus') : null)
+          el('div', { class: 'dom-level' }, lvl || '—'),
+          isSelf ? el('div', { class: 'text-sm', style: 'font-size:0.6rem;color:var(--warning);margin-top:2px' }, 'self-assess') : null,
+          focusSet.has(d) && !isSelf ? el('div', { class: 'text-sm', style: 'color:var(--warning)' }, 'Fokus') : null
         );
       })
     )

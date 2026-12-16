@@ -3,6 +3,7 @@ import { loadManifest, getLessonById } from '../adaptive-engine/curriculum.js';
 import { saveQuestionAttempt } from '../storage/repository.js';
 import { evaluateLessonMastery } from '../adaptive-engine/mastery.js';
 import { renderQuestion, isCorrect } from '../components/QuestionRenderer.js';
+import { speak, stop as stopSpeak } from '../utils/tts.js';
 const SESSION_SIZE = 10;
 function shuffle(arr) {
   const a = [...arr];
@@ -31,7 +32,7 @@ export async function PracticePage(container, { id }) {
   const base = import.meta.env.BASE_URL || '/';
   const cleanPath = meta.path.replace(/^\//, '').replace('lesson.json', 'questions.json');
   const res = await fetch(`${base}${cleanPath}`);
-  if (!res.ok) { container.innerHTML = '<div class="card"><p>Soal tidak ditemukan.</p></div>'; return; }
+  if (!res.ok) { container.innerHTML = '<div class="card"><p>Soal tidak ditemukan</p></div>'; return; }
   const bank = await res.json();
   const sessionQuestions = pickQuestions(bank, id);
   const state = { idx: 0, results: [] };
@@ -52,9 +53,32 @@ export async function PracticePage(container, { id }) {
       body.classList.toggle('hidden');
       toggle.textContent = body.classList.contains('hidden') ? `▼ Lihat ${label}` : `▲ Sembunyikan ${label}`;
     });
+    const actionRow = el('div', { style: 'display:flex;gap:8px;flex-wrap:wrap;align-items:center' }, toggle);
+    if (bank.transcript_text) {
+      const playBtn = el('button', { class: 'btn', style: 'width:auto;padding:6px 12px;font-size:0.85rem' }, '🔊 Putar Audio');
+      playBtn.addEventListener('click', () => {
+        playBtn.textContent = '🔊 Memutar...';
+        const u = speak(bank.transcript_text, { rate: 0.88 });
+        if (u) {
+          u.onend = () => playBtn.textContent = '🔊 Putar Ulang';
+          u.onerror = () => playBtn.textContent = '🔊 Putar Ulang';
+        } else {
+          playBtn.textContent = '🔊 Putar Audio';
+        }
+      });
+      actionRow.appendChild(playBtn);
+      const stopBtn = el('button', { class: 'btn btn-secondary', style: 'width:auto;padding:6px 12px;font-size:0.85rem' }, '⏹ Stop');
+      stopBtn.addEventListener('click', () => {
+        stopSpeak();
+        playBtn.textContent = '🔊 Putar Audio';
+      });
+      actionRow.appendChild(stopBtn);
+    }
     container.appendChild(el('div', { class: 'card', style: 'background:var(--bg)' },
-      el('div', { class: 'flex-between' }, toggle,
-        el('span', { class: 'text-sm muted' }, `${longText.split(/\s+/).length} kata`)),
+      el('div', { class: 'flex-between', style: 'margin-bottom:8px' },
+        actionRow,
+        el('span', { class: 'text-sm muted' }, `${longText.split(/\s+/).length} kata`)
+      ),
       body
     ));
   }
@@ -101,10 +125,7 @@ export async function PracticePage(container, { id }) {
     const overlay = el('div', { class: 'modal-overlay' });
     const rate = async (isGood) => {
       state.results.push({ question: q, answer, correct: isGood, self_assessed: true });
-      await saveQuestionAttempt({
-        lesson_id: id, question_id: q.id, answer,
-        is_correct: isGood, method: q.method || 'writing', self_assessed: true
-      });
+      await saveQuestionAttempt({ lesson_id: id, question_id: q.id, answer, is_correct: isGood, method: q.method || 'writing', self_assessed: true });
       overlay.remove();
       state.idx++;
       renderNext();
@@ -133,6 +154,7 @@ export async function PracticePage(container, { id }) {
   }
   async function showResults() {
     clear(questionContainer);
+    stopSpeak();
     document.getElementById('progress-fill').style.width = '100%';
     const correct = state.results.filter(r => r.correct === true).length;
     const total = state.results.length;
