@@ -1,0 +1,26 @@
+﻿{
+  "lesson_id": "b2-listening-urban-farming",
+  "transcript_text": "Host: Welcome back to Future Forward. I am joined today by Dr. Elena Vasquez, an urban agriculture researcher. Dr. Vasquez, urban farming has been hyped for years. Is it actually scalable?\nVasquez: Great question. The honest answer is: it depends on what you mean by scalable. If you mean producing enough food to feed a city, urban farming alone cannot do that. But if you mean supplementing traditional agriculture and reducing food miles, then yes, absolutely. In Singapore, for example, urban farms currently supply about 10% of the city-state leafy vegetables. That is not trivial for a country that imports over 90% of its food.\nHost: So urban farming has real impact, but limited scale.\nVasquez: Exactly. And there is another dimension most people overlook. Vertical farms use enormous amounts of electricity. Some studies suggest that a head of lettuce grown in a vertical farm can have a carbon footprint up to five times higher than one grown in a field and shipped across the country. This is not because vertical farming is inherently bad; it is because the electricity often comes from fossil fuels.\nHost: So the technology is not the bottleneck, the energy source is.\nVasquez: Precisely. And this is where policy becomes more important than innovation. Cities that invest in renewable energy infrastructure will see far greater benefits from vertical farming than cities that do not. We are seeing this in Denmark, where wind-powered vertical farms are achieving carbon neutrality.\nHost: What about community gardens?\nVasquez: Right, but they are small. A typical community garden produces maybe a few hundred kilograms of food per year. That is valuable for community cohesion and education, but not for food security. Still, I would argue these initiatives have outsized social value even if their agricultural contribution is minimal.\nHost: So the future of urban farming is diversified?\nVasquez: Diversified and pragmatic. Not a silver bullet, but a useful tool in a larger toolkit. The mistake is treating it as either a panacea or a failure.",
+  "scenarios": [
+    {"audio":"Dr. Elena Vasquez, an urban agriculture researcher.","q":"What is Dr. Vasquez specialty?","a":"urban agriculture"},
+    {"audio":"Urban farms currently supply about 10% of the city-state leafy vegetables.","q":"What percent of leafy vegetables come from urban farms?","a":"10%"},
+    {"audio":"A country that imports over 90% of its food.","q":"What percent of food does Singapore import?","a":"over 90%"},
+    {"audio":"Vertical farms use enormous amounts of electricity.","q":"What is the problem with vertical farms?","a":"electricity usage"},
+    {"audio":"This is not because vertical farming is inherently bad.","q":"What is Vasquez view of vertical farming technology?","a":"not inherently bad"},
+    {"audio":"The electricity often comes from fossil fuels.","q":"Why is the carbon footprint high?","a":"fossil fuel electricity"},
+    {"audio":"We are seeing this in Denmark.","q":"Which country is an example?","a":"Denmark"},
+    {"audio":"Wind-powered vertical farms are achieving carbon neutrality.","q":"What powers Danish farms?","a":"wind power"},
+    {"audio":"A typical community garden produces a few hundred kilograms per year.","q":"What is community garden scale?","a":"a few hundred kilograms per year"},
+    {"audio":"Valuable for community cohesion and education.","q":"What are community gardens good for?","a":"community cohesion and education"},
+    {"audio":"But not for food security.","q":"What are community gardens NOT good for?","a":"food security"},
+    {"audio":"Urban farming alone cannot feed a city.","q":"What can urban farming alone do?","a":"not fully feed a city"},
+    {"audio":"But if you mean supplementing traditional agriculture.","q":"What is urban farming role?","a":"supplement traditional agriculture"},
+    {"audio":"Not a silver bullet, but a useful tool in a larger toolkit.","q":"What is Vasquez overall view of urban farming?","a":"useful tool, not silver bullet"},
+    {"audio":"The mistake is treating it as either a panacea or a failure.","q":"What is the common mistake?","a":"treating it as all-or-nothing"},
+    {"audio":"This is where policy becomes more important than innovation.","q":"What is more important than innovation?","a":"policy"},
+    {"audio":"Cities that invest in renewable energy infrastructure.","q":"What investment helps vertical farms?","a":"renewable energy"},
+    {"audio":"The honest answer is: it depends on what you mean by scalable.","q":"What is Vasquez initial answer about scalability?","a":"it depends"},
+    {"audio":"These initiatives have outsized social value even if their agricultural contribution is minimal.","q":"What about community gardens value?","a":"outsized social value"},
+    {"audio":"Diversified and pragmatic.","q":"How does Vasquez summarize the future?","a":"diversified and pragmatic"}
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "lesson_id": "a1-listening-simple-instructions",
+  "scenarios": [
+    {"audio": "Turn left at the bank.", "direction": "left", "place": "bank"},
+    {"audio": "Turn right at the hospital.", "direction": "right", "place": "hospital"},
+    {"audio": "Turn left at the traffic light.", "direction": "left", "place": "traffic light"},
+    {"audio": "Turn right at the market.", "direction": "right", "place": "market"},
+    {"audio": "Turn left at the school.", "direction": "left", "place": "school"},
+    {"audio": "Turn right at the library.", "direction": "right", "place": "library"},
+    {"audio": "Turn left at the museum.", "direction": "left", "place": "museum"},
+    {"audio": "Turn right at the pharmacy.", "direction": "right", "place": "pharmacy"},
+    {"audio": "Turn left at the church.", "direction": "left", "place": "church"},
+    {"audio": "Turn right at the bridge.", "direction": "right", "place": "bridge"},
+    {"audio": "Turn left at the park.", "direction": "left", "place": "park"},
+    {"audio": "Turn right at the station.", "direction": "right", "place": "station"},
+    {"audio": "Turn left at the cinema.", "direction": "left", "place": "cinema"},
+    {"audio": "Turn right at the restaurant.", "direction": "right", "place": "restaurant"},
+    {"audio": "Turn left at the hotel.", "direction": "left", "place": "hotel"},
+    {"audio": "Turn right at the bookshop.", "direction": "right", "place": "bookshop"},
+    {"audio": "Turn left at the post office.", "direction": "left", "place": "post office"},
+    {"audio": "Turn right at the bakery.", "direction": "right", "place": "bakery"},
+    {"audio": "Turn left at the supermarket.", "direction": "left", "place": "supermarket"},
+    {"audio": "Turn right at the café.", "direction": "right", "place": "café"}
+  ]
+}

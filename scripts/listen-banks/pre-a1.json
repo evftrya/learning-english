@@ -1,0 +1,27 @@
+﻿# ===== PRE-A1: BASIC COMMANDS =====
+@'
+{
+  "lesson_id": "pre-a1-listening-basic-commands",
+  "scenarios": [
+    {"audio":"Stand up.","q":"What does the teacher want?","a":"stand up"},
+    {"audio":"Sit down.","q":"What does the teacher want?","a":"sit down"},
+    {"audio":"Open the door.","q":"What does the teacher want?","a":"open the door"},
+    {"audio":"Close the book.","q":"What does the teacher want?","a":"close the book"},
+    {"audio":"Come here.","q":"What does the teacher want?","a":"come here"},
+    {"audio":"Go there.","q":"What does the teacher want?","a":"go there"},
+    {"audio":"Read this.","q":"What does the teacher want?","a":"read this"},
+    {"audio":"Write your name.","q":"What does the teacher want?","a":"write your name"},
+    {"audio":"Listen carefully.","q":"What does the teacher want?","a":"listen carefully"},
+    {"audio":"Repeat after me.","q":"What does the teacher want?","a":"repeat after me"},
+    {"audio":"Raise your hand.","q":"What does the teacher want?","a":"raise your hand"},
+    {"audio":"Look at the board.","q":"What does the teacher want?","a":"look at the board"},
+    {"audio":"Clean the board.","q":"What does the teacher want?","a":"clean the board"},
+    {"audio":"Open your book.","q":"What does the teacher want?","a":"open your book"},
+    {"audio":"Turn to page ten.","q":"What does the teacher want?","a":"turn to page ten"},
+    {"audio":"Stand in line.","q":"What does the teacher want?","a":"stand in line"},
+    {"audio":"Be quiet.","q":"What does the teacher want?","a":"be quiet"},
+    {"audio":"Answer the question.","q":"What does the teacher want?","a":"answer the question"},
+    {"audio":"Work in pairs.","q":"What does the teacher want?","a":"work in pairs"},
+    {"audio":"Take out your pen.","q":"What does the teacher want?","a":"take out your pen"}
+  ]
+}

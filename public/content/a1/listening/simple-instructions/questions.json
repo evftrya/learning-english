@@ -2,100 +2,1924 @@
   "lesson_id": "a1-listening-simple-instructions",
   "questions": [
     {
-      "id": "q1",
-      "type": "multiple_choice",
-      "method": "reading",
+      "id": "e_0_1",
       "difficulty": "easy",
-      "prompt": "Turn ___ at the bank.",
+      "type": "multiple_choice",
+      "method": "auditory",
+      "prompt": "Which direction do you turn at the bank?",
       "options": [
-        "left",
+        "past",
+        "back",
         "right",
-        "up",
-        "down"
+        "left"
       ],
       "correct_answer": "left",
-      "explanation": "Turn left = belok kiri.",
-      "audio_text": "Turn left at the bank."
+      "audio_text": "Turn left at the bank.",
+      "explanation": "Audio: \"Turn left at the bank.\". You turn left at the bank."
     },
     {
-      "id": "q2",
-      "type": "multiple_choice",
-      "method": "reading",
+      "id": "e_0_2",
       "difficulty": "easy",
-      "prompt": "Go ___.",
+      "type": "multiple_choice",
+      "method": "auditory",
+      "prompt": "At which place do you turn left?",
+      "options": [
+        "bank",
+        "pharmacy",
+        "school",
+        "market"
+      ],
+      "correct_answer": "bank",
+      "audio_text": "Turn left at the bank.",
+      "explanation": "Audio: \"Turn left at the bank.\". The place is \"bank\"."
+    },
+    {
+      "id": "e_1_1",
+      "difficulty": "easy",
+      "type": "multiple_choice",
+      "method": "auditory",
+      "prompt": "Which direction do you turn at the hospital?",
+      "options": [
+        "past",
+        "around",
+        "left",
+        "right"
+      ],
+      "correct_answer": "right",
+      "audio_text": "Turn right at the hospital.",
+      "explanation": "Audio: \"Turn right at the hospital.\". You turn right at the hospital."
+    },
+    {
+      "id": "e_1_2",
+      "difficulty": "easy",
+      "type": "multiple_choice",
+      "method": "auditory",
+      "prompt": "At which place do you turn right?",
+      "options": [
+        "hospital",
+        "school",
+        "restaurant",
+        "pharmacy"
+      ],
+      "correct_answer": "hospital",
+      "audio_text": "Turn right at the hospital.",
+      "explanation": "Audio: \"Turn right at the hospital.\". The place is \"hospital\"."
+    },
+    {
+      "id": "e_2_1",
+      "difficulty": "easy",
+      "type": "multiple_choice",
+      "method": "auditory",
+      "prompt": "Which direction do you turn at the traffic light?",
+      "options": [
+        "forward",
+        "around",
+        "left",
+        "straight"
+      ],
+      "correct_answer": "left",
+      "audio_text": "Turn left at the traffic light.",
+      "explanation": "Audio: \"Turn left at the traffic light.\". You turn left at the traffic light."
+    },
+    {
+      "id": "e_2_2",
+      "difficulty": "easy",
+      "type": "multiple_choice",
+      "method": "auditory",
+      "prompt": "At which place do you turn left?",
+      "options": [
+        "traffic light",
+        "post office",
+        "mosque",
+        "cinema"
+      ],
+      "correct_answer": "traffic light",
+      "audio_text": "Turn left at the traffic light.",
+      "explanation": "Audio: \"Turn left at the traffic light.\". The place is \"traffic light\"."
+    },
+    {
+      "id": "e_3_1",
+      "difficulty": "easy",
+      "type": "multiple_choice",
+      "method": "auditory",
+      "prompt": "Which direction do you turn at the market?",
+      "options": [
+        "forward",
+        "straight",
+        "back",
+        "right"
+      ],
+      "correct_answer": "right",
+      "audio_text": "Turn right at the market.",
+      "explanation": "Audio: \"Turn right at the market.\". You turn right at the market."
+    },
+    {
+      "id": "e_3_2",
+      "difficulty": "easy",
+      "type": "multiple_choice",
+      "method": "auditory",
+      "prompt": "At which place do you turn right?",
+      "options": [
+        "market",
+        "hospital",
+        "cinema",
+        "restaurant"
+      ],
+      "correct_answer": "market",
+      "audio_text": "Turn right at the market.",
+      "explanation": "Audio: \"Turn right at the market.\". The place is \"market\"."
+    },
+    {
+      "id": "e_4_1",
+      "difficulty": "easy",
+      "type": "multiple_choice",
+      "method": "auditory",
+      "prompt": "Which direction do you turn at the school?",
+      "options": [
+        "around",
+        "straight",
+        "forward",
+        "left"
+      ],
+      "correct_answer": "left",
+      "audio_text": "Turn left at the school.",
+      "explanation": "Audio: \"Turn left at the school.\". You turn left at the school."
+    },
+    {
+      "id": "e_4_2",
+      "difficulty": "easy",
+      "type": "multiple_choice",
+      "method": "auditory",
+      "prompt": "At which place do you turn left?",
+      "options": [
+        "traffic light",
+        "post office",
+        "school",
+        "pharmacy"
+      ],
+      "correct_answer": "school",
+      "audio_text": "Turn left at the school.",
+      "explanation": "Audio: \"Turn left at the school.\". The place is \"school\"."
+    },
+    {
+      "id": "e_5_1",
+      "difficulty": "easy",
+      "type": "multiple_choice",
+      "method": "auditory",
+      "prompt": "Which direction do you turn at the library?",
+      "options": [
+        "right",
+        "left",
+        "back",
+        "straight"
+      ],
+      "correct_answer": "right",
+      "audio_text": "Turn right at the library.",
+      "explanation": "Audio: \"Turn right at the library.\". You turn right at the library."
+    },
+    {
+      "id": "e_5_2",
+      "difficulty": "easy",
+      "type": "multiple_choice",
+      "method": "auditory",
+      "prompt": "At which place do you turn right?",
+      "options": [
+        "library",
+        "station",
+        "café",
+        "hospital"
+      ],
+      "correct_answer": "library",
+      "audio_text": "Turn right at the library.",
+      "explanation": "Audio: \"Turn right at the library.\". The place is \"library\"."
+    },
+    {
+      "id": "e_6_1",
+      "difficulty": "easy",
+      "type": "multiple_choice",
+      "method": "auditory",
+      "prompt": "Which direction do you turn at the museum?",
       "options": [
         "left",
         "right",
+        "back",
+        "around"
+      ],
+      "correct_answer": "left",
+      "audio_text": "Turn left at the museum.",
+      "explanation": "Audio: \"Turn left at the museum.\". You turn left at the museum."
+    },
+    {
+      "id": "e_6_2",
+      "difficulty": "easy",
+      "type": "multiple_choice",
+      "method": "auditory",
+      "prompt": "At which place do you turn left?",
+      "options": [
+        "pharmacy",
+        "parking lot",
+        "museum",
+        "restaurant"
+      ],
+      "correct_answer": "museum",
+      "audio_text": "Turn left at the museum.",
+      "explanation": "Audio: \"Turn left at the museum.\". The place is \"museum\"."
+    },
+    {
+      "id": "e_7_1",
+      "difficulty": "easy",
+      "type": "multiple_choice",
+      "method": "auditory",
+      "prompt": "Which direction do you turn at the pharmacy?",
+      "options": [
+        "around",
         "straight",
-        "back"
+        "forward",
+        "right"
       ],
-      "correct_answer": "straight",
-      "explanation": "Go straight = jalan lurus.",
-      "audio_text": "Go straight."
+      "correct_answer": "right",
+      "audio_text": "Turn right at the pharmacy.",
+      "explanation": "Audio: \"Turn right at the pharmacy.\". You turn right at the pharmacy."
     },
     {
-      "id": "q3",
+      "id": "e_7_2",
+      "difficulty": "easy",
       "type": "multiple_choice",
-      "method": "reading",
-      "difficulty": "medium",
-      "prompt": "The bank is ___ the left.",
+      "method": "auditory",
+      "prompt": "At which place do you turn right?",
       "options": [
-        "on",
-        "in",
-        "at",
-        "of"
+        "parking lot",
+        "pharmacy",
+        "traffic light",
+        "airport"
       ],
-      "correct_answer": "on",
-      "explanation": "on the left = di sebelah kiri.",
-      "audio_text": "The bank is on the left."
+      "correct_answer": "pharmacy",
+      "audio_text": "Turn right at the pharmacy.",
+      "explanation": "Audio: \"Turn right at the pharmacy.\". The place is \"pharmacy\"."
     },
     {
-      "id": "q4",
+      "id": "e_8_1",
+      "difficulty": "easy",
       "type": "multiple_choice",
-      "method": "reading",
-      "difficulty": "medium",
-      "prompt": "___ at the traffic light.",
+      "method": "auditory",
+      "prompt": "Which direction do you turn at the church?",
       "options": [
-        "Stop",
-        "Go",
-        "Turn",
-        "Wait"
+        "forward",
+        "back",
+        "right",
+        "left"
       ],
-      "correct_answer": "Stop",
-      "explanation": "Stop at the traffic light = berhenti di lampu merah.",
-      "audio_text": "Stop at the traffic light."
+      "correct_answer": "left",
+      "audio_text": "Turn left at the church.",
+      "explanation": "Audio: \"Turn left at the church.\". You turn left at the church."
     },
     {
-      "id": "q5",
+      "id": "e_8_2",
+      "difficulty": "easy",
       "type": "multiple_choice",
-      "method": "reading",
-      "difficulty": "hard",
-      "prompt": "Wait here ___ 5 minutes.",
+      "method": "auditory",
+      "prompt": "At which place do you turn left?",
       "options": [
-        "for",
-        "at",
-        "in",
-        "to"
+        "church",
+        "supermarket",
+        "restaurant",
+        "hotel"
       ],
-      "correct_answer": "for",
-      "explanation": "Wait for 5 minutes = tunggu selama 5 menit.",
-      "audio_text": "Wait here for 5 minutes."
+      "correct_answer": "church",
+      "audio_text": "Turn left at the church.",
+      "explanation": "Audio: \"Turn left at the church.\". The place is \"church\"."
     },
     {
-      "id": "q6",
+      "id": "e_9_1",
+      "difficulty": "easy",
       "type": "multiple_choice",
-      "method": "reading",
-      "difficulty": "hard",
-      "prompt": "Turn right at the ___.",
+      "method": "auditory",
+      "prompt": "Which direction do you turn at the bridge?",
+      "options": [
+        "around",
+        "back",
+        "right",
+        "straight"
+      ],
+      "correct_answer": "right",
+      "audio_text": "Turn right at the bridge.",
+      "explanation": "Audio: \"Turn right at the bridge.\". You turn right at the bridge."
+    },
+    {
+      "id": "e_9_2",
+      "difficulty": "easy",
+      "type": "multiple_choice",
+      "method": "auditory",
+      "prompt": "At which place do you turn right?",
+      "options": [
+        "post office",
+        "hotel",
+        "bridge",
+        "supermarket"
+      ],
+      "correct_answer": "bridge",
+      "audio_text": "Turn right at the bridge.",
+      "explanation": "Audio: \"Turn right at the bridge.\". The place is \"bridge\"."
+    },
+    {
+      "id": "e_10_1",
+      "difficulty": "easy",
+      "type": "multiple_choice",
+      "method": "auditory",
+      "prompt": "Which direction do you turn at the park?",
+      "options": [
+        "left",
+        "forward",
+        "right",
+        "past"
+      ],
+      "correct_answer": "left",
+      "audio_text": "Turn left at the park.",
+      "explanation": "Audio: \"Turn left at the park.\". You turn left at the park."
+    },
+    {
+      "id": "e_10_2",
+      "difficulty": "easy",
+      "type": "multiple_choice",
+      "method": "auditory",
+      "prompt": "At which place do you turn left?",
       "options": [
         "bank",
-        "banking",
-        "banked",
-        "banks"
+        "library",
+        "park",
+        "post office"
       ],
-      "correct_answer": "bank",
-      "explanation": "the bank (singular). Banking=bisnis bank, banked=bentuk lampau.",
-      "audio_text": "Turn right at the bank."
+      "correct_answer": "park",
+      "audio_text": "Turn left at the park.",
+      "explanation": "Audio: \"Turn left at the park.\". The place is \"park\"."
+    },
+    {
+      "id": "e_11_1",
+      "difficulty": "easy",
+      "type": "multiple_choice",
+      "method": "auditory",
+      "prompt": "Which direction do you turn at the station?",
+      "options": [
+        "left",
+        "right",
+        "past",
+        "forward"
+      ],
+      "correct_answer": "right",
+      "audio_text": "Turn right at the station.",
+      "explanation": "Audio: \"Turn right at the station.\". You turn right at the station."
+    },
+    {
+      "id": "e_11_2",
+      "difficulty": "easy",
+      "type": "multiple_choice",
+      "method": "auditory",
+      "prompt": "At which place do you turn right?",
+      "options": [
+        "bus stop",
+        "pharmacy",
+        "bank",
+        "station"
+      ],
+      "correct_answer": "station",
+      "audio_text": "Turn right at the station.",
+      "explanation": "Audio: \"Turn right at the station.\". The place is \"station\"."
+    },
+    {
+      "id": "e_12_1",
+      "difficulty": "easy",
+      "type": "multiple_choice",
+      "method": "auditory",
+      "prompt": "Which direction do you turn at the cinema?",
+      "options": [
+        "straight",
+        "right",
+        "past",
+        "left"
+      ],
+      "correct_answer": "left",
+      "audio_text": "Turn left at the cinema.",
+      "explanation": "Audio: \"Turn left at the cinema.\". You turn left at the cinema."
+    },
+    {
+      "id": "e_12_2",
+      "difficulty": "easy",
+      "type": "multiple_choice",
+      "method": "auditory",
+      "prompt": "At which place do you turn left?",
+      "options": [
+        "hospital",
+        "hotel",
+        "cinema",
+        "church"
+      ],
+      "correct_answer": "cinema",
+      "audio_text": "Turn left at the cinema.",
+      "explanation": "Audio: \"Turn left at the cinema.\". The place is \"cinema\"."
+    },
+    {
+      "id": "e_13_1",
+      "difficulty": "easy",
+      "type": "multiple_choice",
+      "method": "auditory",
+      "prompt": "Which direction do you turn at the restaurant?",
+      "options": [
+        "straight",
+        "past",
+        "forward",
+        "right"
+      ],
+      "correct_answer": "right",
+      "audio_text": "Turn right at the restaurant.",
+      "explanation": "Audio: \"Turn right at the restaurant.\". You turn right at the restaurant."
+    },
+    {
+      "id": "e_13_2",
+      "difficulty": "easy",
+      "type": "multiple_choice",
+      "method": "auditory",
+      "prompt": "At which place do you turn right?",
+      "options": [
+        "market",
+        "library",
+        "bakery",
+        "restaurant"
+      ],
+      "correct_answer": "restaurant",
+      "audio_text": "Turn right at the restaurant.",
+      "explanation": "Audio: \"Turn right at the restaurant.\". The place is \"restaurant\"."
+    },
+    {
+      "id": "e_14_1",
+      "difficulty": "easy",
+      "type": "multiple_choice",
+      "method": "auditory",
+      "prompt": "Which direction do you turn at the hotel?",
+      "options": [
+        "left",
+        "right",
+        "past",
+        "back"
+      ],
+      "correct_answer": "left",
+      "audio_text": "Turn left at the hotel.",
+      "explanation": "Audio: \"Turn left at the hotel.\". You turn left at the hotel."
+    },
+    {
+      "id": "e_14_2",
+      "difficulty": "easy",
+      "type": "multiple_choice",
+      "method": "auditory",
+      "prompt": "At which place do you turn left?",
+      "options": [
+        "post office",
+        "bakery",
+        "cinema",
+        "hotel"
+      ],
+      "correct_answer": "hotel",
+      "audio_text": "Turn left at the hotel.",
+      "explanation": "Audio: \"Turn left at the hotel.\". The place is \"hotel\"."
+    },
+    {
+      "id": "e_15_1",
+      "difficulty": "easy",
+      "type": "multiple_choice",
+      "method": "auditory",
+      "prompt": "Which direction do you turn at the bookshop?",
+      "options": [
+        "past",
+        "right",
+        "forward",
+        "left"
+      ],
+      "correct_answer": "right",
+      "audio_text": "Turn right at the bookshop.",
+      "explanation": "Audio: \"Turn right at the bookshop.\". You turn right at the bookshop."
+    },
+    {
+      "id": "e_15_2",
+      "difficulty": "easy",
+      "type": "multiple_choice",
+      "method": "auditory",
+      "prompt": "At which place do you turn right?",
+      "options": [
+        "supermarket",
+        "bookshop",
+        "pharmacy",
+        "bridge"
+      ],
+      "correct_answer": "bookshop",
+      "audio_text": "Turn right at the bookshop.",
+      "explanation": "Audio: \"Turn right at the bookshop.\". The place is \"bookshop\"."
+    },
+    {
+      "id": "e_16_1",
+      "difficulty": "easy",
+      "type": "multiple_choice",
+      "method": "auditory",
+      "prompt": "Which direction do you turn at the post office?",
+      "options": [
+        "right",
+        "left",
+        "forward",
+        "past"
+      ],
+      "correct_answer": "left",
+      "audio_text": "Turn left at the post office.",
+      "explanation": "Audio: \"Turn left at the post office.\". You turn left at the post office."
+    },
+    {
+      "id": "e_16_2",
+      "difficulty": "easy",
+      "type": "multiple_choice",
+      "method": "auditory",
+      "prompt": "At which place do you turn left?",
+      "options": [
+        "market",
+        "zoo",
+        "post office",
+        "hotel"
+      ],
+      "correct_answer": "post office",
+      "audio_text": "Turn left at the post office.",
+      "explanation": "Audio: \"Turn left at the post office.\". The place is \"post office\"."
+    },
+    {
+      "id": "e_17_1",
+      "difficulty": "easy",
+      "type": "multiple_choice",
+      "method": "auditory",
+      "prompt": "Which direction do you turn at the bakery?",
+      "options": [
+        "past",
+        "forward",
+        "straight",
+        "right"
+      ],
+      "correct_answer": "right",
+      "audio_text": "Turn right at the bakery.",
+      "explanation": "Audio: \"Turn right at the bakery.\". You turn right at the bakery."
+    },
+    {
+      "id": "e_17_2",
+      "difficulty": "easy",
+      "type": "multiple_choice",
+      "method": "auditory",
+      "prompt": "At which place do you turn right?",
+      "options": [
+        "bookshop",
+        "supermarket",
+        "parking lot",
+        "bakery"
+      ],
+      "correct_answer": "bakery",
+      "audio_text": "Turn right at the bakery.",
+      "explanation": "Audio: \"Turn right at the bakery.\". The place is \"bakery\"."
+    },
+    {
+      "id": "e_18_1",
+      "difficulty": "easy",
+      "type": "multiple_choice",
+      "method": "auditory",
+      "prompt": "Which direction do you turn at the supermarket?",
+      "options": [
+        "past",
+        "left",
+        "around",
+        "forward"
+      ],
+      "correct_answer": "left",
+      "audio_text": "Turn left at the supermarket.",
+      "explanation": "Audio: \"Turn left at the supermarket.\". You turn left at the supermarket."
+    },
+    {
+      "id": "e_18_2",
+      "difficulty": "easy",
+      "type": "multiple_choice",
+      "method": "auditory",
+      "prompt": "At which place do you turn left?",
+      "options": [
+        "supermarket",
+        "library",
+        "bridge",
+        "hotel"
+      ],
+      "correct_answer": "supermarket",
+      "audio_text": "Turn left at the supermarket.",
+      "explanation": "Audio: \"Turn left at the supermarket.\". The place is \"supermarket\"."
+    },
+    {
+      "id": "e_19_1",
+      "difficulty": "easy",
+      "type": "multiple_choice",
+      "method": "auditory",
+      "prompt": "Which direction do you turn at the café?",
+      "options": [
+        "past",
+        "right",
+        "left",
+        "straight"
+      ],
+      "correct_answer": "right",
+      "audio_text": "Turn right at the café.",
+      "explanation": "Audio: \"Turn right at the café.\". You turn right at the café."
+    },
+    {
+      "id": "e_19_2",
+      "difficulty": "easy",
+      "type": "multiple_choice",
+      "method": "auditory",
+      "prompt": "At which place do you turn right?",
+      "options": [
+        "bakery",
+        "zoo",
+        "bus stop",
+        "café"
+      ],
+      "correct_answer": "café",
+      "audio_text": "Turn right at the café.",
+      "explanation": "Audio: \"Turn right at the café.\". The place is \"café\"."
+    },
+    {
+      "id": "m_0_1",
+      "difficulty": "medium",
+      "type": "multiple_choice",
+      "method": "auditory",
+      "prompt": "Complete the sentence: \"Turn ___ at the ___.\"",
+      "options": [
+        "left / school",
+        "left / bank",
+        "back / bank",
+        "past / market"
+      ],
+      "correct_answer": "left / bank",
+      "audio_text": "Turn left at the bank.",
+      "explanation": "Audio: \"Turn left at the bank.\". Both direction AND place must match."
+    },
+    {
+      "id": "m_0_2",
+      "difficulty": "medium",
+      "type": "multiple_choice",
+      "method": "auditory",
+      "prompt": "Which sentence is correct?",
+      "options": [
+        "Turn left at the school.",
+        "Turn left at the bank.",
+        "Turn back at the bank.",
+        "Go straight past the bank."
+      ],
+      "correct_answer": "Turn left at the bank.",
+      "audio_text": "Turn left at the bank.",
+      "explanation": "Audio: \"Turn left at the bank.\". Only one sentence matches both direction and place."
+    },
+    {
+      "id": "m_1_1",
+      "difficulty": "medium",
+      "type": "multiple_choice",
+      "method": "auditory",
+      "prompt": "Complete the sentence: \"Turn ___ at the ___.\"",
+      "options": [
+        "right / hospital",
+        "right / restaurant",
+        "left / pharmacy",
+        "around / hospital"
+      ],
+      "correct_answer": "right / hospital",
+      "audio_text": "Turn right at the hospital.",
+      "explanation": "Audio: \"Turn right at the hospital.\". Both direction AND place must match."
+    },
+    {
+      "id": "m_1_2",
+      "difficulty": "medium",
+      "type": "multiple_choice",
+      "method": "auditory",
+      "prompt": "Which sentence is correct?",
+      "options": [
+        "Turn right at the restaurant.",
+        "Turn right at the hospital.",
+        "Turn around at the hospital.",
+        "Go straight past the hospital."
+      ],
+      "correct_answer": "Turn right at the hospital.",
+      "audio_text": "Turn right at the hospital.",
+      "explanation": "Audio: \"Turn right at the hospital.\". Only one sentence matches both direction and place."
+    },
+    {
+      "id": "m_2_1",
+      "difficulty": "medium",
+      "type": "multiple_choice",
+      "method": "auditory",
+      "prompt": "Complete the sentence: \"Turn ___ at the ___.\"",
+      "options": [
+        "left / traffic light",
+        "forward / cinema",
+        "left / mosque",
+        "around / traffic light"
+      ],
+      "correct_answer": "left / traffic light",
+      "audio_text": "Turn left at the traffic light.",
+      "explanation": "Audio: \"Turn left at the traffic light.\". Both direction AND place must match."
+    },
+    {
+      "id": "m_2_2",
+      "difficulty": "medium",
+      "type": "multiple_choice",
+      "method": "auditory",
+      "prompt": "Which sentence is correct?",
+      "options": [
+        "Turn around at the traffic light.",
+        "Go straight past the traffic light.",
+        "Turn left at the mosque.",
+        "Turn left at the traffic light."
+      ],
+      "correct_answer": "Turn left at the traffic light.",
+      "audio_text": "Turn left at the traffic light.",
+      "explanation": "Audio: \"Turn left at the traffic light.\". Only one sentence matches both direction and place."
+    },
+    {
+      "id": "m_3_1",
+      "difficulty": "medium",
+      "type": "multiple_choice",
+      "method": "auditory",
+      "prompt": "Complete the sentence: \"Turn ___ at the ___.\"",
+      "options": [
+        "forward / cinema",
+        "right / market",
+        "straight / market",
+        "right / restaurant"
+      ],
+      "correct_answer": "right / market",
+      "audio_text": "Turn right at the market.",
+      "explanation": "Audio: \"Turn right at the market.\". Both direction AND place must match."
+    },
+    {
+      "id": "m_3_2",
+      "difficulty": "medium",
+      "type": "multiple_choice",
+      "method": "auditory",
+      "prompt": "Which sentence is correct?",
+      "options": [
+        "Turn right at the market.",
+        "Turn right at the restaurant.",
+        "Turn straight at the market.",
+        "Go straight past the market."
+      ],
+      "correct_answer": "Turn right at the market.",
+      "audio_text": "Turn right at the market.",
+      "explanation": "Audio: \"Turn right at the market.\". Only one sentence matches both direction and place."
+    },
+    {
+      "id": "m_4_1",
+      "difficulty": "medium",
+      "type": "multiple_choice",
+      "method": "auditory",
+      "prompt": "Complete the sentence: \"Turn ___ at the ___.\"",
+      "options": [
+        "left / school",
+        "straight / post office",
+        "around / school",
+        "left / pharmacy"
+      ],
+      "correct_answer": "left / school",
+      "audio_text": "Turn left at the school.",
+      "explanation": "Audio: \"Turn left at the school.\". Both direction AND place must match."
+    },
+    {
+      "id": "m_4_2",
+      "difficulty": "medium",
+      "type": "multiple_choice",
+      "method": "auditory",
+      "prompt": "Which sentence is correct?",
+      "options": [
+        "Turn around at the school.",
+        "Go straight past the school.",
+        "Turn left at the pharmacy.",
+        "Turn left at the school."
+      ],
+      "correct_answer": "Turn left at the school.",
+      "audio_text": "Turn left at the school.",
+      "explanation": "Audio: \"Turn left at the school.\". Only one sentence matches both direction and place."
+    },
+    {
+      "id": "m_5_1",
+      "difficulty": "medium",
+      "type": "multiple_choice",
+      "method": "auditory",
+      "prompt": "Complete the sentence: \"Turn ___ at the ___.\"",
+      "options": [
+        "right / hospital",
+        "right / library",
+        "straight / library",
+        "left / station"
+      ],
+      "correct_answer": "right / library",
+      "audio_text": "Turn right at the library.",
+      "explanation": "Audio: \"Turn right at the library.\". Both direction AND place must match."
+    },
+    {
+      "id": "m_5_2",
+      "difficulty": "medium",
+      "type": "multiple_choice",
+      "method": "auditory",
+      "prompt": "Which sentence is correct?",
+      "options": [
+        "Turn straight at the library.",
+        "Turn right at the hospital.",
+        "Turn right at the library.",
+        "Go straight past the library."
+      ],
+      "correct_answer": "Turn right at the library.",
+      "audio_text": "Turn right at the library.",
+      "explanation": "Audio: \"Turn right at the library.\". Only one sentence matches both direction and place."
+    },
+    {
+      "id": "m_6_1",
+      "difficulty": "medium",
+      "type": "multiple_choice",
+      "method": "auditory",
+      "prompt": "Complete the sentence: \"Turn ___ at the ___.\"",
+      "options": [
+        "left / restaurant",
+        "back / parking lot",
+        "around / museum",
+        "left / museum"
+      ],
+      "correct_answer": "left / museum",
+      "audio_text": "Turn left at the museum.",
+      "explanation": "Audio: \"Turn left at the museum.\". Both direction AND place must match."
+    },
+    {
+      "id": "m_6_2",
+      "difficulty": "medium",
+      "type": "multiple_choice",
+      "method": "auditory",
+      "prompt": "Which sentence is correct?",
+      "options": [
+        "Turn left at the restaurant.",
+        "Turn around at the museum.",
+        "Go straight past the museum.",
+        "Turn left at the museum."
+      ],
+      "correct_answer": "Turn left at the museum.",
+      "audio_text": "Turn left at the museum.",
+      "explanation": "Audio: \"Turn left at the museum.\". Only one sentence matches both direction and place."
+    },
+    {
+      "id": "m_7_1",
+      "difficulty": "medium",
+      "type": "multiple_choice",
+      "method": "auditory",
+      "prompt": "Complete the sentence: \"Turn ___ at the ___.\"",
+      "options": [
+        "around / pharmacy",
+        "right / pharmacy",
+        "right / traffic light",
+        "straight / airport"
+      ],
+      "correct_answer": "right / pharmacy",
+      "audio_text": "Turn right at the pharmacy.",
+      "explanation": "Audio: \"Turn right at the pharmacy.\". Both direction AND place must match."
+    },
+    {
+      "id": "m_7_2",
+      "difficulty": "medium",
+      "type": "multiple_choice",
+      "method": "auditory",
+      "prompt": "Which sentence is correct?",
+      "options": [
+        "Go straight past the pharmacy.",
+        "Turn right at the traffic light.",
+        "Turn right at the pharmacy.",
+        "Turn around at the pharmacy."
+      ],
+      "correct_answer": "Turn right at the pharmacy.",
+      "audio_text": "Turn right at the pharmacy.",
+      "explanation": "Audio: \"Turn right at the pharmacy.\". Only one sentence matches both direction and place."
+    },
+    {
+      "id": "m_8_1",
+      "difficulty": "medium",
+      "type": "multiple_choice",
+      "method": "auditory",
+      "prompt": "Complete the sentence: \"Turn ___ at the ___.\"",
+      "options": [
+        "left / church",
+        "left / restaurant",
+        "back / church",
+        "right / supermarket"
+      ],
+      "correct_answer": "left / church",
+      "audio_text": "Turn left at the church.",
+      "explanation": "Audio: \"Turn left at the church.\". Both direction AND place must match."
+    },
+    {
+      "id": "m_8_2",
+      "difficulty": "medium",
+      "type": "multiple_choice",
+      "method": "auditory",
+      "prompt": "Which sentence is correct?",
+      "options": [
+        "Turn left at the church.",
+        "Turn back at the church.",
+        "Go straight past the church.",
+        "Turn left at the restaurant."
+      ],
+      "correct_answer": "Turn left at the church.",
+      "audio_text": "Turn left at the church.",
+      "explanation": "Audio: \"Turn left at the church.\". Only one sentence matches both direction and place."
+    },
+    {
+      "id": "m_9_1",
+      "difficulty": "medium",
+      "type": "multiple_choice",
+      "method": "auditory",
+      "prompt": "Complete the sentence: \"Turn ___ at the ___.\"",
+      "options": [
+        "around / bridge",
+        "straight / hotel",
+        "right / bridge",
+        "right / post office"
+      ],
+      "correct_answer": "right / bridge",
+      "audio_text": "Turn right at the bridge.",
+      "explanation": "Audio: \"Turn right at the bridge.\". Both direction AND place must match."
+    },
+    {
+      "id": "m_9_2",
+      "difficulty": "medium",
+      "type": "multiple_choice",
+      "method": "auditory",
+      "prompt": "Which sentence is correct?",
+      "options": [
+        "Turn right at the post office.",
+        "Turn right at the bridge.",
+        "Go straight past the bridge.",
+        "Turn around at the bridge."
+      ],
+      "correct_answer": "Turn right at the bridge.",
+      "audio_text": "Turn right at the bridge.",
+      "explanation": "Audio: \"Turn right at the bridge.\". Only one sentence matches both direction and place."
+    },
+    {
+      "id": "m_10_1",
+      "difficulty": "medium",
+      "type": "multiple_choice",
+      "method": "auditory",
+      "prompt": "Complete the sentence: \"Turn ___ at the ___.\"",
+      "options": [
+        "right / park",
+        "left / post office",
+        "past / bank",
+        "left / park"
+      ],
+      "correct_answer": "left / park",
+      "audio_text": "Turn left at the park.",
+      "explanation": "Audio: \"Turn left at the park.\". Both direction AND place must match."
+    },
+    {
+      "id": "m_10_2",
+      "difficulty": "medium",
+      "type": "multiple_choice",
+      "method": "auditory",
+      "prompt": "Which sentence is correct?",
+      "options": [
+        "Turn left at the post office.",
+        "Go straight past the park.",
+        "Turn left at the park.",
+        "Turn right at the park."
+      ],
+      "correct_answer": "Turn left at the park.",
+      "audio_text": "Turn left at the park.",
+      "explanation": "Audio: \"Turn left at the park.\". Only one sentence matches both direction and place."
+    },
+    {
+      "id": "m_11_1",
+      "difficulty": "medium",
+      "type": "multiple_choice",
+      "method": "auditory",
+      "prompt": "Complete the sentence: \"Turn ___ at the ___.\"",
+      "options": [
+        "right / station",
+        "left / station",
+        "right / pharmacy",
+        "past / bank"
+      ],
+      "correct_answer": "right / station",
+      "audio_text": "Turn right at the station.",
+      "explanation": "Audio: \"Turn right at the station.\". Both direction AND place must match."
+    },
+    {
+      "id": "m_11_2",
+      "difficulty": "medium",
+      "type": "multiple_choice",
+      "method": "auditory",
+      "prompt": "Which sentence is correct?",
+      "options": [
+        "Turn right at the pharmacy.",
+        "Turn left at the station.",
+        "Go straight past the station.",
+        "Turn right at the station."
+      ],
+      "correct_answer": "Turn right at the station.",
+      "audio_text": "Turn right at the station.",
+      "explanation": "Audio: \"Turn right at the station.\". Only one sentence matches both direction and place."
+    },
+    {
+      "id": "m_12_1",
+      "difficulty": "medium",
+      "type": "multiple_choice",
+      "method": "auditory",
+      "prompt": "Complete the sentence: \"Turn ___ at the ___.\"",
+      "options": [
+        "right / cinema",
+        "left / church",
+        "left / cinema",
+        "past / hospital"
+      ],
+      "correct_answer": "left / cinema",
+      "audio_text": "Turn left at the cinema.",
+      "explanation": "Audio: \"Turn left at the cinema.\". Both direction AND place must match."
+    },
+    {
+      "id": "m_12_2",
+      "difficulty": "medium",
+      "type": "multiple_choice",
+      "method": "auditory",
+      "prompt": "Which sentence is correct?",
+      "options": [
+        "Turn left at the church.",
+        "Turn left at the cinema.",
+        "Go straight past the cinema.",
+        "Turn right at the cinema."
+      ],
+      "correct_answer": "Turn left at the cinema.",
+      "audio_text": "Turn left at the cinema.",
+      "explanation": "Audio: \"Turn left at the cinema.\". Only one sentence matches both direction and place."
+    },
+    {
+      "id": "m_13_1",
+      "difficulty": "medium",
+      "type": "multiple_choice",
+      "method": "auditory",
+      "prompt": "Complete the sentence: \"Turn ___ at the ___.\"",
+      "options": [
+        "forward / market",
+        "right / library",
+        "right / restaurant",
+        "straight / restaurant"
+      ],
+      "correct_answer": "right / restaurant",
+      "audio_text": "Turn right at the restaurant.",
+      "explanation": "Audio: \"Turn right at the restaurant.\". Both direction AND place must match."
+    },
+    {
+      "id": "m_13_2",
+      "difficulty": "medium",
+      "type": "multiple_choice",
+      "method": "auditory",
+      "prompt": "Which sentence is correct?",
+      "options": [
+        "Turn straight at the restaurant.",
+        "Go straight past the restaurant.",
+        "Turn right at the library.",
+        "Turn right at the restaurant."
+      ],
+      "correct_answer": "Turn right at the restaurant.",
+      "audio_text": "Turn right at the restaurant.",
+      "explanation": "Audio: \"Turn right at the restaurant.\". Only one sentence matches both direction and place."
+    },
+    {
+      "id": "m_14_1",
+      "difficulty": "medium",
+      "type": "multiple_choice",
+      "method": "auditory",
+      "prompt": "Complete the sentence: \"Turn ___ at the ___.\"",
+      "options": [
+        "back / cinema",
+        "left / post office",
+        "past / hotel",
+        "left / hotel"
+      ],
+      "correct_answer": "left / hotel",
+      "audio_text": "Turn left at the hotel.",
+      "explanation": "Audio: \"Turn left at the hotel.\". Both direction AND place must match."
+    },
+    {
+      "id": "m_14_2",
+      "difficulty": "medium",
+      "type": "multiple_choice",
+      "method": "auditory",
+      "prompt": "Which sentence is correct?",
+      "options": [
+        "Go straight past the hotel.",
+        "Turn left at the post office.",
+        "Turn past at the hotel.",
+        "Turn left at the hotel."
+      ],
+      "correct_answer": "Turn left at the hotel.",
+      "audio_text": "Turn left at the hotel.",
+      "explanation": "Audio: \"Turn left at the hotel.\". Only one sentence matches both direction and place."
+    },
+    {
+      "id": "m_15_1",
+      "difficulty": "medium",
+      "type": "multiple_choice",
+      "method": "auditory",
+      "prompt": "Complete the sentence: \"Turn ___ at the ___.\"",
+      "options": [
+        "right / bookshop",
+        "right / supermarket",
+        "past / bookshop",
+        "forward / bridge"
+      ],
+      "correct_answer": "right / bookshop",
+      "audio_text": "Turn right at the bookshop.",
+      "explanation": "Audio: \"Turn right at the bookshop.\". Both direction AND place must match."
+    },
+    {
+      "id": "m_15_2",
+      "difficulty": "medium",
+      "type": "multiple_choice",
+      "method": "auditory",
+      "prompt": "Which sentence is correct?",
+      "options": [
+        "Turn past at the bookshop.",
+        "Turn right at the bookshop.",
+        "Go straight past the bookshop.",
+        "Turn right at the supermarket."
+      ],
+      "correct_answer": "Turn right at the bookshop.",
+      "audio_text": "Turn right at the bookshop.",
+      "explanation": "Audio: \"Turn right at the bookshop.\". Only one sentence matches both direction and place."
+    },
+    {
+      "id": "m_16_1",
+      "difficulty": "medium",
+      "type": "multiple_choice",
+      "method": "auditory",
+      "prompt": "Complete the sentence: \"Turn ___ at the ___.\"",
+      "options": [
+        "left / hotel",
+        "left / post office",
+        "right / post office",
+        "forward / market"
+      ],
+      "correct_answer": "left / post office",
+      "audio_text": "Turn left at the post office.",
+      "explanation": "Audio: \"Turn left at the post office.\". Both direction AND place must match."
+    },
+    {
+      "id": "m_16_2",
+      "difficulty": "medium",
+      "type": "multiple_choice",
+      "method": "auditory",
+      "prompt": "Which sentence is correct?",
+      "options": [
+        "Turn left at the post office.",
+        "Turn left at the hotel.",
+        "Turn right at the post office.",
+        "Go straight past the post office."
+      ],
+      "correct_answer": "Turn left at the post office.",
+      "audio_text": "Turn left at the post office.",
+      "explanation": "Audio: \"Turn left at the post office.\". Only one sentence matches both direction and place."
+    },
+    {
+      "id": "m_17_1",
+      "difficulty": "medium",
+      "type": "multiple_choice",
+      "method": "auditory",
+      "prompt": "Complete the sentence: \"Turn ___ at the ___.\"",
+      "options": [
+        "right / parking lot",
+        "right / bakery",
+        "straight / bakery",
+        "forward / supermarket"
+      ],
+      "correct_answer": "right / bakery",
+      "audio_text": "Turn right at the bakery.",
+      "explanation": "Audio: \"Turn right at the bakery.\". Both direction AND place must match."
+    },
+    {
+      "id": "m_17_2",
+      "difficulty": "medium",
+      "type": "multiple_choice",
+      "method": "auditory",
+      "prompt": "Which sentence is correct?",
+      "options": [
+        "Turn right at the bakery.",
+        "Turn right at the parking lot.",
+        "Turn straight at the bakery.",
+        "Go straight past the bakery."
+      ],
+      "correct_answer": "Turn right at the bakery.",
+      "audio_text": "Turn right at the bakery.",
+      "explanation": "Audio: \"Turn right at the bakery.\". Only one sentence matches both direction and place."
+    },
+    {
+      "id": "m_18_1",
+      "difficulty": "medium",
+      "type": "multiple_choice",
+      "method": "auditory",
+      "prompt": "Complete the sentence: \"Turn ___ at the ___.\"",
+      "options": [
+        "around / supermarket",
+        "left / library",
+        "forward / hotel",
+        "left / supermarket"
+      ],
+      "correct_answer": "left / supermarket",
+      "audio_text": "Turn left at the supermarket.",
+      "explanation": "Audio: \"Turn left at the supermarket.\". Both direction AND place must match."
+    },
+    {
+      "id": "m_18_2",
+      "difficulty": "medium",
+      "type": "multiple_choice",
+      "method": "auditory",
+      "prompt": "Which sentence is correct?",
+      "options": [
+        "Go straight past the supermarket.",
+        "Turn left at the supermarket.",
+        "Turn around at the supermarket.",
+        "Turn left at the library."
+      ],
+      "correct_answer": "Turn left at the supermarket.",
+      "audio_text": "Turn left at the supermarket.",
+      "explanation": "Audio: \"Turn left at the supermarket.\". Only one sentence matches both direction and place."
+    },
+    {
+      "id": "m_19_1",
+      "difficulty": "medium",
+      "type": "multiple_choice",
+      "method": "auditory",
+      "prompt": "Complete the sentence: \"Turn ___ at the ___.\"",
+      "options": [
+        "past / zoo",
+        "right / bakery",
+        "straight / café",
+        "right / café"
+      ],
+      "correct_answer": "right / café",
+      "audio_text": "Turn right at the café.",
+      "explanation": "Audio: \"Turn right at the café.\". Both direction AND place must match."
+    },
+    {
+      "id": "m_19_2",
+      "difficulty": "medium",
+      "type": "multiple_choice",
+      "method": "auditory",
+      "prompt": "Which sentence is correct?",
+      "options": [
+        "Turn right at the café.",
+        "Go straight past the café.",
+        "Turn straight at the café.",
+        "Turn right at the bakery."
+      ],
+      "correct_answer": "Turn right at the café.",
+      "audio_text": "Turn right at the café.",
+      "explanation": "Audio: \"Turn right at the café.\". Only one sentence matches both direction and place."
+    },
+    {
+      "id": "h_0_1",
+      "difficulty": "hard",
+      "type": "multiple_choice",
+      "method": "auditory",
+      "prompt": "You heard a direction and a place. Which pair is correct?",
+      "options": [
+        "left / bank",
+        "back / bank",
+        "past / market",
+        "left / school"
+      ],
+      "correct_answer": "left / bank",
+      "audio_text": "Turn left at the bank.",
+      "explanation": "Audio: \"Turn left at the bank.\". The pair is: left at the bank."
+    },
+    {
+      "id": "h_0_2",
+      "difficulty": "hard",
+      "type": "multiple_choice",
+      "method": "auditory",
+      "prompt": "Which is a paraphrase of the instruction?",
+      "options": [
+        "When you reach the bank, go back.",
+        "When you reach the school, go left.",
+        "Continue past until the bank.",
+        "When you reach the bank, go left."
+      ],
+      "correct_answer": "When you reach the bank, go left.",
+      "audio_text": "Turn left at the bank.",
+      "explanation": "Audio: \"Turn left at the bank.\". Paraphrase: \"When you reach the bank, go left.\""
+    },
+    {
+      "id": "h_1_1",
+      "difficulty": "hard",
+      "type": "multiple_choice",
+      "method": "auditory",
+      "prompt": "You heard a direction and a place. Which pair is correct?",
+      "options": [
+        "left / pharmacy",
+        "right / hospital",
+        "right / restaurant",
+        "around / hospital"
+      ],
+      "correct_answer": "right / hospital",
+      "audio_text": "Turn right at the hospital.",
+      "explanation": "Audio: \"Turn right at the hospital.\". The pair is: right at the hospital."
+    },
+    {
+      "id": "h_1_2",
+      "difficulty": "hard",
+      "type": "multiple_choice",
+      "method": "auditory",
+      "prompt": "Which is a paraphrase of the instruction?",
+      "options": [
+        "When you reach the restaurant, go right.",
+        "When you reach the hospital, go right.",
+        "Continue left until the hospital.",
+        "When you reach the hospital, go around."
+      ],
+      "correct_answer": "When you reach the hospital, go right.",
+      "audio_text": "Turn right at the hospital.",
+      "explanation": "Audio: \"Turn right at the hospital.\". Paraphrase: \"When you reach the hospital, go right.\""
+    },
+    {
+      "id": "h_2_1",
+      "difficulty": "hard",
+      "type": "multiple_choice",
+      "method": "auditory",
+      "prompt": "You heard a direction and a place. Which pair is correct?",
+      "options": [
+        "left / mosque",
+        "forward / cinema",
+        "around / traffic light",
+        "left / traffic light"
+      ],
+      "correct_answer": "left / traffic light",
+      "audio_text": "Turn left at the traffic light.",
+      "explanation": "Audio: \"Turn left at the traffic light.\". The pair is: left at the traffic light."
+    },
+    {
+      "id": "h_2_2",
+      "difficulty": "hard",
+      "type": "multiple_choice",
+      "method": "auditory",
+      "prompt": "Which is a paraphrase of the instruction?",
+      "options": [
+        "When you reach the mosque, go left.",
+        "When you reach the traffic light, go left.",
+        "Continue forward until the traffic light.",
+        "When you reach the traffic light, go around."
+      ],
+      "correct_answer": "When you reach the traffic light, go left.",
+      "audio_text": "Turn left at the traffic light.",
+      "explanation": "Audio: \"Turn left at the traffic light.\". Paraphrase: \"When you reach the traffic light, go left.\""
+    },
+    {
+      "id": "h_3_1",
+      "difficulty": "hard",
+      "type": "multiple_choice",
+      "method": "auditory",
+      "prompt": "You heard a direction and a place. Which pair is correct?",
+      "options": [
+        "straight / market",
+        "right / restaurant",
+        "right / market",
+        "forward / cinema"
+      ],
+      "correct_answer": "right / market",
+      "audio_text": "Turn right at the market.",
+      "explanation": "Audio: \"Turn right at the market.\". The pair is: right at the market."
+    },
+    {
+      "id": "h_3_2",
+      "difficulty": "hard",
+      "type": "multiple_choice",
+      "method": "auditory",
+      "prompt": "Which is a paraphrase of the instruction?",
+      "options": [
+        "Continue forward until the market.",
+        "When you reach the market, go straight.",
+        "When you reach the restaurant, go right.",
+        "When you reach the market, go right."
+      ],
+      "correct_answer": "When you reach the market, go right.",
+      "audio_text": "Turn right at the market.",
+      "explanation": "Audio: \"Turn right at the market.\". Paraphrase: \"When you reach the market, go right.\""
+    },
+    {
+      "id": "h_4_1",
+      "difficulty": "hard",
+      "type": "multiple_choice",
+      "method": "auditory",
+      "prompt": "You heard a direction and a place. Which pair is correct?",
+      "options": [
+        "left / pharmacy",
+        "straight / post office",
+        "around / school",
+        "left / school"
+      ],
+      "correct_answer": "left / school",
+      "audio_text": "Turn left at the school.",
+      "explanation": "Audio: \"Turn left at the school.\". The pair is: left at the school."
+    },
+    {
+      "id": "h_4_2",
+      "difficulty": "hard",
+      "type": "multiple_choice",
+      "method": "auditory",
+      "prompt": "Which is a paraphrase of the instruction?",
+      "options": [
+        "When you reach the pharmacy, go left.",
+        "When you reach the school, go left.",
+        "When you reach the school, go around.",
+        "Continue straight until the school."
+      ],
+      "correct_answer": "When you reach the school, go left.",
+      "audio_text": "Turn left at the school.",
+      "explanation": "Audio: \"Turn left at the school.\". Paraphrase: \"When you reach the school, go left.\""
+    },
+    {
+      "id": "h_5_1",
+      "difficulty": "hard",
+      "type": "multiple_choice",
+      "method": "auditory",
+      "prompt": "You heard a direction and a place. Which pair is correct?",
+      "options": [
+        "right / hospital",
+        "right / library",
+        "straight / library",
+        "left / station"
+      ],
+      "correct_answer": "right / library",
+      "audio_text": "Turn right at the library.",
+      "explanation": "Audio: \"Turn right at the library.\". The pair is: right at the library."
+    },
+    {
+      "id": "h_5_2",
+      "difficulty": "hard",
+      "type": "multiple_choice",
+      "method": "auditory",
+      "prompt": "Which is a paraphrase of the instruction?",
+      "options": [
+        "Continue left until the library.",
+        "When you reach the library, go right.",
+        "When you reach the hospital, go right.",
+        "When you reach the library, go straight."
+      ],
+      "correct_answer": "When you reach the library, go right.",
+      "audio_text": "Turn right at the library.",
+      "explanation": "Audio: \"Turn right at the library.\". Paraphrase: \"When you reach the library, go right.\""
+    },
+    {
+      "id": "h_6_1",
+      "difficulty": "hard",
+      "type": "multiple_choice",
+      "method": "auditory",
+      "prompt": "You heard a direction and a place. Which pair is correct?",
+      "options": [
+        "around / museum",
+        "back / parking lot",
+        "left / restaurant",
+        "left / museum"
+      ],
+      "correct_answer": "left / museum",
+      "audio_text": "Turn left at the museum.",
+      "explanation": "Audio: \"Turn left at the museum.\". The pair is: left at the museum."
+    },
+    {
+      "id": "h_6_2",
+      "difficulty": "hard",
+      "type": "multiple_choice",
+      "method": "auditory",
+      "prompt": "Which is a paraphrase of the instruction?",
+      "options": [
+        "When you reach the museum, go left.",
+        "When you reach the museum, go around.",
+        "Continue back until the museum.",
+        "When you reach the restaurant, go left."
+      ],
+      "correct_answer": "When you reach the museum, go left.",
+      "audio_text": "Turn left at the museum.",
+      "explanation": "Audio: \"Turn left at the museum.\". Paraphrase: \"When you reach the museum, go left.\""
+    },
+    {
+      "id": "h_7_1",
+      "difficulty": "hard",
+      "type": "multiple_choice",
+      "method": "auditory",
+      "prompt": "You heard a direction and a place. Which pair is correct?",
+      "options": [
+        "around / pharmacy",
+        "right / pharmacy",
+        "right / traffic light",
+        "straight / airport"
+      ],
+      "correct_answer": "right / pharmacy",
+      "audio_text": "Turn right at the pharmacy.",
+      "explanation": "Audio: \"Turn right at the pharmacy.\". The pair is: right at the pharmacy."
+    },
+    {
+      "id": "h_7_2",
+      "difficulty": "hard",
+      "type": "multiple_choice",
+      "method": "auditory",
+      "prompt": "Which is a paraphrase of the instruction?",
+      "options": [
+        "Continue straight until the pharmacy.",
+        "When you reach the pharmacy, go around.",
+        "When you reach the pharmacy, go right.",
+        "When you reach the traffic light, go right."
+      ],
+      "correct_answer": "When you reach the pharmacy, go right.",
+      "audio_text": "Turn right at the pharmacy.",
+      "explanation": "Audio: \"Turn right at the pharmacy.\". Paraphrase: \"When you reach the pharmacy, go right.\""
+    },
+    {
+      "id": "h_8_1",
+      "difficulty": "hard",
+      "type": "multiple_choice",
+      "method": "auditory",
+      "prompt": "You heard a direction and a place. Which pair is correct?",
+      "options": [
+        "left / restaurant",
+        "left / church",
+        "right / supermarket",
+        "back / church"
+      ],
+      "correct_answer": "left / church",
+      "audio_text": "Turn left at the church.",
+      "explanation": "Audio: \"Turn left at the church.\". The pair is: left at the church."
+    },
+    {
+      "id": "h_8_2",
+      "difficulty": "hard",
+      "type": "multiple_choice",
+      "method": "auditory",
+      "prompt": "Which is a paraphrase of the instruction?",
+      "options": [
+        "When you reach the church, go back.",
+        "When you reach the church, go left.",
+        "When you reach the restaurant, go left.",
+        "Continue right until the church."
+      ],
+      "correct_answer": "When you reach the church, go left.",
+      "audio_text": "Turn left at the church.",
+      "explanation": "Audio: \"Turn left at the church.\". Paraphrase: \"When you reach the church, go left.\""
+    },
+    {
+      "id": "h_9_1",
+      "difficulty": "hard",
+      "type": "multiple_choice",
+      "method": "auditory",
+      "prompt": "You heard a direction and a place. Which pair is correct?",
+      "options": [
+        "right / bridge",
+        "straight / hotel",
+        "right / post office",
+        "around / bridge"
+      ],
+      "correct_answer": "right / bridge",
+      "audio_text": "Turn right at the bridge.",
+      "explanation": "Audio: \"Turn right at the bridge.\". The pair is: right at the bridge."
+    },
+    {
+      "id": "h_9_2",
+      "difficulty": "hard",
+      "type": "multiple_choice",
+      "method": "auditory",
+      "prompt": "Which is a paraphrase of the instruction?",
+      "options": [
+        "When you reach the bridge, go right.",
+        "When you reach the bridge, go around.",
+        "When you reach the post office, go right.",
+        "Continue straight until the bridge."
+      ],
+      "correct_answer": "When you reach the bridge, go right.",
+      "audio_text": "Turn right at the bridge.",
+      "explanation": "Audio: \"Turn right at the bridge.\". Paraphrase: \"When you reach the bridge, go right.\""
+    },
+    {
+      "id": "h_10_1",
+      "difficulty": "hard",
+      "type": "multiple_choice",
+      "method": "auditory",
+      "prompt": "You heard a direction and a place. Which pair is correct?",
+      "options": [
+        "right / park",
+        "left / post office",
+        "left / park",
+        "past / bank"
+      ],
+      "correct_answer": "left / park",
+      "audio_text": "Turn left at the park.",
+      "explanation": "Audio: \"Turn left at the park.\". The pair is: left at the park."
+    },
+    {
+      "id": "h_10_2",
+      "difficulty": "hard",
+      "type": "multiple_choice",
+      "method": "auditory",
+      "prompt": "Which is a paraphrase of the instruction?",
+      "options": [
+        "When you reach the park, go right.",
+        "Continue past until the park.",
+        "When you reach the post office, go left.",
+        "When you reach the park, go left."
+      ],
+      "correct_answer": "When you reach the park, go left.",
+      "audio_text": "Turn left at the park.",
+      "explanation": "Audio: \"Turn left at the park.\". Paraphrase: \"When you reach the park, go left.\""
+    },
+    {
+      "id": "h_11_1",
+      "difficulty": "hard",
+      "type": "multiple_choice",
+      "method": "auditory",
+      "prompt": "You heard a direction and a place. Which pair is correct?",
+      "options": [
+        "right / station",
+        "past / bank",
+        "left / station",
+        "right / pharmacy"
+      ],
+      "correct_answer": "right / station",
+      "audio_text": "Turn right at the station.",
+      "explanation": "Audio: \"Turn right at the station.\". The pair is: right at the station."
+    },
+    {
+      "id": "h_11_2",
+      "difficulty": "hard",
+      "type": "multiple_choice",
+      "method": "auditory",
+      "prompt": "Which is a paraphrase of the instruction?",
+      "options": [
+        "When you reach the station, go right.",
+        "When you reach the station, go left.",
+        "When you reach the pharmacy, go right.",
+        "Continue past until the station."
+      ],
+      "correct_answer": "When you reach the station, go right.",
+      "audio_text": "Turn right at the station.",
+      "explanation": "Audio: \"Turn right at the station.\". Paraphrase: \"When you reach the station, go right.\""
+    },
+    {
+      "id": "h_12_1",
+      "difficulty": "hard",
+      "type": "multiple_choice",
+      "method": "auditory",
+      "prompt": "You heard a direction and a place. Which pair is correct?",
+      "options": [
+        "left / church",
+        "left / cinema",
+        "right / cinema",
+        "past / hospital"
+      ],
+      "correct_answer": "left / cinema",
+      "audio_text": "Turn left at the cinema.",
+      "explanation": "Audio: \"Turn left at the cinema.\". The pair is: left at the cinema."
+    },
+    {
+      "id": "h_12_2",
+      "difficulty": "hard",
+      "type": "multiple_choice",
+      "method": "auditory",
+      "prompt": "Which is a paraphrase of the instruction?",
+      "options": [
+        "When you reach the cinema, go right.",
+        "Continue past until the cinema.",
+        "When you reach the cinema, go left.",
+        "When you reach the church, go left."
+      ],
+      "correct_answer": "When you reach the cinema, go left.",
+      "audio_text": "Turn left at the cinema.",
+      "explanation": "Audio: \"Turn left at the cinema.\". Paraphrase: \"When you reach the cinema, go left.\""
+    },
+    {
+      "id": "h_13_1",
+      "difficulty": "hard",
+      "type": "multiple_choice",
+      "method": "auditory",
+      "prompt": "You heard a direction and a place. Which pair is correct?",
+      "options": [
+        "right / restaurant",
+        "right / library",
+        "forward / market",
+        "straight / restaurant"
+      ],
+      "correct_answer": "right / restaurant",
+      "audio_text": "Turn right at the restaurant.",
+      "explanation": "Audio: \"Turn right at the restaurant.\". The pair is: right at the restaurant."
+    },
+    {
+      "id": "h_13_2",
+      "difficulty": "hard",
+      "type": "multiple_choice",
+      "method": "auditory",
+      "prompt": "Which is a paraphrase of the instruction?",
+      "options": [
+        "When you reach the restaurant, go right.",
+        "When you reach the library, go right.",
+        "When you reach the restaurant, go straight.",
+        "Continue forward until the restaurant."
+      ],
+      "correct_answer": "When you reach the restaurant, go right.",
+      "audio_text": "Turn right at the restaurant.",
+      "explanation": "Audio: \"Turn right at the restaurant.\". Paraphrase: \"When you reach the restaurant, go right.\""
+    },
+    {
+      "id": "h_14_1",
+      "difficulty": "hard",
+      "type": "multiple_choice",
+      "method": "auditory",
+      "prompt": "You heard a direction and a place. Which pair is correct?",
+      "options": [
+        "past / hotel",
+        "left / post office",
+        "back / cinema",
+        "left / hotel"
+      ],
+      "correct_answer": "left / hotel",
+      "audio_text": "Turn left at the hotel.",
+      "explanation": "Audio: \"Turn left at the hotel.\". The pair is: left at the hotel."
+    },
+    {
+      "id": "h_14_2",
+      "difficulty": "hard",
+      "type": "multiple_choice",
+      "method": "auditory",
+      "prompt": "Which is a paraphrase of the instruction?",
+      "options": [
+        "When you reach the hotel, go past.",
+        "When you reach the hotel, go left.",
+        "Continue back until the hotel.",
+        "When you reach the post office, go left."
+      ],
+      "correct_answer": "When you reach the hotel, go left.",
+      "audio_text": "Turn left at the hotel.",
+      "explanation": "Audio: \"Turn left at the hotel.\". Paraphrase: \"When you reach the hotel, go left.\""
+    },
+    {
+      "id": "h_15_1",
+      "difficulty": "hard",
+      "type": "multiple_choice",
+      "method": "auditory",
+      "prompt": "You heard a direction and a place. Which pair is correct?",
+      "options": [
+        "past / bookshop",
+        "forward / bridge",
+        "right / supermarket",
+        "right / bookshop"
+      ],
+      "correct_answer": "right / bookshop",
+      "audio_text": "Turn right at the bookshop.",
+      "explanation": "Audio: \"Turn right at the bookshop.\". The pair is: right at the bookshop."
+    },
+    {
+      "id": "h_15_2",
+      "difficulty": "hard",
+      "type": "multiple_choice",
+      "method": "auditory",
+      "prompt": "Which is a paraphrase of the instruction?",
+      "options": [
+        "Continue forward until the bookshop.",
+        "When you reach the bookshop, go past.",
+        "When you reach the bookshop, go right.",
+        "When you reach the supermarket, go right."
+      ],
+      "correct_answer": "When you reach the bookshop, go right.",
+      "audio_text": "Turn right at the bookshop.",
+      "explanation": "Audio: \"Turn right at the bookshop.\". Paraphrase: \"When you reach the bookshop, go right.\""
+    },
+    {
+      "id": "h_16_1",
+      "difficulty": "hard",
+      "type": "multiple_choice",
+      "method": "auditory",
+      "prompt": "You heard a direction and a place. Which pair is correct?",
+      "options": [
+        "left / post office",
+        "right / post office",
+        "left / hotel",
+        "forward / market"
+      ],
+      "correct_answer": "left / post office",
+      "audio_text": "Turn left at the post office.",
+      "explanation": "Audio: \"Turn left at the post office.\". The pair is: left at the post office."
+    },
+    {
+      "id": "h_16_2",
+      "difficulty": "hard",
+      "type": "multiple_choice",
+      "method": "auditory",
+      "prompt": "Which is a paraphrase of the instruction?",
+      "options": [
+        "When you reach the hotel, go left.",
+        "When you reach the post office, go right.",
+        "Continue forward until the post office.",
+        "When you reach the post office, go left."
+      ],
+      "correct_answer": "When you reach the post office, go left.",
+      "audio_text": "Turn left at the post office.",
+      "explanation": "Audio: \"Turn left at the post office.\". Paraphrase: \"When you reach the post office, go left.\""
+    },
+    {
+      "id": "h_17_1",
+      "difficulty": "hard",
+      "type": "multiple_choice",
+      "method": "auditory",
+      "prompt": "You heard a direction and a place. Which pair is correct?",
+      "options": [
+        "right / parking lot",
+        "forward / supermarket",
+        "right / bakery",
+        "straight / bakery"
+      ],
+      "correct_answer": "right / bakery",
+      "audio_text": "Turn right at the bakery.",
+      "explanation": "Audio: \"Turn right at the bakery.\". The pair is: right at the bakery."
+    },
+    {
+      "id": "h_17_2",
+      "difficulty": "hard",
+      "type": "multiple_choice",
+      "method": "auditory",
+      "prompt": "Which is a paraphrase of the instruction?",
+      "options": [
+        "When you reach the parking lot, go right.",
+        "When you reach the bakery, go right.",
+        "When you reach the bakery, go straight.",
+        "Continue forward until the bakery."
+      ],
+      "correct_answer": "When you reach the bakery, go right.",
+      "audio_text": "Turn right at the bakery.",
+      "explanation": "Audio: \"Turn right at the bakery.\". Paraphrase: \"When you reach the bakery, go right.\""
+    },
+    {
+      "id": "h_18_1",
+      "difficulty": "hard",
+      "type": "multiple_choice",
+      "method": "auditory",
+      "prompt": "You heard a direction and a place. Which pair is correct?",
+      "options": [
+        "left / library",
+        "left / supermarket",
+        "forward / hotel",
+        "around / supermarket"
+      ],
+      "correct_answer": "left / supermarket",
+      "audio_text": "Turn left at the supermarket.",
+      "explanation": "Audio: \"Turn left at the supermarket.\". The pair is: left at the supermarket."
+    },
+    {
+      "id": "h_18_2",
+      "difficulty": "hard",
+      "type": "multiple_choice",
+      "method": "auditory",
+      "prompt": "Which is a paraphrase of the instruction?",
+      "options": [
+        "When you reach the supermarket, go left.",
+        "When you reach the library, go left.",
+        "When you reach the supermarket, go around.",
+        "Continue forward until the supermarket."
+      ],
+      "correct_answer": "When you reach the supermarket, go left.",
+      "audio_text": "Turn left at the supermarket.",
+      "explanation": "Audio: \"Turn left at the supermarket.\". Paraphrase: \"When you reach the supermarket, go left.\""
+    },
+    {
+      "id": "h_19_1",
+      "difficulty": "hard",
+      "type": "multiple_choice",
+      "method": "auditory",
+      "prompt": "You heard a direction and a place. Which pair is correct?",
+      "options": [
+        "past / zoo",
+        "right / bakery",
+        "right / café",
+        "straight / café"
+      ],
+      "correct_answer": "right / café",
+      "audio_text": "Turn right at the café.",
+      "explanation": "Audio: \"Turn right at the café.\". The pair is: right at the café."
+    },
+    {
+      "id": "h_19_2",
+      "difficulty": "hard",
+      "type": "multiple_choice",
+      "method": "auditory",
+      "prompt": "Which is a paraphrase of the instruction?",
+      "options": [
+        "When you reach the bakery, go right.",
+        "When you reach the café, go straight.",
+        "When you reach the café, go right.",
+        "Continue past until the café."
+      ],
+      "correct_answer": "When you reach the café, go right.",
+      "audio_text": "Turn right at the café.",
+      "explanation": "Audio: \"Turn right at the café.\". Paraphrase: \"When you reach the café, go right.\""
     }
   ]
 }

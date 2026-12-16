@@ -1,0 +1,26 @@
+﻿{
+  "lesson_id": "b1-listening-phone-interview",
+  "transcript_text": "[Phone rings]\nInterviewer: Good morning, thank you for calling. This is Ms. Chen from BrightWave Marketing. Am I speaking with Ryan?\nRyan: Yes, good morning Ms. Chen. Thank you for scheduling this call.\nInterviewer: Of course. So, you applied for the Marketing Coordinator position, correct?\nRyan: Yes, that is right. I saw the job posting on LinkedIn last Tuesday.\nInterviewer: Great. Before we begin, let me confirm the details. We will do a 30-minute phone interview today. If it goes well, we will invite you for an in-person interview on Thursday at our downtown office on 5th Avenue.\nRyan: Sounds good.\nInterviewer: Can I ask, why are you leaving your current role?\nRyan: I have been at my current company for three years as a Marketing Assistant. I feel I have grown a lot, but there is no clear path for promotion, and I am looking for a role with more responsibility.\nInterviewer: That makes sense. Now, one thing about this position: it is mostly remote, with one day a week in the office. Is that something that works for you?\nRyan: Yes, absolutely. I actually prefer hybrid schedules because they offer flexibility.\nInterviewer: Perfect. We will discuss salary later, but just so you know, the range is between $45,000 and $55,000 depending on experience. Does that align with your expectations?\nRyan: Yes, that is within my range.\nInterviewer: Excellent. Let us move on to your portfolio.",
+  "scenarios": [
+    {"audio":"This is Ms. Chen from BrightWave Marketing.","q":"Who is calling?","a":"Ms. Chen"},
+    {"audio":"This is Ms. Chen from BrightWave Marketing.","q":"Which company is she from?","a":"BrightWave Marketing"},
+    {"audio":"Am I speaking with Ryan?","q":"Who is the candidate?","a":"Ryan"},
+    {"audio":"You applied for the Marketing Coordinator position.","q":"Which position?","a":"Marketing Coordinator"},
+    {"audio":"I saw the job posting on LinkedIn last Tuesday.","q":"Where was the job found?","a":"LinkedIn"},
+    {"audio":"I saw the job posting on LinkedIn last Tuesday.","q":"When was it seen?","a":"Tuesday"},
+    {"audio":"We will do a 30-minute phone interview today.","q":"How long is the phone interview?","a":"30 minutes"},
+    {"audio":"We will invite you for an in-person interview on Thursday.","q":"What day is the in-person interview?","a":"Thursday"},
+    {"audio":"An in-person interview on Thursday at our downtown office on 5th Avenue.","q":"Where is the in-person interview?","a":"5th Avenue"},
+    {"audio":"At our downtown office on 5th Avenue.","q":"What type of office?","a":"downtown"},
+    {"audio":"I have been at my current company for three years.","q":"How long has Ryan worked there?","a":"three years"},
+    {"audio":"As a Marketing Assistant.","q":"What is Ryan current position?","a":"Marketing Assistant"},
+    {"audio":"There is no clear path for promotion.","q":"Why is Ryan leaving?","a":"no clear path for promotion"},
+    {"audio":"I am looking for a role with more responsibility.","q":"What does Ryan want?","a":"more responsibility"},
+    {"audio":"With one day a week in the office.","q":"How many office days per week?","a":"one day"},
+    {"audio":"I actually prefer hybrid schedules.","q":"What is Ryan preference?","a":"hybrid"},
+    {"audio":"The range is between forty-five thousand and fifty-five thousand dollars.","q":"What is the salary range?","a":",000-,000"},
+    {"audio":"Yes, that is within my range.","q":"What is Ryan reaction to the salary?","a":"within his range"},
+    {"audio":"It is mostly remote.","q":"What is the work arrangement?","a":"mostly remote"},
+    {"audio":"Let us move on to your portfolio.","q":"What comes next?","a":"portfolio discussion"}
+  ]
+}

@@ -1,0 +1,25 @@
+﻿{
+  "lesson_id": "c1-listening-academic-lectures",
+  "scenarios": [
+    {"audio":"Today I will argue that X is more important than Y.","q":"What is the speaker going to do?","a":"argue X is more important than Y"},
+    {"audio":"In other words, the evidence is clear.","q":"What does the phrase signal?","a":"a paraphrase"},
+    {"audio":"This is not to say that X is wrong, but rather that we should reconsider.","q":"What is the speaker doing?","a":"acknowledging X but presenting alternative"},
+    {"audio":"To illustrate this point, consider the following example.","q":"What follows?","a":"an example"},
+    {"audio":"Studies A and B found X. However, study C found the opposite.","q":"What can we infer?","a":"evidence is mixed"},
+    {"audio":"This finding has important implications for policy.","q":"What does this mean?","a":"finding may affect policy decisions"},
+    {"audio":"Let me start with the historical context.","q":"What is the speaker about to do?","a":"provide historical context"},
+    {"audio":"As I mentioned earlier, the data supports this view.","q":"What does the phrase signal?","a":"referring back to previous point"},
+    {"audio":"This raises the question of how to measure success.","q":"What follows is likely?","a":"a related question"},
+    {"audio":"The data suggest a correlation, not causation.","q":"What does this mean?","a":"relationship but cause is uncertain"},
+    {"audio":"There are two main perspectives on this issue.","q":"What is the speaker about to do?","a":"present two perspectives"},
+    {"audio":"Despite these limitations, the findings remain valuable.","q":"What is the speaker view?","a":"acknowledges limits but supports findings"},
+    {"audio":"The methodology has been criticized for its sample size.","q":"What is the criticism?","a":"small sample size"},
+    {"audio":"Building on this research, we can conclude that X is correct.","q":"What is the speaker doing?","a":"drawing conclusion from prior research"},
+    {"audio":"On the other hand, some scholars argue for the opposite.","q":"What is the speaker introducing?","a":"a contrasting view"},
+    {"audio":"In conclusion, the evidence supports the original hypothesis.","q":"What signal does the phrase give?","a":"final summary"},
+    {"audio":"Recent studies suggest a link between A and B.","q":"What does suggest imply?","a":"possible but not certain relationship"},
+    {"audio":"This framework consists of three components.","q":"What follows?","a":"three components"},
+    {"audio":"The first factor to consider is economic cost.","q":"What follows?","a":"a list of factors"},
+    {"audio":"To put it differently, the proposal is unworkable.","q":"What does the phrase signal?","a":"a restatement for clarity"}
+  ]
+}

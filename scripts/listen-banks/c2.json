@@ -1,0 +1,25 @@
+﻿{
+  "lesson_id": "c2-listening-complex-discussions",
+  "scenarios": [
+    {"audio":"That rests on a questionable premise.","q":"What is the speaker doing?","a":"rejecting an assumption"},
+    {"audio":"It would be naive to suggest that the policy will fix everything.","q":"What is the speaker doing?","a":"cautioning against oversimplification"},
+    {"audio":"A more defensible position would be a balanced approach.","q":"What does this signal?","a":"proposing a better argument"},
+    {"audio":"While that view is not without merit, I would add a caveat.","q":"What is the speaker doing?","a":"acknowledging then disagreeing"},
+    {"audio":"To some extent, you are correct about the diagnosis.","q":"What does this signal?","a":"partial agreement"},
+    {"audio":"I see your point, however the evidence suggests otherwise.","q":"What does this signal?","a":"polite disagreement"},
+    {"audio":"That is an interesting proposition worth examining.","q":"What does this often precede?","a":"a critical analysis"},
+    {"audio":"Let me be more precise about what I mean.","q":"What follows?","a":"a clarification"},
+    {"audio":"This conflates two distinct concepts.","q":"What is the speaker doing?","a":"pointing out a conceptual confusion"},
+    {"audio":"I would question that assumption about causation.","q":"What is the speaker doing?","a":"challenging a premise"},
+    {"audio":"The evidence tentatively suggests a correlation.","q":"What level of certainty?","a":"low certainty"},
+    {"audio":"This framework is more sophisticated than the alternatives.","q":"What is the speaker doing?","a":"endorsing a framework"},
+    {"audio":"We need to distinguish between short-term and long-term effects.","q":"What follows?","a":"a distinction"},
+    {"audio":"That is a false dichotomy between growth and sustainability.","q":"What is the speaker doing?","a":"rejecting binary framing"},
+    {"audio":"The question is not whether we should act, but how.","q":"What is the speaker doing?","a":"reframing the question"},
+    {"audio":"By contrast, an alternative view emphasizes structural factors.","q":"What follows?","a":"a contrasting view"},
+    {"audio":"To put it another way, the system is self-reinforcing.","q":"What follows?","a":"a restatement"},
+    {"audio":"This finding, arguably, has implications beyond the immediate context.","q":"What does arguably signal?","a":"open to debate"},
+    {"audio":"I would push back on that claim about inevitability.","q":"What is the speaker doing?","a":"disagreeing"},
+    {"audio":"On balance, the evidence favors a nuanced position.","q":"What follows?","a":"an overall judgment"}
+  ]
+}

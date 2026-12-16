@@ -1,0 +1,25 @@
+﻿{
+  "lesson_id": "a2-listening-short-dialogues",
+  "scenarios": [
+    {"audio":"A: Can I help you? B: Yes, I am looking for a jacket.","q":"What is B looking for?","a":"a jacket"},
+    {"audio":"A: What time is the meeting? B: It is at 2 PM in Room A.","q":"What time is the meeting?","a":"2 PM"},
+    {"audio":"A: Are you ready to order? B: Not yet, give us five more minutes.","q":"What does B want?","a":"more time"},
+    {"audio":"A: How much is this? B: It is twenty-five dollars.","q":"How much does it cost?","a":"twenty-five dollars"},
+    {"audio":"A: Where is the bank? B: It is next to the post office.","q":"Where is the bank?","a":"next to the post office"},
+    {"audio":"A: Do you have a reservation? B: Yes, under the name Smith.","q":"What name is the reservation under?","a":"Smith"},
+    {"audio":"A: What is your phone number? B: It is 555-1234.","q":"What is B phone number?","a":"555-1234"},
+    {"audio":"A: When does the train leave? B: At 3:30.","q":"When does the train leave?","a":"3:30"},
+    {"audio":"A: How many tickets? B: Two, please.","q":"How many tickets does B want?","a":"two"},
+    {"audio":"A: Is there a pharmacy near here? B: Yes, on Main Street.","q":"Where is the pharmacy?","a":"on Main Street"},
+    {"audio":"A: Can I have the bill, please? B: Sure, here you go.","q":"What does A want?","a":"the bill"},
+    {"audio":"A: Do you accept credit cards? B: Yes, we do.","q":"What payment does A ask about?","a":"credit cards"},
+    {"audio":"A: What is the Wi-Fi password? B: It is coffee123.","q":"What is the Wi-Fi password?","a":"coffee123"},
+    {"audio":"A: What time does the store open? B: At 9 AM.","q":"What time does the store open?","a":"9 AM"},
+    {"audio":"A: Can you help me? B: Of course, what do you need?","q":"What does A ask?","a":"for help"},
+    {"audio":"A: How long is the wait? B: About 20 minutes.","q":"How long is the wait?","a":"20 minutes"},
+    {"audio":"A: Which platform? B: Platform 5.","q":"Which platform?","a":"5"},
+    {"audio":"A: What is your name? B: I am Lisa.","q":"What is B name?","a":"Lisa"},
+    {"audio":"A: Do you have this in size medium? B: Let me check.","q":"What size does A want?","a":"medium"},
+    {"audio":"A: How do I get to the airport? B: Take the blue line.","q":"How to get to the airport?","a":"take the blue line"}
+  ]
+}

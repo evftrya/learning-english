@@ -1,125 +1,1805 @@
 {
   "lesson_id": "b1-grammar-tenses-present-perfect-vs-past-simple",
   "questions": [
-    {"id":"e1","type":"multiple_choice","method":"reading","difficulty":"easy","prompt":"She ___ to Paris last summer.","options":["go","went","has gone","going"],"correct_answer":"went","explanation":"Last summer = waktu lampau spesifik -> past simple."},
-    {"id":"e2","type":"multiple_choice","method":"reading","difficulty":"easy","prompt":"He ___ a new phone last week.","options":["buy","bought","has bought","buying"],"correct_answer":"bought","explanation":"Last week -> past simple."},
-    {"id":"e3","type":"multiple_choice","method":"reading","difficulty":"easy","prompt":"I ___ a great movie yesterday.","options":["see","saw","have seen","seeing"],"correct_answer":"saw","explanation":"Yesterday -> past simple."},
-    {"id":"e4","type":"multiple_choice","method":"reading","difficulty":"easy","prompt":"They ___ at a restaurant last night.","options":["eat","ate","have eaten","eating"],"correct_answer":"ate","explanation":"Last night -> past simple."},
-    {"id":"e5","type":"multiple_choice","method":"reading","difficulty":"easy","prompt":"We ___ the museum last Sunday.","options":["visit","visited","have visited","visiting"],"correct_answer":"visited","explanation":"Last Sunday -> past simple."},
-    {"id":"e6","type":"multiple_choice","method":"reading","difficulty":"easy","prompt":"She ___ the report yesterday.","options":["finish","finished","has finished","finishing"],"correct_answer":"finished","explanation":"Yesterday -> past simple."},
-    {"id":"e7","type":"multiple_choice","method":"reading","difficulty":"easy","prompt":"He ___ the bus this morning.","options":["take","took","has taken","taking"],"correct_answer":"took","explanation":"This morning = waktu spesifik -> past simple."},
-    {"id":"e8","type":"multiple_choice","method":"reading","difficulty":"easy","prompt":"I ___ an old friend last week.","options":["meet","met","have met","meeting"],"correct_answer":"met","explanation":"Last week -> past simple."},
-    {"id":"e9","type":"multiple_choice","method":"reading","difficulty":"easy","prompt":"They ___ tickets two days ago.","options":["buy","bought","have bought","buying"],"correct_answer":"bought","explanation":"Two days ago -> past simple."},
-    {"id":"e10","type":"multiple_choice","method":"reading","difficulty":"easy","prompt":"We ___ to the beach last weekend.","options":["go","went","have gone","going"],"correct_answer":"went","explanation":"Last weekend -> past simple."},
-    {"id":"e11","type":"multiple_choice","method":"reading","difficulty":"easy","prompt":"She ___ a cake yesterday.","options":["make","made","has made","making"],"correct_answer":"made","explanation":"Yesterday -> past simple."},
-    {"id":"e12","type":"multiple_choice","method":"reading","difficulty":"easy","prompt":"He ___ a letter last month.","options":["write","wrote","has written","writing"],"correct_answer":"wrote","explanation":"Last month -> past simple."},
-    {"id":"e13","type":"multiple_choice","method":"reading","difficulty":"easy","prompt":"I ___ my wallet yesterday.","options":["lose","lost","have lost","losing"],"correct_answer":"lost","explanation":"Yesterday -> past simple."},
-    {"id":"e14","type":"multiple_choice","method":"reading","difficulty":"easy","prompt":"They ___ at the airport at 8 AM yesterday.","options":["arrive","arrived","have arrived","arriving"],"correct_answer":"arrived","explanation":"Yesterday + at 8 AM -> past simple."},
-    {"id":"e15","type":"multiple_choice","method":"reading","difficulty":"easy","prompt":"We ___ at a hotel last summer.","options":["stay","stayed","have stayed","staying"],"correct_answer":"stayed","explanation":"Last summer -> past simple."},
-    {"id":"e16","type":"multiple_choice","method":"reading","difficulty":"easy","prompt":"I ___ already ___ lunch.","options":["have / eaten","did / eat","have / ate","am / eating"],"correct_answer":"have / eaten","explanation":"Already + tanpa waktu spesifik -> present perfect."},
-    {"id":"e17","type":"multiple_choice","method":"reading","difficulty":"easy","prompt":"She ___ just ___ home.","options":["has / arrived","did / arrive","has / arrive","is / arriving"],"correct_answer":"has / arrived","explanation":"Just = baru saja -> present perfect."},
-    {"id":"e18","type":"multiple_choice","method":"reading","difficulty":"easy","prompt":"Have you ever ___ to Japan?","options":["been","gone","went","go"],"correct_answer":"been","explanation":"Ever menanyakan pengalaman -> present perfect + been."},
-    {"id":"e19","type":"multiple_choice","method":"reading","difficulty":"easy","prompt":"I have never ___ sushi.","options":["eat","ate","eaten","eating"],"correct_answer":"eaten","explanation":"Never -> present perfect + V3."},
-    {"id":"e20","type":"multiple_choice","method":"reading","difficulty":"easy","prompt":"He ___ already ___ his homework.","options":["has / finished","did / finish","has / finish","is / finishing"],"correct_answer":"has / finished","explanation":"Already -> present perfect."},
-    {"id":"e21","type":"multiple_choice","method":"reading","difficulty":"easy","prompt":"We ___ just ___ from the airport.","options":["have / arrived","did / arrive","have / arrive","are / arriving"],"correct_answer":"have / arrived","explanation":"Just -> present perfect."},
-    {"id":"e22","type":"multiple_choice","method":"reading","difficulty":"easy","prompt":"Have you ___ your homework?","options":["finish","finished","finishing","finishes"],"correct_answer":"finished","explanation":"Have you + V3 -> finished."},
-    {"id":"e23","type":"multiple_choice","method":"reading","difficulty":"easy","prompt":"She ___ already ___ her email.","options":["has / read","did / read","has / reading","is / reading"],"correct_answer":"has / read","explanation":"Already -> present perfect + V3 read (diucapkan red)."},
-    {"id":"e24","type":"multiple_choice","method":"reading","difficulty":"easy","prompt":"They have never ___ such a thing.","options":["see","saw","seen","seeing"],"correct_answer":"seen","explanation":"Never -> present perfect + V3."},
-    {"id":"e25","type":"multiple_choice","method":"reading","difficulty":"easy","prompt":"I ___ just ___ a new song.","options":["have / heard","did / hear","have / hear","am / hearing"],"correct_answer":"have / heard","explanation":"Just -> present perfect."},
-    {"id":"e26","type":"multiple_choice","method":"reading","difficulty":"easy","prompt":"He ___ already ___ the book.","options":["has / returned","did / return","has / return","is / returning"],"correct_answer":"has / returned","explanation":"Already -> present perfect."},
-    {"id":"e27","type":"multiple_choice","method":"reading","difficulty":"easy","prompt":"We have ever ___ this movie.","options":["see","saw","seen","seeing"],"correct_answer":"seen","explanation":"Ever -> present perfect + V3."},
-    {"id":"e28","type":"multiple_choice","method":"reading","difficulty":"easy","prompt":"She ___ never ___ coffee.","options":["has / tried","did / try","has / try","is / trying"],"correct_answer":"has / tried","explanation":"Never -> present perfect."},
-    {"id":"e29","type":"multiple_choice","method":"reading","difficulty":"easy","prompt":"They ___ just ___ the news.","options":["have / heard","did / hear","have / hear","are / hearing"],"correct_answer":"have / heard","explanation":"Just -> present perfect."},
-    {"id":"e30","type":"multiple_choice","method":"reading","difficulty":"easy","prompt":"I ___ already ___ three books this month.","options":["have / read","did / read","have / reading","am / reading"],"correct_answer":"have / read","explanation":"Already + this month -> present perfect + V3 read."},
-    {"id":"e31","type":"multiple_choice","method":"reading","difficulty":"easy","prompt":"We ___ here since 2018.","options":["live","lived","have lived","living"],"correct_answer":"have lived","explanation":"Since + tahun -> present perfect."},
-    {"id":"e32","type":"multiple_choice","method":"reading","difficulty":"easy","prompt":"She ___ in London for 5 years.","options":["live","lived","has lived","living"],"correct_answer":"has lived","explanation":"For + durasi -> present perfect."},
-    {"id":"e33","type":"multiple_choice","method":"reading","difficulty":"easy","prompt":"I ___ him since Monday.","options":["don't see","didn't see","haven't seen","am not seeing"],"correct_answer":"haven't seen","explanation":"Since + titik waktu -> present perfect (negatif)."},
-    {"id":"e34","type":"multiple_choice","method":"reading","difficulty":"easy","prompt":"They ___ for three hours.","options":["wait","waited","have been waiting","waiting"],"correct_answer":"have been waiting","explanation":"For + durasi -> present perfect continuous."},
-    {"id":"e35","type":"multiple_choice","method":"reading","difficulty":"easy","prompt":"He ___ this car for two years.","options":["has","has had","had","having"],"correct_answer":"has had","explanation":"For + durasi -> present perfect + had."},
-    {"id":"e36","type":"multiple_choice","method":"reading","difficulty":"easy","prompt":"We ___ since we were kids.","options":["know","knew","have known","knowing"],"correct_answer":"have known","explanation":"Since + waktu lampau -> present perfect."},
-    {"id":"e37","type":"multiple_choice","method":"reading","difficulty":"easy","prompt":"She ___ the piano for ten years.","options":["plays","played","has played","playing"],"correct_answer":"has played","explanation":"For + durasi -> present perfect."},
-    {"id":"e38","type":"multiple_choice","method":"reading","difficulty":"easy","prompt":"I ___ here since 2020.","options":["work","worked","have worked","working"],"correct_answer":"have worked","explanation":"Since + tahun -> present perfect."},
-    {"id":"e39","type":"multiple_choice","method":"reading","difficulty":"easy","prompt":"They ___ married for 20 years.","options":["are","were","have been","been"],"correct_answer":"have been","explanation":"For + durasi -> present perfect."},
-    {"id":"e40","type":"multiple_choice","method":"reading","difficulty":"easy","prompt":"He ___ in this company since 2015.","options":["work","worked","has worked","working"],"correct_answer":"has worked","explanation":"Since + tahun -> present perfect."},
-    {"id":"m1","type":"multiple_choice","method":"reading","difficulty":"medium","prompt":"When ___ you ___ your first job?","options":["have / gotten","did / get","do / get","had / got"],"correct_answer":"did / get","explanation":"When menanyakan waktu spesifik -> past simple."},
-    {"id":"m2","type":"multiple_choice","method":"reading","difficulty":"medium","prompt":"When ___ you ___ the news?","options":["have / heard","did / hear","do / hear","had / heard"],"correct_answer":"did / hear","explanation":"When -> past simple."},
-    {"id":"m3","type":"multiple_choice","method":"reading","difficulty":"medium","prompt":"When ___ they ___ here?","options":["have / arrived","did / arrive","do / arrive","had / arrived"],"correct_answer":"did / arrive","explanation":"When -> past simple."},
-    {"id":"m4","type":"multiple_choice","method":"reading","difficulty":"medium","prompt":"When ___ she ___ this dress?","options":["has / bought","did / buy","does / buy","had / bought"],"correct_answer":"did / buy","explanation":"When -> past simple."},
-    {"id":"m5","type":"multiple_choice","method":"reading","difficulty":"medium","prompt":"When ___ he ___ the bus?","options":["has / taken","did / take","does / take","had / taken"],"correct_answer":"did / take","explanation":"When -> past simple."},
-    {"id":"m6","type":"multiple_choice","method":"reading","difficulty":"medium","prompt":"How long ___ you ___ English?","options":["did / study","have / studied","are / studying","do / study"],"correct_answer":"have / studied","explanation":"How long menanyakan durasi yang berlanjut -> present perfect."},
-    {"id":"m7","type":"multiple_choice","method":"reading","difficulty":"medium","prompt":"How long ___ she ___ him?","options":["did / know","has / known","does / know","is / knowing"],"correct_answer":"has / known","explanation":"How long -> present perfect."},
-    {"id":"m8","type":"multiple_choice","method":"reading","difficulty":"medium","prompt":"How long ___ they ___ here?","options":["did / live","have / lived","do / live","are / living"],"correct_answer":"have / lived","explanation":"How long -> present perfect."},
-    {"id":"m9","type":"multiple_choice","method":"reading","difficulty":"medium","prompt":"How long ___ you ___ this car?","options":["did / own","have / owned","do / own","are / owning"],"correct_answer":"have / owned","explanation":"How long -> present perfect."},
-    {"id":"m10","type":"multiple_choice","method":"reading","difficulty":"medium","prompt":"How long ___ it ___ since you saw him?","options":["did / be","has / been","is / been","was / been"],"correct_answer":"has / been","explanation":"How long + since -> present perfect."},
-    {"id":"m11","type":"multiple_choice","method":"reading","difficulty":"medium","prompt":"Where ___ you ___ yesterday?","options":["have / gone","did / go","do / go","had / gone"],"correct_answer":"did / go","explanation":"Yesterday -> past simple."},
-    {"id":"m12","type":"multiple_choice","method":"reading","difficulty":"medium","prompt":"Where ___ she ___ last night?","options":["has / stayed","did / stay","does / stay","had / stayed"],"correct_answer":"did / stay","explanation":"Last night -> past simple."},
-    {"id":"m13","type":"multiple_choice","method":"reading","difficulty":"medium","prompt":"What ___ you ___ for dinner last night?","options":["have / had","did / have","do / have","had / had"],"correct_answer":"did / have","explanation":"Last night -> past simple."},
-    {"id":"m14","type":"multiple_choice","method":"reading","difficulty":"medium","prompt":"What time ___ the movie ___?","options":["has / started","did / start","does / start","had / started"],"correct_answer":"did / start","explanation":"What time menanyakan waktu spesifik -> past simple."},
-    {"id":"m15","type":"multiple_choice","method":"reading","difficulty":"medium","prompt":"Why ___ you ___ so late?","options":["have / arrived","did / arrive","do / arrive","had / arrived"],"correct_answer":"did / arrive","explanation":"Why + kejadian lampau -> past simple."},
-    {"id":"m16","type":"multiple_choice","method":"reading","difficulty":"medium","prompt":"Look! Someone ___ the window!","options":["broke","breaks","has broken","is breaking"],"correct_answer":"has broken","explanation":"Look! menekankan hasil sekarang -> present perfect."},
-    {"id":"m17","type":"multiple_choice","method":"reading","difficulty":"medium","prompt":"Look! The dog ___ our food!","options":["ate","eats","has eaten","is eating"],"correct_answer":"has eaten","explanation":"Look! + hasil sekarang -> present perfect."},
-    {"id":"m18","type":"multiple_choice","method":"reading","difficulty":"medium","prompt":"Look! The cat ___ the milk!","options":["drank","drinks","has drunk","is drinking"],"correct_answer":"has drunk","explanation":"Look! + hasil sekarang -> present perfect."},
-    {"id":"m19","type":"multiple_choice","method":"reading","difficulty":"medium","prompt":"Look! The children ___ the wall!","options":["painted","paint","have painted","are painting"],"correct_answer":"have painted","explanation":"Look! + hasil sekarang -> present perfect."},
-    {"id":"m20","type":"multiple_choice","method":"reading","difficulty":"medium","prompt":"Look! The bus ___!","options":["left","leaves","has left","is leaving"],"correct_answer":"has left","explanation":"Look! + hasil sekarang -> present perfect. (Kalau bus masih terlihat jalan, 'is leaving' juga benar — tapi di sini bus sudah hilang = 'has left'.)"},
-    {"id":"m21","type":"multiple_choice","method":"reading","difficulty":"medium","prompt":"Listen! Someone ___ the piano.","options":["played","plays","is playing","has played"],"correct_answer":"is playing","explanation":"Listen! = kejadian sedang berlangsung -> present continuous."},
-    {"id":"m22","type":"multiple_choice","method":"reading","difficulty":"medium","prompt":"Listen! The phone ___!","options":["rang","rings","is ringing","has rung"],"correct_answer":"is ringing","explanation":"Listen! = sekarang -> present continuous."},
-    {"id":"m23","type":"multiple_choice","method":"reading","difficulty":"medium","prompt":"Listen! Someone ___!","options":["screamed","screams","is screaming","has screamed"],"correct_answer":"is screaming","explanation":"Listen! = sekarang -> present continuous."},
-    {"id":"m24","type":"multiple_choice","method":"reading","difficulty":"medium","prompt":"Listen! They ___ about something.","options":["argued","argue","are arguing","have argued"],"correct_answer":"are arguing","explanation":"Listen! = sekarang -> present continuous."},
-    {"id":"m25","type":"multiple_choice","method":"reading","difficulty":"medium","prompt":"Listen! She ___ a song.","options":["sang","sings","is singing","has sung"],"correct_answer":"is singing","explanation":"Listen! = sekarang -> present continuous."},
-    {"id":"m26","type":"multiple_choice","method":"reading","difficulty":"medium","prompt":"I ___ three books this month.","options":["read","have read","was reading","am reading"],"correct_answer":"have read","explanation":"This month = periode berjalan -> present perfect."},
-    {"id":"m27","type":"multiple_choice","method":"reading","difficulty":"medium","prompt":"She ___ a lot lately.","options":["studied","studies","has studied","studying"],"correct_answer":"has studied","explanation":"Lately = periode berjalan -> present perfect."},
-    {"id":"m28","type":"multiple_choice","method":"reading","difficulty":"medium","prompt":"We ___ many movies recently.","options":["watched","watch","have watched","watching"],"correct_answer":"have watched","explanation":"Recently = periode berjalan -> present perfect."},
-    {"id":"m29","type":"multiple_choice","method":"reading","difficulty":"medium","prompt":"He ___ in this office for three years.","options":["worked","works","has worked","working"],"correct_answer":"has worked","explanation":"For + durasi -> present perfect."},
-    {"id":"m30","type":"multiple_choice","method":"reading","difficulty":"medium","prompt":"They ___ to Paris many times.","options":["went","go","have been","have gone"],"correct_answer":"have been","explanation":"Many times = pengalaman -> present perfect + been."},
-    {"id":"m31","type":"multiple_choice","method":"reading","difficulty":"medium","prompt":"I ___ here since 2019.","options":["live","lived","have lived","living"],"correct_answer":"have lived","explanation":"Since + tahun -> present perfect."},
-    {"id":"m32","type":"multiple_choice","method":"reading","difficulty":"medium","prompt":"She ___ the piano since she was a child.","options":["played","plays","has played","playing"],"correct_answer":"has played","explanation":"Since + kejadian lampau -> present perfect."},
-    {"id":"m33","type":"multiple_choice","method":"reading","difficulty":"medium","prompt":"We ___ each other for ten years.","options":["know","knew","have known","knowing"],"correct_answer":"have known","explanation":"For + durasi -> present perfect."},
-    {"id":"m34","type":"multiple_choice","method":"reading","difficulty":"medium","prompt":"He ___ this car since January.","options":["has","has had","had","having"],"correct_answer":"has had","explanation":"Since + bulan -> present perfect."},
-    {"id":"m35","type":"multiple_choice","method":"reading","difficulty":"medium","prompt":"I ___ three cups of coffee today.","options":["drank","drink","have drunk","drinking"],"correct_answer":"have drunk","explanation":"Today = periode berjalan -> present perfect."},
-    {"id":"m36","type":"multiple_choice","method":"reading","difficulty":"medium","prompt":"Have you ___ your homework?","options":["finish","finished","finishing","finishes"],"correct_answer":"finished","explanation":"Have you + V3."},
-    {"id":"m37","type":"multiple_choice","method":"reading","difficulty":"medium","prompt":"___ you finished your homework ___?","options":["Did / yet","Have / yet","Have / already","Do / yet"],"correct_answer":"Have / yet","explanation":"Yet di akhir kalimat tanya -> present perfect."},
-    {"id":"m38","type":"multiple_choice","method":"reading","difficulty":"medium","prompt":"She ___ never ___ to Japan.","options":["has / gone","has / been","did / go","has / went"],"correct_answer":"has / been","explanation":"Never + pengalaman -> present perfect + been."},
-    {"id":"m39","type":"multiple_choice","method":"reading","difficulty":"medium","prompt":"We ___ already ___ the report.","options":["have / sent","did / send","have / send","are / sending"],"correct_answer":"have / sent","explanation":"Already -> present perfect."},
-    {"id":"m40","type":"multiple_choice","method":"reading","difficulty":"medium","prompt":"I ___ just ___ from the airport.","options":["have / arrived","did / arrive","have / arrive","am / arriving"],"correct_answer":"have / arrived","explanation":"Just -> present perfect."},
-    {"id":"h1","type":"multiple_choice","method":"reading","difficulty":"hard","prompt":"I ___ my keys this morning, and I still cannot find them.","options":["lost","have lost","lose","am losing"],"correct_answer":"lost","explanation":"JEBAKAN. This morning (waktu spesifik) menang atas still cannot find -> past simple lost."},
-    {"id":"h2","type":"multiple_choice","method":"reading","difficulty":"hard","prompt":"She ___ her bag this morning, and she is still looking for it.","options":["lost","has lost","loses","is losing"],"correct_answer":"lost","explanation":"This morning = waktu spesifik -> lost."},
-    {"id":"h3","type":"multiple_choice","method":"reading","difficulty":"hard","prompt":"They ___ their tickets this morning, and they are still searching.","options":["lost","have lost","lose","are losing"],"correct_answer":"lost","explanation":"This morning -> past simple."},
-    {"id":"h4","type":"multiple_choice","method":"reading","difficulty":"hard","prompt":"He ___ his phone this morning, and it is still missing.","options":["lost","has lost","loses","is losing"],"correct_answer":"lost","explanation":"This morning -> past simple."},
-    {"id":"h5","type":"multiple_choice","method":"reading","difficulty":"hard","prompt":"I ___ my wallet this morning, and I still do not have it.","options":["lost","have lost","lose","am losing"],"correct_answer":"lost","explanation":"This morning -> past simple."},
-    {"id":"h6","type":"multiple_choice","method":"reading","difficulty":"hard","prompt":"He ___ the news this morning, and he is still shocked.","options":["heard","has heard","hears","is hearing"],"correct_answer":"heard","explanation":"This morning -> past simple."},
-    {"id":"h7","type":"multiple_choice","method":"reading","difficulty":"hard","prompt":"I ___ the movie this morning, and I am still thinking about it.","options":["saw","have seen","see","am seeing"],"correct_answer":"saw","explanation":"This morning -> past simple."},
-    {"id":"h8","type":"multiple_choice","method":"reading","difficulty":"hard","prompt":"She ___ the letter this morning, and she still has not replied.","options":["received","has received","receives","is receiving"],"correct_answer":"received","explanation":"This morning -> past simple."},
-    {"id":"h9","type":"multiple_choice","method":"reading","difficulty":"hard","prompt":"They ___ the report this morning, and they are still reviewing it.","options":["submitted","have submitted","submit","are submitting"],"correct_answer":"submitted","explanation":"This morning -> past simple."},
-    {"id":"h10","type":"multiple_choice","method":"reading","difficulty":"hard","prompt":"He ___ the package this morning, and it is still in the car.","options":["brought","has brought","brings","is bringing"],"correct_answer":"brought","explanation":"This morning -> past simple."},
-    {"id":"h11","type":"multiple_choice","method":"reading","difficulty":"hard","prompt":"Have you ever ___ to Japan?","options":["been","gone","went","go"],"correct_answer":"been","explanation":"JEBAKAN KLASIK. Been = pengalaman. Gone = sudah pergi (masih di sana)."},
-    {"id":"h12","type":"multiple_choice","method":"reading","difficulty":"hard","prompt":"She has ___ to the store — she will be back soon.","options":["been","gone","went","go"],"correct_answer":"gone","explanation":"Gone = pergi dan belum kembali (masih di sana)."},
-    {"id":"h13","type":"multiple_choice","method":"reading","difficulty":"hard","prompt":"I have ___ to Paris three times.","options":["been","gone","went","go"],"correct_answer":"been","explanation":"Pengalaman -> been."},
-    {"id":"h14","type":"multiple_choice","method":"reading","difficulty":"hard","prompt":"They have ___ to the party — they are not home.","options":["been","gone","went","go"],"correct_answer":"gone","explanation":"Gone = pergi, masih di sana."},
-    {"id":"h15","type":"multiple_choice","method":"reading","difficulty":"hard","prompt":"He has ___ to London twice this year.","options":["been","gone","went","go"],"correct_answer":"been","explanation":"Pengalaman (twice) -> been."},
-    {"id":"h16","type":"multiple_choice","method":"reading","difficulty":"hard","prompt":"She is not here — she has ___ to the bathroom.","options":["been","gone","went","go"],"correct_answer":"gone","explanation":"Gone = pergi, masih di sana."},
-    {"id":"h17","type":"multiple_choice","method":"reading","difficulty":"hard","prompt":"Have you ever ___ to Bali?","options":["been","gone","went","go"],"correct_answer":"been","explanation":"Pengalaman -> been."},
-    {"id":"h18","type":"multiple_choice","method":"reading","difficulty":"hard","prompt":"My parents have ___ to Europe several times.","options":["been","gone","went","go"],"correct_answer":"been","explanation":"Several times = pengalaman -> been."},
-    {"id":"h19","type":"multiple_choice","method":"reading","difficulty":"hard","prompt":"Where is Tom? He has ___ to the gym.","options":["been","gone","went","go"],"correct_answer":"gone","explanation":"Gone = masih di gym."},
-    {"id":"h20","type":"multiple_choice","method":"reading","difficulty":"hard","prompt":"I have ___ to that restaurant once.","options":["been","gone","went","go"],"correct_answer":"been","explanation":"Once = pengalaman -> been."},
-    {"id":"h21","type":"multiple_choice","method":"reading","difficulty":"hard","prompt":"It is the first time I ___ sushi.","options":["eat","ate","have eaten","had eaten"],"correct_answer":"have eaten","explanation":"Struktur: It is the first time I have + V3."},
-    {"id":"h22","type":"multiple_choice","method":"reading","difficulty":"hard","prompt":"It is the first time she ___ a horse.","options":["rides","rode","has ridden","had ridden"],"correct_answer":"has ridden","explanation":"First time -> present perfect."},
-    {"id":"h23","type":"multiple_choice","method":"reading","difficulty":"hard","prompt":"This is the first time we ___ this movie.","options":["see","saw","have seen","had seen"],"correct_answer":"have seen","explanation":"First time -> present perfect."},
-    {"id":"h24","type":"multiple_choice","method":"reading","difficulty":"hard","prompt":"It is the first time they ___ to London.","options":["go","went","have gone","had gone"],"correct_answer":"have gone","explanation":"First time -> present perfect."},
-    {"id":"h25","type":"multiple_choice","method":"reading","difficulty":"hard","prompt":"It is the first time I ___ a speech in public.","options":["give","gave","have given","had given"],"correct_answer":"have given","explanation":"First time -> present perfect."},
-    {"id":"h26","type":"multiple_choice","method":"reading","difficulty":"hard","prompt":"It is the first time he ___ such a thing.","options":["does","did","has done","had done"],"correct_answer":"has done","explanation":"First time -> present perfect."},
-    {"id":"h27","type":"multiple_choice","method":"reading","difficulty":"hard","prompt":"This is the first time we ___ this dish.","options":["try","tried","have tried","had tried"],"correct_answer":"have tried","explanation":"First time -> present perfect."},
-    {"id":"h28","type":"multiple_choice","method":"reading","difficulty":"hard","prompt":"It is the first time she ___ to me.","options":["speaks","spoke","has spoken","had spoken"],"correct_answer":"has spoken","explanation":"First time -> present perfect."},
-    {"id":"h29","type":"multiple_choice","method":"reading","difficulty":"hard","prompt":"It is the first time I ___ such a beautiful sunset.","options":["see","saw","have seen","had seen"],"correct_answer":"have seen","explanation":"First time -> present perfect."},
-    {"id":"h30","type":"multiple_choice","method":"reading","difficulty":"hard","prompt":"It is the first time they ___ the truth.","options":["hear","heard","have heard","had heard"],"correct_answer":"have heard","explanation":"First time -> present perfect."},
-    {"id":"h31","type":"multiple_choice","method":"reading","difficulty":"hard","prompt":"I ___ three books this month.","options":["read","have read","was reading","am reading"],"correct_answer":"have read","explanation":"This month = periode berjalan -> present perfect."},
-    {"id":"h32","type":"multiple_choice","method":"reading","difficulty":"hard","prompt":"I ___ three books last month.","options":["read","have read","was reading","am reading"],"correct_answer":"read","explanation":"KEMBAR h31. Last month = periode selesai -> past simple read."},
-    {"id":"h33","type":"multiple_choice","method":"reading","difficulty":"hard","prompt":"She ___ a lot this year.","options":["studied","has studied","studies","is studying"],"correct_answer":"has studied","explanation":"This year = periode berjalan -> present perfect."},
-    {"id":"h34","type":"multiple_choice","method":"reading","difficulty":"hard","prompt":"She ___ a lot last year.","options":["studied","has studied","studies","is studying"],"correct_answer":"studied","explanation":"KEMBAR h33. Last year -> past simple."},
-    {"id":"h35","type":"multiple_choice","method":"reading","difficulty":"hard","prompt":"We ___ many emails this week.","options":["sent","have sent","send","are sending"],"correct_answer":"have sent","explanation":"This week = periode berjalan -> present perfect."},
-    {"id":"h36","type":"multiple_choice","method":"reading","difficulty":"hard","prompt":"We ___ many emails last week.","options":["sent","have sent","send","are sending"],"correct_answer":"sent","explanation":"Last week -> past simple."},
-    {"id":"h37","type":"multiple_choice","method":"reading","difficulty":"hard","prompt":"He ___ in this office this year.","options":["worked","has worked","works","is working"],"correct_answer":"has worked","explanation":"This year -> present perfect."},
-    {"id":"h38","type":"multiple_choice","method":"reading","difficulty":"hard","prompt":"He ___ in this office last year.","options":["worked","has worked","works","is working"],"correct_answer":"worked","explanation":"Last year -> past simple."},
-    {"id":"h39","type":"multiple_choice","method":"reading","difficulty":"hard","prompt":"They ___ to Paris twice this year.","options":["went","have been","go","are going"],"correct_answer":"have been","explanation":"This year + twice = pengalaman -> present perfect."},
-    {"id":"h40","type":"multiple_choice","method":"reading","difficulty":"hard","prompt":"They ___ to Paris twice last year.","options":["went","have been","go","are going"],"correct_answer":"went","explanation":"Last year + twice -> past simple."}
+    {
+      "id": "e1",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "easy",
+      "prompt": "She ___ to Paris last summer.",
+      "options": [
+        "went",
+        "has gone",
+        "has been",
+        "goes"
+      ],
+      "correct_answer": "went",
+      "explanation": "Last summer = waktu lampau spesifik -> past simple. 'Has gone' / 'has been' adalah present perfect — tidak boleh dengan waktu spesifik."
+    },
+    {
+      "id": "e2",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "easy",
+      "prompt": "I ___ him yesterday at the meeting.",
+      "options": [
+        "saw",
+        "have seen",
+        "see",
+        "was seeing"
+      ],
+      "correct_answer": "saw",
+      "explanation": "Yesterday = waktu lampau spesifik -> past simple. 'Have seen' (present perfect) salah karena ada penanda waktu."
+    },
+    {
+      "id": "e3",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "easy",
+      "prompt": "They ___ at that hotel last night.",
+      "options": [
+        "stayed",
+        "have stayed",
+        "stay",
+        "were staying"
+      ],
+      "correct_answer": "stayed",
+      "explanation": "Last night = waktu lampau spesifik -> past simple."
+    },
+    {
+      "id": "e4",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "easy",
+      "prompt": "He ___ the bus two hours ago.",
+      "options": [
+        "took",
+        "has taken",
+        "takes",
+        "was taking"
+      ],
+      "correct_answer": "took",
+      "explanation": "Two hours ago = waktu lampau spesifik -> past simple."
+    },
+    {
+      "id": "e5",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "easy",
+      "prompt": "We ___ a great movie last weekend.",
+      "options": [
+        "saw",
+        "have seen",
+        "see",
+        "were seeing"
+      ],
+      "correct_answer": "saw",
+      "explanation": "Last weekend -> past simple."
+    },
+    {
+      "id": "e6",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "easy",
+      "prompt": "I ___ my keys yesterday, but I found them later.",
+      "options": [
+        "lost",
+        "have lost",
+        "lose",
+        "was losing"
+      ],
+      "correct_answer": "lost",
+      "explanation": "Yesterday + found later = dua kejadian selesai -> past simple."
+    },
+    {
+      "id": "e7",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "easy",
+      "prompt": "She ___ the report yesterday afternoon.",
+      "options": [
+        "finished",
+        "has finished",
+        "finishes",
+        "was finishing"
+      ],
+      "correct_answer": "finished",
+      "explanation": "Yesterday afternoon -> past simple."
+    },
+    {
+      "id": "e8",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "easy",
+      "prompt": "I ___ a new phone last Monday.",
+      "options": [
+        "bought",
+        "have bought",
+        "buy",
+        "was buying"
+      ],
+      "correct_answer": "bought",
+      "explanation": "Last Monday -> past simple."
+    },
+    {
+      "id": "e9",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "easy",
+      "prompt": "She ___ a new laptop last week.",
+      "options": [
+        "bought",
+        "has bought",
+        "buys",
+        "was buying"
+      ],
+      "correct_answer": "bought",
+      "explanation": "Last week -> past simple."
+    },
+    {
+      "id": "e10",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "easy",
+      "prompt": "I ___ an old friend two days ago.",
+      "options": [
+        "met",
+        "have met",
+        "meet",
+        "was meeting"
+      ],
+      "correct_answer": "met",
+      "explanation": "Two days ago -> past simple."
+    },
+    {
+      "id": "e11",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "easy",
+      "prompt": "They ___ to Bali last summer.",
+      "options": [
+        "flew",
+        "have flown",
+        "fly",
+        "were flying"
+      ],
+      "correct_answer": "flew",
+      "explanation": "Last summer -> past simple."
+    },
+    {
+      "id": "e12",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "easy",
+      "prompt": "She ___ a beautiful song at the party last night.",
+      "options": [
+        "sang",
+        "has sung",
+        "sings",
+        "was singing"
+      ],
+      "correct_answer": "sang",
+      "explanation": "Last night -> past simple."
+    },
+    {
+      "id": "e13",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "easy",
+      "prompt": "He ___ the news last night.",
+      "options": [
+        "heard",
+        "has heard",
+        "hears",
+        "was hearing"
+      ],
+      "correct_answer": "heard",
+      "explanation": "Last night -> past simple."
+    },
+    {
+      "id": "e14",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "easy",
+      "prompt": "We ___ at the airport at 8 AM yesterday.",
+      "options": [
+        "arrived",
+        "have arrived",
+        "arrive",
+        "were arriving"
+      ],
+      "correct_answer": "arrived",
+      "explanation": "Yesterday + 8 AM -> past simple."
+    },
+    {
+      "id": "e15",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "easy",
+      "prompt": "She ___ the letter last night.",
+      "options": [
+        "wrote",
+        "has written",
+        "writes",
+        "was writing"
+      ],
+      "correct_answer": "wrote",
+      "explanation": "Last night -> past simple."
+    },
+    {
+      "id": "e16",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "easy",
+      "prompt": "I ___ this movie three times.",
+      "options": [
+        "saw",
+        "have seen",
+        "see",
+        "am seeing"
+      ],
+      "correct_answer": "have seen",
+      "explanation": "Three times = pengalaman hidup -> present perfect. 'Saw' salah karena fokus pada pengalaman (berapa kali), bukan waktu spesifik."
+    },
+    {
+      "id": "e17",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "easy",
+      "prompt": "I have already ___ my lunch.",
+      "options": [
+        "ate",
+        "eaten",
+        "eat",
+        "eating"
+      ],
+      "correct_answer": "eaten",
+      "explanation": "'Already' + 'have' -> present perfect -> V3. 'Ate' salah karena V2 (past simple)."
+    },
+    {
+      "id": "e18",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "easy",
+      "prompt": "She has never ___ to Japan.",
+      "options": [
+        "been",
+        "gone",
+        "went",
+        "go"
+      ],
+      "correct_answer": "been",
+      "explanation": "'Never' + experience -> present perfect. 'Been to' = pernah ke. 'Gone to' = masih di sana. Untuk pengalaman -> 'been'."
+    },
+    {
+      "id": "e19",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "easy",
+      "prompt": "Have you ever ___ that movie?",
+      "options": [
+        "saw",
+        "seen",
+        "see",
+        "seeing"
+      ],
+      "correct_answer": "seen",
+      "explanation": "'Ever' = pengalaman -> present perfect -> V3."
+    },
+    {
+      "id": "e20",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "easy",
+      "prompt": "I have never ___ such a beautiful sunset.",
+      "options": [
+        "saw",
+        "seen",
+        "see",
+        "seeing"
+      ],
+      "correct_answer": "seen",
+      "explanation": "'Never' -> present perfect -> V3."
+    },
+    {
+      "id": "e21",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "easy",
+      "prompt": "They have just ___ to Paris.",
+      "options": [
+        "went",
+        "gone",
+        "go",
+        "going"
+      ],
+      "correct_answer": "gone",
+      "explanation": "'Just' + 'have' -> present perfect. 'Gone to Paris' = pergi (masih di sana). 'Went' salah (V2 bukan V3)."
+    },
+    {
+      "id": "e22",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "easy",
+      "prompt": "He has never ___ a horse.",
+      "options": [
+        "rode",
+        "ridden",
+        "ride",
+        "riding"
+      ],
+      "correct_answer": "ridden",
+      "explanation": "'Never' -> present perfect -> V3 (ridden)."
+    },
+    {
+      "id": "e23",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "easy",
+      "prompt": "I have just ___ my homework.",
+      "options": [
+        "did",
+        "done",
+        "do",
+        "doing"
+      ],
+      "correct_answer": "done",
+      "explanation": "'Just' -> present perfect -> V3 (done)."
+    },
+    {
+      "id": "e24",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "easy",
+      "prompt": "She has already ___ the letter.",
+      "options": [
+        "wrote",
+        "written",
+        "write",
+        "writing"
+      ],
+      "correct_answer": "written",
+      "explanation": "'Already' -> present perfect -> V3 (written)."
+    },
+    {
+      "id": "e25",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "easy",
+      "prompt": "They have ___ all the cake.",
+      "options": [
+        "ate",
+        "eaten",
+        "eat",
+        "eating"
+      ],
+      "correct_answer": "eaten",
+      "explanation": "'Have' -> present perfect -> V3."
+    },
+    {
+      "id": "e26",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "easy",
+      "prompt": "I have never ___ sushi.",
+      "options": [
+        "ate",
+        "eaten",
+        "eat",
+        "eating"
+      ],
+      "correct_answer": "eaten",
+      "explanation": "'Never' -> present perfect -> V3."
+    },
+    {
+      "id": "e27",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "easy",
+      "prompt": "Have you ever ___ to Australia?",
+      "options": [
+        "went",
+        "gone",
+        "been",
+        "go"
+      ],
+      "correct_answer": "been",
+      "explanation": "'Ever' + pengalaman -> 'been to' (pernah ke). 'Gone to' = pergi dan masih di sana."
+    },
+    {
+      "id": "e28",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "easy",
+      "prompt": "He has just ___ his car.",
+      "options": [
+        "drove",
+        "driven",
+        "drive",
+        "driving"
+      ],
+      "correct_answer": "driven",
+      "explanation": "'Just' -> present perfect -> V3 (driven)."
+    },
+    {
+      "id": "e29",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "easy",
+      "prompt": "She has never ___ this song before.",
+      "options": [
+        "sang",
+        "sung",
+        "sing",
+        "singing"
+      ],
+      "correct_answer": "sung",
+      "explanation": "'Never' -> present perfect -> V3 (sung)."
+    },
+    {
+      "id": "e30",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "easy",
+      "prompt": "We have already ___ the tickets.",
+      "options": [
+        "chose",
+        "chosen",
+        "choose",
+        "choosing"
+      ],
+      "correct_answer": "chosen",
+      "explanation": "'Already' -> present perfect -> V3 (chosen)."
+    },
+    {
+      "id": "e31",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "easy",
+      "prompt": "I ___ here since 2020.",
+      "options": [
+        "worked",
+        "have worked",
+        "work",
+        "am working"
+      ],
+      "correct_answer": "have worked",
+      "explanation": "'Since 2020' -> present perfect (dari 2020 sampai sekarang masih bekerja)."
+    },
+    {
+      "id": "e32",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "easy",
+      "prompt": "She ___ in London for 5 years.",
+      "options": [
+        "lived",
+        "has lived",
+        "lives",
+        "is living"
+      ],
+      "correct_answer": "has lived",
+      "explanation": "'For 5 years' -> present perfect (masih tinggal di London)."
+    },
+    {
+      "id": "e33",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "easy",
+      "prompt": "I ___ him for 10 years.",
+      "options": [
+        "knew",
+        "have known",
+        "know",
+        "am knowing"
+      ],
+      "correct_answer": "have known",
+      "explanation": "'For 10 years' -> present perfect (masih kenal). 'Know' adalah state verb — tidak dipakai di continuous."
+    },
+    {
+      "id": "e34",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "easy",
+      "prompt": "They ___ married for 20 years.",
+      "options": [
+        "were",
+        "have been",
+        "are",
+        "are being"
+      ],
+      "correct_answer": "have been",
+      "explanation": "'For 20 years' -> present perfect (masih menikah)."
+    },
+    {
+      "id": "e35",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "easy",
+      "prompt": "He ___ this car since January.",
+      "options": [
+        "had",
+        "has had",
+        "has",
+        "is having"
+      ],
+      "correct_answer": "has had",
+      "explanation": "'Since January' -> present perfect (masih punya mobil)."
+    },
+    {
+      "id": "e36",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "easy",
+      "prompt": "I ___ English for three years.",
+      "options": [
+        "studied",
+        "have studied",
+        "study",
+        "am studying"
+      ],
+      "correct_answer": "have studied",
+      "explanation": "'For three years' -> present perfect (masih belajar bahasa Inggris)."
+    },
+    {
+      "id": "e37",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "easy",
+      "prompt": "She ___ the piano since she was a child.",
+      "options": [
+        "played",
+        "has played",
+        "plays",
+        "is playing"
+      ],
+      "correct_answer": "has played",
+      "explanation": "'Since she was a child' -> present perfect (masih main piano)."
+    },
+    {
+      "id": "e38",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "easy",
+      "prompt": "We ___ in Jakarta since 2015.",
+      "options": [
+        "lived",
+        "have lived",
+        "live",
+        "are living"
+      ],
+      "correct_answer": "have lived",
+      "explanation": "'Since 2015' -> present perfect (masih tinggal di Jakarta)."
+    },
+    {
+      "id": "e39",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "easy",
+      "prompt": "I ___ him since Monday.",
+      "options": [
+        "didn't see",
+        "haven't seen",
+        "don't see",
+        "am not seeing"
+      ],
+      "correct_answer": "haven't seen",
+      "explanation": "'Since Monday' -> present perfect negatif. 'Didn't see' salah karena past simple = waktu spesifik."
+    },
+    {
+      "id": "e40",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "easy",
+      "prompt": "They ___ in this town since they were kids.",
+      "options": [
+        "lived",
+        "have lived",
+        "live",
+        "are living"
+      ],
+      "correct_answer": "have lived",
+      "explanation": "'Since they were kids' -> present perfect (masih tinggal di kota ini)."
+    },
+    {
+      "id": "m1",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "medium",
+      "prompt": "When ___ you ___ your first job?",
+      "options": [
+        "have / gotten",
+        "did / get",
+        "do / get",
+        "had / got"
+      ],
+      "correct_answer": "did / get",
+      "explanation": "When menanyakan waktu spesifik -> past simple."
+    },
+    {
+      "id": "m2",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "medium",
+      "prompt": "When ___ you ___ the news?",
+      "options": [
+        "have / heard",
+        "did / hear",
+        "do / hear",
+        "had / heard"
+      ],
+      "correct_answer": "did / hear",
+      "explanation": "When -> past simple."
+    },
+    {
+      "id": "m3",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "medium",
+      "prompt": "When ___ they ___ here?",
+      "options": [
+        "have / arrived",
+        "did / arrive",
+        "do / arrive",
+        "had / arrived"
+      ],
+      "correct_answer": "did / arrive",
+      "explanation": "When -> past simple."
+    },
+    {
+      "id": "m4",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "medium",
+      "prompt": "When ___ she ___ this dress?",
+      "options": [
+        "has / bought",
+        "did / buy",
+        "does / buy",
+        "had / bought"
+      ],
+      "correct_answer": "did / buy",
+      "explanation": "When -> past simple."
+    },
+    {
+      "id": "m5",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "medium",
+      "prompt": "When ___ he ___ the bus?",
+      "options": [
+        "has / taken",
+        "did / take",
+        "does / take",
+        "had / taken"
+      ],
+      "correct_answer": "did / take",
+      "explanation": "When -> past simple."
+    },
+    {
+      "id": "m6",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "medium",
+      "prompt": "How long ___ you ___ English?",
+      "options": [
+        "did / study",
+        "have / studied",
+        "are / studying",
+        "do / study"
+      ],
+      "correct_answer": "have / studied",
+      "explanation": "How long menanyakan durasi yang berlanjut -> present perfect."
+    },
+    {
+      "id": "m7",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "medium",
+      "prompt": "How long ___ she ___ him?",
+      "options": [
+        "did / know",
+        "has / known",
+        "does / know",
+        "is / knowing"
+      ],
+      "correct_answer": "has / known",
+      "explanation": "How long -> present perfect."
+    },
+    {
+      "id": "m8",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "medium",
+      "prompt": "How long ___ they ___ here?",
+      "options": [
+        "did / live",
+        "have / lived",
+        "do / live",
+        "are / living"
+      ],
+      "correct_answer": "have / lived",
+      "explanation": "How long -> present perfect."
+    },
+    {
+      "id": "m9",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "medium",
+      "prompt": "How long ___ you ___ this car?",
+      "options": [
+        "did / own",
+        "have / owned",
+        "do / own",
+        "are / owning"
+      ],
+      "correct_answer": "have / owned",
+      "explanation": "How long -> present perfect."
+    },
+    {
+      "id": "m10",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "medium",
+      "prompt": "How long ___ it ___ since you saw him?",
+      "options": [
+        "did / be",
+        "has / been",
+        "is / been",
+        "was / been"
+      ],
+      "correct_answer": "has / been",
+      "explanation": "How long + since -> present perfect."
+    },
+    {
+      "id": "m11",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "medium",
+      "prompt": "Where ___ you ___ yesterday?",
+      "options": [
+        "have / gone",
+        "did / go",
+        "do / go",
+        "had / gone"
+      ],
+      "correct_answer": "did / go",
+      "explanation": "Yesterday -> past simple."
+    },
+    {
+      "id": "m12",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "medium",
+      "prompt": "Where ___ she ___ last night?",
+      "options": [
+        "has / stayed",
+        "did / stay",
+        "does / stay",
+        "had / stayed"
+      ],
+      "correct_answer": "did / stay",
+      "explanation": "Last night -> past simple."
+    },
+    {
+      "id": "m13",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "medium",
+      "prompt": "What ___ you ___ for dinner last night?",
+      "options": [
+        "have / had",
+        "did / have",
+        "do / have",
+        "had / had"
+      ],
+      "correct_answer": "did / have",
+      "explanation": "Last night -> past simple."
+    },
+    {
+      "id": "m14",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "medium",
+      "prompt": "What time ___ the movie ___?",
+      "options": [
+        "has / started",
+        "did / start",
+        "does / start",
+        "had / started"
+      ],
+      "correct_answer": "did / start",
+      "explanation": "What time menanyakan waktu spesifik -> past simple."
+    },
+    {
+      "id": "m15",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "medium",
+      "prompt": "Why ___ you ___ so late?",
+      "options": [
+        "have / arrived",
+        "did / arrive",
+        "do / arrive",
+        "had / arrived"
+      ],
+      "correct_answer": "did / arrive",
+      "explanation": "Why + kejadian lampau -> past simple."
+    },
+    {
+      "id": "m16",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "medium",
+      "prompt": "Look! Someone ___ the window!",
+      "options": [
+        "broke",
+        "breaks",
+        "has broken",
+        "is breaking"
+      ],
+      "correct_answer": "has broken",
+      "explanation": "Look! menekankan hasil sekarang -> present perfect."
+    },
+    {
+      "id": "m17",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "medium",
+      "prompt": "Look! The dog ___ our food!",
+      "options": [
+        "ate",
+        "eats",
+        "has eaten",
+        "is eating"
+      ],
+      "correct_answer": "has eaten",
+      "explanation": "Look! + hasil sekarang -> present perfect."
+    },
+    {
+      "id": "m18",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "medium",
+      "prompt": "Look! The cat ___ the milk!",
+      "options": [
+        "drank",
+        "drinks",
+        "has drunk",
+        "is drinking"
+      ],
+      "correct_answer": "has drunk",
+      "explanation": "Look! + hasil sekarang -> present perfect."
+    },
+    {
+      "id": "m19",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "medium",
+      "prompt": "Look! The children ___ the wall!",
+      "options": [
+        "painted",
+        "paint",
+        "have painted",
+        "are painting"
+      ],
+      "correct_answer": "have painted",
+      "explanation": "Look! + hasil sekarang -> present perfect."
+    },
+    {
+      "id": "m20",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "medium",
+      "prompt": "Look! The bus ___!",
+      "options": [
+        "left",
+        "leaves",
+        "has left",
+        "is leaving"
+      ],
+      "correct_answer": "has left",
+      "explanation": "Look! + hasil sekarang -> present perfect. (Kalau bus masih terlihat jalan, 'is leaving' juga benar — tapi di sini bus sudah hilang = 'has left'.)"
+    },
+    {
+      "id": "m21",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "medium",
+      "prompt": "Listen! Someone ___ the piano.",
+      "options": [
+        "played",
+        "plays",
+        "is playing",
+        "has played"
+      ],
+      "correct_answer": "is playing",
+      "explanation": "Listen! = kejadian sedang berlangsung -> present continuous."
+    },
+    {
+      "id": "m22",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "medium",
+      "prompt": "Listen! The phone ___!",
+      "options": [
+        "rang",
+        "rings",
+        "is ringing",
+        "has rung"
+      ],
+      "correct_answer": "is ringing",
+      "explanation": "Listen! = sekarang -> present continuous."
+    },
+    {
+      "id": "m23",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "medium",
+      "prompt": "Listen! Someone ___!",
+      "options": [
+        "screamed",
+        "screams",
+        "is screaming",
+        "has screamed"
+      ],
+      "correct_answer": "is screaming",
+      "explanation": "Listen! = sekarang -> present continuous."
+    },
+    {
+      "id": "m24",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "medium",
+      "prompt": "Listen! They ___ about something.",
+      "options": [
+        "argued",
+        "argue",
+        "are arguing",
+        "have argued"
+      ],
+      "correct_answer": "are arguing",
+      "explanation": "Listen! = sekarang -> present continuous."
+    },
+    {
+      "id": "m25",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "medium",
+      "prompt": "Listen! She ___ a song.",
+      "options": [
+        "sang",
+        "sings",
+        "is singing",
+        "has sung"
+      ],
+      "correct_answer": "is singing",
+      "explanation": "Listen! = sekarang -> present continuous."
+    },
+    {
+      "id": "m26",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "medium",
+      "prompt": "I ___ three books this month.",
+      "options": [
+        "read",
+        "have read",
+        "was reading",
+        "am reading"
+      ],
+      "correct_answer": "have read",
+      "explanation": "This month = periode berjalan -> present perfect."
+    },
+    {
+      "id": "m27",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "medium",
+      "prompt": "She ___ a lot lately.",
+      "options": [
+        "studied",
+        "studies",
+        "has studied",
+        "studying"
+      ],
+      "correct_answer": "has studied",
+      "explanation": "Lately = periode berjalan -> present perfect."
+    },
+    {
+      "id": "m28",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "medium",
+      "prompt": "We ___ many movies recently.",
+      "options": [
+        "watched",
+        "watch",
+        "have watched",
+        "watching"
+      ],
+      "correct_answer": "have watched",
+      "explanation": "Recently = periode berjalan -> present perfect."
+    },
+    {
+      "id": "m29",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "medium",
+      "prompt": "He ___ in this office for three years.",
+      "options": [
+        "worked",
+        "works",
+        "has worked",
+        "working"
+      ],
+      "correct_answer": "has worked",
+      "explanation": "For + durasi -> present perfect."
+    },
+    {
+      "id": "m30",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "medium",
+      "prompt": "They ___ to Paris many times.",
+      "options": [
+        "went",
+        "go",
+        "have been",
+        "have gone"
+      ],
+      "correct_answer": "have been",
+      "explanation": "Many times = pengalaman -> present perfect + been."
+    },
+    {
+      "id": "m31",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "medium",
+      "prompt": "I ___ here since 2019.",
+      "options": [
+        "live",
+        "lived",
+        "have lived",
+        "living"
+      ],
+      "correct_answer": "have lived",
+      "explanation": "Since + tahun -> present perfect."
+    },
+    {
+      "id": "m32",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "medium",
+      "prompt": "She ___ the piano since she was a child.",
+      "options": [
+        "played",
+        "plays",
+        "has played",
+        "playing"
+      ],
+      "correct_answer": "has played",
+      "explanation": "Since + kejadian lampau -> present perfect."
+    },
+    {
+      "id": "m33",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "medium",
+      "prompt": "We ___ each other for ten years.",
+      "options": [
+        "know",
+        "knew",
+        "have known",
+        "knowing"
+      ],
+      "correct_answer": "have known",
+      "explanation": "For + durasi -> present perfect."
+    },
+    {
+      "id": "m34",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "medium",
+      "prompt": "He ___ this car since January.",
+      "options": [
+        "has",
+        "has had",
+        "had",
+        "having"
+      ],
+      "correct_answer": "has had",
+      "explanation": "Since + bulan -> present perfect."
+    },
+    {
+      "id": "m35",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "medium",
+      "prompt": "I ___ three cups of coffee today.",
+      "options": [
+        "drank",
+        "drink",
+        "have drunk",
+        "drinking"
+      ],
+      "correct_answer": "have drunk",
+      "explanation": "Today = periode berjalan -> present perfect."
+    },
+    {
+      "id": "m36",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "medium",
+      "prompt": "Have you ___ your homework?",
+      "options": [
+        "finish",
+        "finished",
+        "finishing",
+        "finishes"
+      ],
+      "correct_answer": "finished",
+      "explanation": "Have you + V3."
+    },
+    {
+      "id": "m37",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "medium",
+      "prompt": "___ you finished your homework ___?",
+      "options": [
+        "Did / yet",
+        "Have / yet",
+        "Have / already",
+        "Do / yet"
+      ],
+      "correct_answer": "Have / yet",
+      "explanation": "Yet di akhir kalimat tanya -> present perfect."
+    },
+    {
+      "id": "m38",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "medium",
+      "prompt": "She ___ never ___ to Japan.",
+      "options": [
+        "has / gone",
+        "has / been",
+        "did / go",
+        "has / went"
+      ],
+      "correct_answer": "has / been",
+      "explanation": "Never + pengalaman -> present perfect + been."
+    },
+    {
+      "id": "m39",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "medium",
+      "prompt": "We ___ already ___ the report.",
+      "options": [
+        "have / sent",
+        "did / send",
+        "have / send",
+        "are / sending"
+      ],
+      "correct_answer": "have / sent",
+      "explanation": "Already -> present perfect."
+    },
+    {
+      "id": "m40",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "medium",
+      "prompt": "I ___ just ___ from the airport.",
+      "options": [
+        "have / arrived",
+        "did / arrive",
+        "have / arrive",
+        "am / arriving"
+      ],
+      "correct_answer": "have / arrived",
+      "explanation": "Just -> present perfect."
+    },
+    {
+      "id": "h1",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "hard",
+      "prompt": "I ___ my keys this morning, and I still cannot find them.",
+      "options": [
+        "lost",
+        "have lost",
+        "lose",
+        "am losing"
+      ],
+      "correct_answer": "lost",
+      "explanation": "JEBAKAN. This morning (waktu spesifik) menang atas still cannot find -> past simple lost."
+    },
+    {
+      "id": "h2",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "hard",
+      "prompt": "She ___ her bag this morning, and she is still looking for it.",
+      "options": [
+        "lost",
+        "has lost",
+        "loses",
+        "is losing"
+      ],
+      "correct_answer": "lost",
+      "explanation": "This morning = waktu spesifik -> lost."
+    },
+    {
+      "id": "h3",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "hard",
+      "prompt": "They ___ their tickets this morning, and they are still searching.",
+      "options": [
+        "lost",
+        "have lost",
+        "lose",
+        "are losing"
+      ],
+      "correct_answer": "lost",
+      "explanation": "This morning -> past simple."
+    },
+    {
+      "id": "h4",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "hard",
+      "prompt": "He ___ his phone this morning, and it is still missing.",
+      "options": [
+        "lost",
+        "has lost",
+        "loses",
+        "is losing"
+      ],
+      "correct_answer": "lost",
+      "explanation": "This morning -> past simple."
+    },
+    {
+      "id": "h5",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "hard",
+      "prompt": "I ___ my wallet this morning, and I still do not have it.",
+      "options": [
+        "lost",
+        "have lost",
+        "lose",
+        "am losing"
+      ],
+      "correct_answer": "lost",
+      "explanation": "This morning -> past simple."
+    },
+    {
+      "id": "h6",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "hard",
+      "prompt": "He ___ the news this morning, and he is still shocked.",
+      "options": [
+        "heard",
+        "has heard",
+        "hears",
+        "is hearing"
+      ],
+      "correct_answer": "heard",
+      "explanation": "This morning -> past simple."
+    },
+    {
+      "id": "h7",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "hard",
+      "prompt": "I ___ the movie this morning, and I am still thinking about it.",
+      "options": [
+        "saw",
+        "have seen",
+        "see",
+        "am seeing"
+      ],
+      "correct_answer": "saw",
+      "explanation": "This morning -> past simple."
+    },
+    {
+      "id": "h8",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "hard",
+      "prompt": "She ___ the letter this morning, and she still has not replied.",
+      "options": [
+        "received",
+        "has received",
+        "receives",
+        "is receiving"
+      ],
+      "correct_answer": "received",
+      "explanation": "This morning -> past simple."
+    },
+    {
+      "id": "h9",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "hard",
+      "prompt": "They ___ the report this morning, and they are still reviewing it.",
+      "options": [
+        "submitted",
+        "have submitted",
+        "submit",
+        "are submitting"
+      ],
+      "correct_answer": "submitted",
+      "explanation": "This morning -> past simple."
+    },
+    {
+      "id": "h10",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "hard",
+      "prompt": "He ___ the package this morning, and it is still in the car.",
+      "options": [
+        "brought",
+        "has brought",
+        "brings",
+        "is bringing"
+      ],
+      "correct_answer": "brought",
+      "explanation": "This morning -> past simple."
+    },
+    {
+      "id": "h11",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "hard",
+      "prompt": "Have you ever ___ to Japan?",
+      "options": [
+        "been",
+        "gone",
+        "went",
+        "go"
+      ],
+      "correct_answer": "been",
+      "explanation": "JEBAKAN KLASIK. Been = pengalaman. Gone = sudah pergi (masih di sana)."
+    },
+    {
+      "id": "h12",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "hard",
+      "prompt": "She has ___ to the store — she will be back soon.",
+      "options": [
+        "been",
+        "gone",
+        "went",
+        "go"
+      ],
+      "correct_answer": "gone",
+      "explanation": "Gone = pergi dan belum kembali (masih di sana)."
+    },
+    {
+      "id": "h13",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "hard",
+      "prompt": "I have ___ to Paris three times.",
+      "options": [
+        "been",
+        "gone",
+        "went",
+        "go"
+      ],
+      "correct_answer": "been",
+      "explanation": "Pengalaman -> been."
+    },
+    {
+      "id": "h14",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "hard",
+      "prompt": "They have ___ to the party — they are not home.",
+      "options": [
+        "been",
+        "gone",
+        "went",
+        "go"
+      ],
+      "correct_answer": "gone",
+      "explanation": "Gone = pergi, masih di sana."
+    },
+    {
+      "id": "h15",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "hard",
+      "prompt": "He has ___ to London twice this year.",
+      "options": [
+        "been",
+        "gone",
+        "went",
+        "go"
+      ],
+      "correct_answer": "been",
+      "explanation": "Pengalaman (twice) -> been."
+    },
+    {
+      "id": "h16",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "hard",
+      "prompt": "She is not here — she has ___ to the bathroom.",
+      "options": [
+        "been",
+        "gone",
+        "went",
+        "go"
+      ],
+      "correct_answer": "gone",
+      "explanation": "Gone = pergi, masih di sana."
+    },
+    {
+      "id": "h17",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "hard",
+      "prompt": "Have you ever ___ to Bali?",
+      "options": [
+        "been",
+        "gone",
+        "went",
+        "go"
+      ],
+      "correct_answer": "been",
+      "explanation": "Pengalaman -> been."
+    },
+    {
+      "id": "h18",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "hard",
+      "prompt": "My parents have ___ to Europe several times.",
+      "options": [
+        "been",
+        "gone",
+        "went",
+        "go"
+      ],
+      "correct_answer": "been",
+      "explanation": "Several times = pengalaman -> been."
+    },
+    {
+      "id": "h19",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "hard",
+      "prompt": "Where is Tom? He has ___ to the gym.",
+      "options": [
+        "been",
+        "gone",
+        "went",
+        "go"
+      ],
+      "correct_answer": "gone",
+      "explanation": "Gone = masih di gym."
+    },
+    {
+      "id": "h20",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "hard",
+      "prompt": "I have ___ to that restaurant once.",
+      "options": [
+        "been",
+        "gone",
+        "went",
+        "go"
+      ],
+      "correct_answer": "been",
+      "explanation": "Once = pengalaman -> been."
+    },
+    {
+      "id": "h21",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "hard",
+      "prompt": "It is the first time I ___ sushi.",
+      "options": [
+        "eat",
+        "ate",
+        "have eaten",
+        "had eaten"
+      ],
+      "correct_answer": "have eaten",
+      "explanation": "Struktur: It is the first time I have + V3."
+    },
+    {
+      "id": "h22",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "hard",
+      "prompt": "It is the first time she ___ a horse.",
+      "options": [
+        "rides",
+        "rode",
+        "has ridden",
+        "had ridden"
+      ],
+      "correct_answer": "has ridden",
+      "explanation": "First time -> present perfect."
+    },
+    {
+      "id": "h23",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "hard",
+      "prompt": "This is the first time we ___ this movie.",
+      "options": [
+        "see",
+        "saw",
+        "have seen",
+        "had seen"
+      ],
+      "correct_answer": "have seen",
+      "explanation": "First time -> present perfect."
+    },
+    {
+      "id": "h24",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "hard",
+      "prompt": "It is the first time they ___ to London.",
+      "options": [
+        "go",
+        "went",
+        "have gone",
+        "had gone"
+      ],
+      "correct_answer": "have gone",
+      "explanation": "First time -> present perfect."
+    },
+    {
+      "id": "h25",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "hard",
+      "prompt": "It is the first time I ___ a speech in public.",
+      "options": [
+        "give",
+        "gave",
+        "have given",
+        "had given"
+      ],
+      "correct_answer": "have given",
+      "explanation": "First time -> present perfect."
+    },
+    {
+      "id": "h26",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "hard",
+      "prompt": "It is the first time he ___ such a thing.",
+      "options": [
+        "does",
+        "did",
+        "has done",
+        "had done"
+      ],
+      "correct_answer": "has done",
+      "explanation": "First time -> present perfect."
+    },
+    {
+      "id": "h27",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "hard",
+      "prompt": "This is the first time we ___ this dish.",
+      "options": [
+        "try",
+        "tried",
+        "have tried",
+        "had tried"
+      ],
+      "correct_answer": "have tried",
+      "explanation": "First time -> present perfect."
+    },
+    {
+      "id": "h28",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "hard",
+      "prompt": "It is the first time she ___ to me.",
+      "options": [
+        "speaks",
+        "spoke",
+        "has spoken",
+        "had spoken"
+      ],
+      "correct_answer": "has spoken",
+      "explanation": "First time -> present perfect."
+    },
+    {
+      "id": "h29",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "hard",
+      "prompt": "It is the first time I ___ such a beautiful sunset.",
+      "options": [
+        "see",
+        "saw",
+        "have seen",
+        "had seen"
+      ],
+      "correct_answer": "have seen",
+      "explanation": "First time -> present perfect."
+    },
+    {
+      "id": "h30",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "hard",
+      "prompt": "It is the first time they ___ the truth.",
+      "options": [
+        "hear",
+        "heard",
+        "have heard",
+        "had heard"
+      ],
+      "correct_answer": "have heard",
+      "explanation": "First time -> present perfect."
+    },
+    {
+      "id": "h31",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "hard",
+      "prompt": "I ___ three books this month.",
+      "options": [
+        "read",
+        "have read",
+        "was reading",
+        "am reading"
+      ],
+      "correct_answer": "have read",
+      "explanation": "This month = periode berjalan -> present perfect."
+    },
+    {
+      "id": "h32",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "hard",
+      "prompt": "I ___ three books last month.",
+      "options": [
+        "read",
+        "have read",
+        "was reading",
+        "am reading"
+      ],
+      "correct_answer": "read",
+      "explanation": "KEMBAR h31. Last month = periode selesai -> past simple read."
+    },
+    {
+      "id": "h33",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "hard",
+      "prompt": "She ___ a lot this year.",
+      "options": [
+        "studied",
+        "has studied",
+        "studies",
+        "is studying"
+      ],
+      "correct_answer": "has studied",
+      "explanation": "This year = periode berjalan -> present perfect."
+    },
+    {
+      "id": "h34",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "hard",
+      "prompt": "She ___ a lot last year.",
+      "options": [
+        "studied",
+        "has studied",
+        "studies",
+        "is studying"
+      ],
+      "correct_answer": "studied",
+      "explanation": "KEMBAR h33. Last year -> past simple."
+    },
+    {
+      "id": "h35",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "hard",
+      "prompt": "We ___ many emails this week.",
+      "options": [
+        "sent",
+        "have sent",
+        "send",
+        "are sending"
+      ],
+      "correct_answer": "have sent",
+      "explanation": "This week = periode berjalan -> present perfect."
+    },
+    {
+      "id": "h36",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "hard",
+      "prompt": "We ___ many emails last week.",
+      "options": [
+        "sent",
+        "have sent",
+        "send",
+        "are sending"
+      ],
+      "correct_answer": "sent",
+      "explanation": "Last week -> past simple."
+    },
+    {
+      "id": "h37",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "hard",
+      "prompt": "He ___ in this office this year.",
+      "options": [
+        "worked",
+        "has worked",
+        "works",
+        "is working"
+      ],
+      "correct_answer": "has worked",
+      "explanation": "This year -> present perfect."
+    },
+    {
+      "id": "h38",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "hard",
+      "prompt": "He ___ in this office last year.",
+      "options": [
+        "worked",
+        "has worked",
+        "works",
+        "is working"
+      ],
+      "correct_answer": "worked",
+      "explanation": "Last year -> past simple."
+    },
+    {
+      "id": "h39",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "hard",
+      "prompt": "They ___ to Paris twice this year.",
+      "options": [
+        "went",
+        "have been",
+        "go",
+        "are going"
+      ],
+      "correct_answer": "have been",
+      "explanation": "This year + twice = pengalaman -> present perfect."
+    },
+    {
+      "id": "h40",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "hard",
+      "prompt": "They ___ to Paris twice last year.",
+      "options": [
+        "went",
+        "have been",
+        "go",
+        "are going"
+      ],
+      "correct_answer": "went",
+      "explanation": "Last year + twice -> past simple."
+    }
   ]
 }
