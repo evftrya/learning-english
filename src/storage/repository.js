@@ -80,4 +80,8 @@ export async function getSetting(name) {
 export async function setSetting(name, value) {
   const db = await getDB();
   await db.put('settings', { name, value });
+}// ===== Added: getAllMasteryScores (for ProgressPage) =====
+export async function getAllMasteryScores() {
+  const db = await getDB();
+  return db.getAll('mastery_scores');
 }
