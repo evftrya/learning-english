@@ -7,9 +7,17 @@ function shuffle(arr) {
   }
   return a;
 }
-export async function selectQuestions(bank, lessonId, difficulty, count) {
+/**
+ * Dynamic session size: biar 2 sesi per difficulty pakai soal berbeda.
+ * pool 6 -> 3, pool 12 -> 6, pool 16 -> 8, pool 20 -> 10, max 15
+ */
+export function getSessionSize(poolSize) {
+  return Math.max(3, Math.min(15, Math.floor(poolSize / 2)));
+}
+export async function selectQuestions(bank, lessonId, difficulty, countOverride) {
   const all = (bank.questions || []).filter(q => q.difficulty === difficulty);
   if (all.length === 0) return [];
+  const count = countOverride || getSessionSize(all.length);
   const attempts = await getAttemptsByLesson(lessonId);
   const byQ = {};
   attempts.forEach(a => {
@@ -35,10 +43,13 @@ export async function selectQuestions(bank, lessonId, difficulty, count) {
     return { q, score };
   });
   scored.sort((a, b) => b.score - a.score);
+  // Exclude recent so 2nd session per difficulty pakai soal berbeda
   const excluded = scored.filter(s => !recent.includes(s.q.id));
   const pool = excluded.length >= count ? excluded : scored;
   const picked = shuffle(pool).slice(0, count).map(s => s.q);
-  try { localStorage.setItem(recentKey, JSON.stringify(picked.map(q => q.id))); } catch {}
+  // Save as recent (batasi 20 biar tidak terus membengkak)
+  const newRecent = [...new Set([...picked.map(q => q.id), ...recent])].slice(0, 20);
+  try { localStorage.setItem(recentKey, JSON.stringify(newRecent)); } catch {}
   return picked;
 }
 export function pickCountForStage(total) {

@@ -1,12 +1,11 @@
 import { el, clear } from '../utils/dom.js';
 import { loadManifest, getLessonById } from '../adaptive-engine/curriculum.js';
 import { saveQuestionAttempt } from '../storage/repository.js';
-import { recordQuizResult, getLessonMastery, PASSES_REQUIRED, DIFFICULTY_ORDER } from '../adaptive-engine/mastery.js';
-import { selectQuestions } from '../adaptive-engine/question-selector.js';
+import { recordQuizResult, getLessonMastery, PASSES_REQUIRED, DIFFICULTY_ORDER, getSessionNumber, getPassThreshold } from '../adaptive-engine/mastery.js';
+import { selectQuestions, getSessionSize } from '../adaptive-engine/question-selector.js';
 import { analyzeWriting } from '../adaptive-engine/writing-analyzer.js';
 import { renderQuestion, isCorrect } from '../components/QuestionRenderer.js';
 import { speak, stop as stopSpeak } from '../utils/tts.js';
-const SESSION_SIZE = 10;
 export async function PracticePage(container, { id }) {
   const manifest = await loadManifest();
   const meta = getLessonById(manifest, id);
@@ -27,39 +26,53 @@ export async function PracticePage(container, { id }) {
         el('h2', { class: 'text-xl mb-2' }, 'Lesson ini sudah dikuasai!'),
         el('p', { class: 'muted mb-4' }, 'Anda bisa mengulang untuk pemeliharaan atau lanjut ke lesson berikutnya.'),
         el('a', { href: '#/path', class: 'btn btn-block mb-2' }, 'Kembali ke Path'),
-        el('button', { class: 'btn btn-secondary btn-block', onclick: () => showStageSelector(container, { id, lesson, bank }) }, 'Lihat Stage')
+        el('a', { href: `#/practice/${id}`, class: 'btn btn-secondary btn-block', onclick: () => setTimeout(() => showStageSelector(container, { id, lesson, bank }), 10) }, 'Lihat Stage')
       ));
       return;
     }
-    const stageIdx = DIFFICULTY_ORDER.indexOf(stage);
     const stageColor = { easy: 'var(--success)', medium: 'var(--warning)', hard: 'var(--danger)' }[stage];
     const stageLabel = { easy: 'Easy', medium: 'Medium', hard: 'Hard' }[stage];
+    const sessionNum = getSessionNumber(mastery.passes, stage);
+    const sessionTotal = PASSES_REQUIRED[stage];
+    // Count questions per difficulty untuk preview
+    const counts = {};
+    DIFFICULTY_ORDER.forEach(d => {
+      counts[d] = (bank.questions || []).filter(q => q.difficulty === d).length;
+    });
+    const currentPool = counts[stage];
+    const sessionSize = Math.min(getSessionSize(currentPool), currentPool);
+    const threshold = Math.round(getPassThreshold(sessionSize) * 100);
     container.appendChild(el('div', { class: 'card' },
       el('a', { href: `#/lesson/${id}`, class: 'btn-ghost btn', style: 'width:auto;padding:4px 8px;font-size:0.85rem' }, '← Lesson'),
-      el('h2', { class: 'card-title' }, `Stage: ${stageLabel}`),
-      el('p', { class: 'muted text-sm mb-4' }, `Anda perlu ${PASSES_REQUIRED[stage]}x lolos (akurasi ≥ 90%) di stage ini sebelum lanjut.`),
+      el('h2', { class: 'card-title' }, `${stageLabel} — Session ${sessionNum}/${sessionTotal}`),
+      el('p', { class: 'muted text-sm mb-2' }, `Setiap sesi: ${sessionSize} soal, butuh ≥ ${threshold}% untuk lolos.`),
+      el('p', { class: 'muted text-sm mb-4' }, `Total 6 sesi (2 Easy, 2 Medium, 2 Hard) → lesson dikuasai.`),
       el('div', { class: 'flex-between mb-2' },
-        el('span', { class: 'text-sm' }, 'Progress:' ),
+        el('span', { class: 'text-sm' }, 'Progress:'),
         el('span', { class: 'text-sm', style: `color:${stageColor};font-weight:600` }, `${mastery.mastery_pct}%`)
       ),
       el('div', { class: 'progress-bar mb-4' }, el('div', { style: `width:${mastery.mastery_pct}%;background:${stageColor}` })),
-      ...DIFFICULTY_ORDER.map((d, i) => {
+      ...DIFFICULTY_ORDER.map(d => {
         const p = mastery.passes[d] || 0;
         const req = PASSES_REQUIRED[d];
         const done = p >= req;
         const current = d === stage;
-        return el('div', { style: `display:flex;justify-content:space-between;padding:6px 0;${current ? 'font-weight:600' : 'opacity:0.7'}` },
-          el('span', { style: `color:${done ? 'var(--success)' : current ? stageColor : 'var(--muted)'}` }, `${d.toUpperCase()}`),
-          el('span', { style: `color:${done ? 'var(--success)' : 'var(--muted)'}` }, `${p}/${req} passes ${done ? '✓' : ''}`)
+        const pool = counts[d];
+        return el('div', { style: `display:flex;justify-content:space-between;padding:8px 0;border-bottom:1px solid var(--surface-2);${current ? 'font-weight:600' : 'opacity:0.75'}` },
+          el('div', {},
+            el('span', { style: `color:${done ? 'var(--success)' : current ? stageColor : 'var(--muted)'}` }, d.toUpperCase()),
+            el('span', { class: 'text-sm muted', style: 'margin-left:8px;font-weight:400' }, `(${pool} soal)`)
+          ),
+          el('span', { style: `color:${done ? 'var(--success)' : 'var(--muted)'}` }, `${p}/${req} sesi ${done ? '✓' : ''}`)
         );
       }),
       el('button', { class: 'btn btn-block mt-4', onclick: () => runQuiz({ id, lesson, bank, difficulty: stage, mastery }) },
-        `Mulai ${stageLabel} Quiz`)
+        `Mulai ${stageLabel} Session ${sessionNum}/${sessionTotal}`)
     ));
   }
   async function runQuiz({ id, lesson, bank, difficulty, mastery }) {
     clear(container);
-    const sessionQuestions = await selectQuestions(bank, id, difficulty, SESSION_SIZE);
+    const sessionQuestions = await selectQuestions(bank, id, difficulty);
     if (sessionQuestions.length === 0) {
       container.innerHTML = '<div class="card"><p>Tidak ada soal untuk level ini.</p></div>';
       return;
@@ -67,12 +80,16 @@ export async function PracticePage(container, { id }) {
     const state = { idx: 0, results: [] };
     const label = { easy: 'Easy', medium: 'Medium', hard: 'Hard' }[difficulty];
     const color = { easy: 'var(--success)', medium: 'var(--warning)', hard: 'var(--danger)' }[difficulty];
+    const sessionNum = getSessionNumber(mastery.passes, difficulty);
+    const sessionTotal = PASSES_REQUIRED[difficulty];
+    const threshold = Math.round(getPassThreshold(sessionQuestions.length) * 100);
     container.appendChild(el('div', { class: 'card' },
       el('div', { class: 'flex-between mb-2' },
-        el('span', { class: 'text-sm', style: `color:${color};font-weight:600` }, `Stage: ${label}`),
+        el('span', { class: 'text-sm', style: `color:${color};font-weight:600` }, `${label} — Session ${sessionNum}/${sessionTotal}`),
         el('span', { class: 'text-sm muted', id: 'progress-label' }, `1/${sessionQuestions.length}`)
       ),
-      el('div', { class: 'progress-bar' }, el('div', { id: 'progress-fill', style: 'width:0%' }))
+      el('div', { class: 'progress-bar mb-2' }, el('div', { id: 'progress-fill', style: 'width:0%' })),
+      el('p', { class: 'text-sm muted' }, `Butuh ≥ ${threshold}% (${Math.ceil(sessionQuestions.length * threshold / 100)}/${sessionQuestions.length} benar)`)
     ));
     const longText = bank.passage_text || bank.transcript_text;
     if (longText) {
@@ -90,10 +107,8 @@ export async function PracticePage(container, { id }) {
         playBtn.addEventListener('click', () => {
           playBtn.textContent = '🔊 Memutar...';
           const u = speak(bank.transcript_text, { rate: 0.88 });
-          if (u) {
-            u.onend = () => playBtn.textContent = '🔊 Putar Ulang';
-            u.onerror = () => playBtn.textContent = '🔊 Putar Ulang';
-          } else playBtn.textContent = '🔊 Putar Audio';
+          if (u) { u.onend = () => playBtn.textContent = '🔊 Putar Ulang'; u.onerror = () => playBtn.textContent = '🔊 Putar Ulang'; }
+          else playBtn.textContent = '🔊 Putar Audio';
         });
         actionRow.appendChild(playBtn);
         const stopBtn = el('button', { class: 'btn btn-secondary', style: 'width:auto;padding:6px 12px;font-size:0.85rem' }, '⏹ Stop');
@@ -146,7 +161,7 @@ export async function PracticePage(container, { id }) {
     async function handleSelfAssess(q, answer) {
       if (q.type === 'speaking_prompt') { return handleSpeakingPopup(q, answer); }
       const analysis = analyzeWriting(answer, {
-        type: q.writing_type || (q.type === 'speaking_prompt' ? 'speech' : 'general'),
+        type: q.writing_type || 'general',
         register: q.writing_register || 'formal',
         minWords: q.min_words || 20,
         maxWords: q.max_words || 200
@@ -222,26 +237,27 @@ export async function PracticePage(container, { id }) {
       ));
       document.body.appendChild(overlay);
     }
-
     async function showResults() {
       clear(questionContainer);
       stopSpeak();
       document.getElementById('progress-fill').style.width = '100%';
       const correct = state.results.filter(r => r.correct === true).length;
       const total = state.results.length;
-      const accuracy = total ? Math.round((correct / total) * 100) : 0;
-      const result = await recordQuizResult(id, difficulty, accuracy / 100);
+      const accuracyRatio = total ? correct / total : 0;
+      const accuracyPct = Math.round(accuracyRatio * 100);
+      const result = await recordQuizResult(id, difficulty, accuracyRatio, total);
       const updatedMastery = await getLessonMastery(id);
-      const passed = accuracy >= 90;
+      const passed = result.passed;
       const nextStage = updatedMastery.current_stage;
       const isMastered = updatedMastery.status === 'Mastered';
+      const thresholdPct = Math.round((result.threshold || 0.9) * 100);
       questionContainer.appendChild(el('div', { class: 'card text-center' },
-        el('div', { style: 'font-size:3rem;margin-bottom:8px' }, passed ? '🎉' : accuracy >= 70 ? '👍' : '💪'),
+        el('div', { style: 'font-size:3rem;margin-bottom:8px' }, passed ? '🎉' : accuracyPct >= 70 ? '👍' : '💪'),
         el('h2', { class: 'text-xl mb-2' }, `${correct}/${total} benar`),
-        el('p', { class: 'muted mb-2' }, `Akurasi: ${accuracy}%`),
+        el('p', { class: 'muted mb-2' }, `Akurasi: ${accuracyPct}% (butuh ≥ ${thresholdPct}%)`),
         el('p', { class: 'text-sm', style: `color:${passed ? 'var(--success)' : 'var(--warning)'};font-weight:600` },
-          passed ? '✓ Lolos! (≥90%)' : '✗ Belum lolos (butuh ≥90%)'),
-        el('p', { class: 'text-sm muted mt-4' }, `Progress: ${updatedMastery.mastery_pct}%`)
+          passed ? `✓ Lolos Session ${getSessionNumber(updatedMastery.passes, difficulty)}/${PASSES_REQUIRED[difficulty]}!` : `✗ Belum lolos — coba lagi`),
+        el('p', { class: 'text-sm muted mt-4' }, `Mastery: ${updatedMastery.mastery_pct}%`)
       ));
       const buttons = el('div', { class: 'card flex-col gap-2' });
       if (isMastered) {
@@ -250,7 +266,7 @@ export async function PracticePage(container, { id }) {
       } else if (passed && nextStage && nextStage !== difficulty) {
         buttons.appendChild(el('button', { class: 'btn btn-block', onclick: () => showStageSelector(container, { id, lesson, bank }) }, `Lanjut ke Stage ${nextStage.toUpperCase()}`));
       } else {
-        buttons.appendChild(el('button', { class: 'btn btn-block', onclick: () => showStageSelector(container, { id, lesson, bank }) }, 'Ulangi Stage Ini'));
+        buttons.appendChild(el('button', { class: 'btn btn-block', onclick: () => showStageSelector(container, { id, lesson, bank }) }, 'Ulangi Session Ini'));
       }
       buttons.appendChild(el('a', { href: '#/path', class: 'btn btn-secondary btn-block' }, 'Kembali ke Path'));
       questionContainer.appendChild(buttons);
