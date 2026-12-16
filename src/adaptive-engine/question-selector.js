@@ -8,11 +8,14 @@ function shuffle(arr) {
   return a;
 }
 /**
- * Dynamic session size: biar 2 sesi per difficulty pakai soal berbeda.
- * pool 6 -> 3, pool 12 -> 6, pool 16 -> 8, pool 20 -> 10, max 15
+ * Session size = 20 jika pool cukup (>=40 untuk 2 sesi non-overlap).
+ * Fallback ke floor(pool/2) supaya sesi 1 & 2 tetap beda.
+ * Kalau pool sangat kecil (< 6), session = pool.
  */
 export function getSessionSize(poolSize) {
-  return Math.max(3, Math.min(15, Math.floor(poolSize / 2)));
+  if (poolSize >= 40) return 20;
+  if (poolSize >= 6) return Math.floor(poolSize / 2);
+  return poolSize;
 }
 export async function selectQuestions(bank, lessonId, difficulty, countOverride) {
   const all = (bank.questions || []).filter(q => q.difficulty === difficulty);
@@ -43,15 +46,15 @@ export async function selectQuestions(bank, lessonId, difficulty, countOverride)
     return { q, score };
   });
   scored.sort((a, b) => b.score - a.score);
-  // Exclude recent so 2nd session per difficulty pakai soal berbeda
+  // Exclude recent -> sesi 2 per difficulty pakai soal yang berbeda
   const excluded = scored.filter(s => !recent.includes(s.q.id));
   const pool = excluded.length >= count ? excluded : scored;
   const picked = shuffle(pool).slice(0, count).map(s => s.q);
-  // Save as recent (batasi 20 biar tidak terus membengkak)
-  const newRecent = [...new Set([...picked.map(q => q.id), ...recent])].slice(0, 20);
+  // Simpan recent (batasi 40 = size 2 session)
+  const newRecent = [...new Set([...picked.map(q => q.id), ...recent])].slice(0, 40);
   try { localStorage.setItem(recentKey, JSON.stringify(newRecent)); } catch {}
   return picked;
 }
 export function pickCountForStage(total) {
-  return Math.min(10, total);
+  return Math.min(20, total);
 }
