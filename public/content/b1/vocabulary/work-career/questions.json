@@ -1,27 +1,1805 @@
 {
   "lesson_id": "b1-vocabulary-work-career",
   "questions": [
-    { "id": "q1", "type": "multiple_choice", "method": "reading", "difficulty": "medium", "prompt": "The new policy will ___ all employees starting next month.", "options": ["affect", "effect", "affection", "effective"], "correct_answer": "affect", "explanation": "AFFECT (verb) = memengaruhi. EFFECT (noun) = efek. Kalimat berpola Subjek + Verb + Objek → butuh verb 'affect'. Ini kesalahan top-3 di antara learner advanced." },
-    { "id": "q2", "type": "multiple_choice", "method": "reading", "difficulty": "medium", "prompt": "Can you ___ me your phone charger for a minute?", "options": ["lend", "borrow", "rent", "loan out"], "correct_answer": "lend", "explanation": "Subjek 'you' MEMBERIKAN → LEND. Kalau 'Can I borrow?', subjek 'I' MENERIMA → borrow. Arah subjek menentukan." },
-    { "id": "q3", "type": "multiple_choice", "method": "reading", "difficulty": "medium", "prompt": "I need to ___ a decision by Friday.", "options": ["make", "do", "take", "have"], "correct_answer": "make", "explanation": "Kolokasi baku: 'make a decision'. Dengan 'do': do a task, do homework. Dengan 'take': take a decision (British English, jarang). Standar internasional: 'make'." },
-    { "id": "q4", "type": "multiple_choice", "method": "reading", "difficulty": "hard", "prompt": "Which sentence is grammatically correct?", "options": ["I applied for Google last week.", "I applied to the position of manager.", "I applied for the position of manager.", "I applied at Google for the position."], "correct_answer": "I applied for the position of manager.", "explanation": "Apply FOR + posisi. Apply TO + institusi. Kalimat A salah (harus 'applied TO Google'). B salah (harus 'FOR the position'). D menjebak karena dua preposisi." },
-    { "id": "q5", "type": "multiple_choice", "method": "reading", "difficulty": "hard", "prompt": "She's very ___ to criticism — be careful how you phrase feedback.", "options": ["sensitive", "sensible", "sensational", "senseless"], "correct_answer": "sensitive", "explanation": "SENSITIVE = peka/mudah tersinggung. SENSIBLE = bijaksana/masuk akal. Dalam konteks feedback, 'sensitive to criticism' = mudah tersinggung." },
-    { "id": "q6", "type": "multiple_choice", "method": "reading", "difficulty": "hard", "prompt": "The company reported strong ___ growth this quarter.", "options": ["economic", "economical", "economically", "economy"], "correct_answer": "economic", "explanation": "ECONOMIC = berkaitan ekonomi (economic growth, economic policy). ECONOMICAL = hemat/irit (an economical car). 'Economic growth' adalah frasa baku." },
-    { "id": "q7", "type": "multiple_choice", "method": "reading", "difficulty": "medium", "prompt": "I need to ___ a meeting with the client next week.", "options": ["schedule", "make", "put", "set up"], "correct_answer": "schedule", "explanation": "Konteks formal/business: 'schedule a meeting' paling natural. 'Set up' juga benar (informal). 'Make a meeting' dan 'put a meeting' salah." },
-    { "id": "q8", "type": "multiple_choice", "method": "reading", "difficulty": "hard", "prompt": "He decided to ___ from his position after 10 years.", "options": ["resign", "retire", "quit", "fire"], "correct_answer": "resign", "explanation": "RESIGN = mengundurkan diri formal (with 'from'). RETIRE = pensiun (karena usia). QUIT = berhenti (informal). FIRE = dipecat (dari atasan). Konteks 'from his position + after 10 years' → resign." },
-    { "id": "q9", "type": "sentence_arrangement", "method": "game", "difficulty": "medium", "prompt": "Susun kata menjadi kalimat yang benar:", "options": ["decision", "made", "an", "The", "board", "important"], "correct_answer": "The board made an important decision", "explanation": "Collocation 'make a decision'. 'An' bukan 'a' karena 'important' diawali vokal." },
-    { "id": "q10", "type": "error_correction", "method": "visual", "difficulty": "hard", "prompt": "Perbaiki kesalahan: 'I borrowed him my car for the weekend.'", "options": ["I lent him my car for the weekend.", "I borrowed him a car for the weekend.", "I lent to him my car for the weekend.", "I loaned him my car for the weekend."], "correct_answer": "I lent him my car for the weekend.", "explanation": "'Borrow' = MENERIMA. Kalau subjek MEMBERI pinjaman → LEND. 'Loaned' valid di Amerika, tapi 'lent' lebih universal." },
-    { "id": "q11", "type": "multiple_choice", "method": "reading", "difficulty": "medium", "prompt": "Could you ___ me your laptop for the presentation?", "options": ["lend", "borrow", "rent", "loan"], "correct_answer": "lend", "explanation": "Sama seperti q2: subjek 'you' memberikan → LEND. 'Borrow' akan salah karena arah berlawanan. 'Rent' = menyewa (dengan uang). 'Loan' verb ada tapi lebih formal." },
-    { "id": "q12", "type": "multiple_choice", "method": "reading", "difficulty": "medium", "prompt": "You should ___ an appointment with HR before Friday.", "options": ["make", "do", "take", "have"], "correct_answer": "make", "explanation": "Kolokasi baku: 'make an appointment'. 'Do/have/take an appointment' tidak lazim. Hafalkan pasangan verb-noun ini." },
-    { "id": "q13", "type": "multiple_choice", "method": "reading", "difficulty": "easy", "prompt": "Let's ___ a break for 10 minutes.", "options": ["take", "make", "do", "have"], "correct_answer": "take", "explanation": "Kolokasi: 'take a break'. 'Have a break' (British) juga benar, tapi 'take a break' lebih universal. 'Make/do a break' salah total." },
-    { "id": "q14", "type": "multiple_choice", "method": "reading", "difficulty": "medium", "prompt": "I ___ a mistake in the quarterly report — I'll fix it now.", "options": ["made", "did", "took", "had"], "correct_answer": "made", "explanation": "Kolokasi: 'make a mistake'. Sama seperti 'make a decision'. Banyak yang salah pilih 'did' karena pengaruh Indonesia ('melakukan kesalahan')." },
-    { "id": "q15", "type": "multiple_choice", "method": "reading", "difficulty": "hard", "prompt": "She's very ___ — she cries at sad movies.", "options": ["sensitive", "sensible", "sensational", "senseless"], "correct_answer": "sensitive", "explanation": "SENSITIVE = peka/mudah terharu. SENSIBLE = bijaksana/masuk akal. Konteks 'cries at sad movies' → sensitive. Ini contrast dengan q5 — sama kata, beda konteks." },
-    { "id": "q16", "type": "multiple_choice", "method": "reading", "difficulty": "hard", "prompt": "The new policy had a positive ___ on our team.", "options": ["effect", "affect", "affection", "effective"], "correct_answer": "effect", "explanation": "Noun position (setelah 'a positive') → EFFECT. Kembar dengan q1 tapi terbalik: di q1 verb, di sini noun. 'Affect' tidak bisa jadi noun dalam konteks ini." },
-    { "id": "q17", "type": "multiple_choice", "method": "reading", "difficulty": "hard", "prompt": "He ___ the job offer immediately without negotiating.", "options": ["accepted", "excepted", "expected", "received"], "correct_answer": "accepted", "explanation": "ACCEPTED = menerima. EXCEPTED = dikecualikan (jarang dipakai). EXPECTED = mengharapkan. RECEIVED = menerima (tapi pasif — Anda bisa 'receive an offer' tapi tidak 'receive it' dalam arti setuju). Konteks 'without negotiating' → accepted (menyetujui)." },
-    { "id": "q18", "type": "multiple_choice", "method": "reading", "difficulty": "hard", "prompt": "The meeting has been ___ to next Monday.", "options": ["postponed", "delayed", "cancelled", "put off"], "correct_answer": "postponed", "explanation": "POSTPONED = ditunda ke waktu tertentu (to next Monday). DELAYED = tertunda (biasanya durasi singkat, tidak selalu ada tanggal baru). 'Put off' juga bermakna postpone tapi informal. Konteks formal meeting → 'postponed'." },
-    { "id": "q19", "type": "multiple_choice", "method": "reading", "difficulty": "hard", "prompt": "We need to ___ an agreement before the deadline.", "options": ["reach", "make", "do", "arrive"], "correct_answer": "reach", "explanation": "Kolokasi: 'reach an agreement'. 'Make an agreement' juga ada tapi lebih formal/legal. 'Arrive at an agreement' juga benar. 'Do an agreement' salah. 'Reach' paling natural untuk negosiasi." },
-    { "id": "q20", "type": "multiple_choice", "method": "reading", "difficulty": "medium", "prompt": "Do you have any ___ in digital marketing?", "options": ["experience", "experiences", "experienced", "experiencing"], "correct_answer": "experience", "explanation": "Experience (dalam konteks kerja) = UNCOUNTABLE. 'Experiences' (plural) dipakai untuk 'pengalaman hidup' yang spesifik. Dalam interview kerja, 'any experience' (uncountable)." },
-    { "id": "q21", "type": "multiple_choice", "method": "reading", "difficulty": "hard", "prompt": "She gave me some good ___ about the interview.", "options": ["advice", "advise", "advices", "advises"], "correct_answer": "advice", "explanation": "ADVICE (noun, uncountable) = nasihat. ADVISE (verb) = menasihati. 'Advices' tidak ada (uncountable). 'Some good advice' — tidak boleh 'an advice' atau 'advices'." },
-    { "id": "q22", "type": "multiple_choice", "method": "reading", "difficulty": "hard", "prompt": "Let me ___ you on this matter.", "options": ["advise", "advice", "advices", "advises"], "correct_answer": "advise", "explanation": "KEMBAR q21 tapi terbalik. Verb position (setelah 'me') → ADVISE. 'Let me advise you' = biarkan saya menasihati Anda. Distractor 'advice' sangat menjebak karena satu huruf." }
+    {
+      "id": "e1",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "easy",
+      "prompt": "What does \"sensible\" mean?",
+      "options": [
+        "membuat stres",
+        "bijaksana",
+        "memuaskan",
+        "menantang"
+      ],
+      "correct_answer": "bijaksana",
+      "explanation": "\"sensible\" (adj) = bijaksana. Example: That is a sensible plan."
+    },
+    {
+      "id": "e2",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "easy",
+      "prompt": "What does \"report\" mean?",
+      "options": [
+        "laporan",
+        "kontrak",
+        "rapat",
+        "majikan"
+      ],
+      "correct_answer": "laporan",
+      "explanation": "\"report\" (noun) = laporan. Example: I need to submit the quarterly report."
+    },
+    {
+      "id": "e3",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "easy",
+      "prompt": "What does \"review\" mean?",
+      "options": [
+        "pensiun",
+        "meninjau",
+        "membatalkan",
+        "menasihati"
+      ],
+      "correct_answer": "meninjau",
+      "explanation": "\"review\" (verb) = meninjau. Example: The manager will review your proposal."
+    },
+    {
+      "id": "e4",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "easy",
+      "prompt": "What does \"meeting\" mean?",
+      "options": [
+        "kandidat",
+        "rapat",
+        "transaksi bisnis",
+        "lembur"
+      ],
+      "correct_answer": "rapat",
+      "explanation": "\"meeting\" (noun) = rapat. Example: The meeting will be held in Room A."
+    },
+    {
+      "id": "e5",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "easy",
+      "prompt": "What does \"employ\" mean?",
+      "options": [
+        "memecat",
+        "menerima",
+        "mempekerjakan",
+        "memengaruhi"
+      ],
+      "correct_answer": "mempekerjakan",
+      "explanation": "\"employ\" (verb) = mempekerjakan. Example: The factory will employ 200 workers."
+    },
+    {
+      "id": "e6",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "easy",
+      "prompt": "What does \"schedule\" mean?",
+      "options": [
+        "menghadiri",
+        "membatalkan",
+        "menjadwalkan",
+        "menolak"
+      ],
+      "correct_answer": "menjadwalkan",
+      "explanation": "\"schedule\" (verb) = menjadwalkan. Example: I need to schedule a meeting with the client."
+    },
+    {
+      "id": "e7",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "easy",
+      "prompt": "What does \"employer\" mean?",
+      "options": [
+        "rekan kerja",
+        "janji temu",
+        "tugas",
+        "majikan"
+      ],
+      "correct_answer": "majikan",
+      "explanation": "\"employer\" (noun) = majikan. Example: My employer offers flexible working hours."
+    },
+    {
+      "id": "e8",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "easy",
+      "prompt": "What does \"contract\" mean?",
+      "options": [
+        "nasihat",
+        "transaksi bisnis",
+        "keputusan",
+        "kontrak"
+      ],
+      "correct_answer": "kontrak",
+      "explanation": "\"contract\" (noun) = kontrak. Example: Read the contract carefully before signing."
+    },
+    {
+      "id": "e9",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "easy",
+      "prompt": "What does \"affect\" mean?",
+      "options": [
+        "meminjamkan",
+        "mempekerjakan",
+        "menasihati",
+        "memengaruhi"
+      ],
+      "correct_answer": "memengaruhi",
+      "explanation": "\"affect\" (verb) = memengaruhi. Example: The new policy will affect all employees."
+    },
+    {
+      "id": "e10",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "easy",
+      "prompt": "What does \"advice\" mean?",
+      "options": [
+        "laporan",
+        "tenggat waktu",
+        "nasihat",
+        "kontrak"
+      ],
+      "correct_answer": "nasihat",
+      "explanation": "\"advice\" (noun) = nasihat. Example: My mentor gave me useful advice."
+    },
+    {
+      "id": "e11",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "easy",
+      "prompt": "What does \"salary\" mean?",
+      "options": [
+        "kontrak",
+        "wawancara",
+        "keputusan",
+        "gaji"
+      ],
+      "correct_answer": "gaji",
+      "explanation": "\"salary\" (noun) = gaji. Example: The salary is competitive for this role."
+    },
+    {
+      "id": "e12",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "easy",
+      "prompt": "What does \"hire\" mean?",
+      "options": [
+        "menunda",
+        "mengelola",
+        "menerima",
+        "mempekerjakan"
+      ],
+      "correct_answer": "mempekerjakan",
+      "explanation": "\"hire\" (verb) = mempekerjakan. Example: We plan to hire two developers."
+    },
+    {
+      "id": "e13",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "easy",
+      "prompt": "What does \"rewarding\" mean?",
+      "options": [
+        "memuaskan",
+        "peka",
+        "menuntut",
+        "bijaksana"
+      ],
+      "correct_answer": "memuaskan",
+      "explanation": "\"rewarding\" (adj) = memuaskan. Example: Teaching can be a rewarding career."
+    },
+    {
+      "id": "e14",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "easy",
+      "prompt": "What does \"appointment\" mean?",
+      "options": [
+        "janji temu",
+        "kontrak",
+        "transaksi bisnis",
+        "tugas"
+      ],
+      "correct_answer": "janji temu",
+      "explanation": "\"appointment\" (noun) = janji temu. Example: I have an appointment with the doctor."
+    },
+    {
+      "id": "e15",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "easy",
+      "prompt": "What does \"colleague\" mean?",
+      "options": [
+        "kesalahan",
+        "majikan",
+        "rekan kerja",
+        "pengalaman"
+      ],
+      "correct_answer": "rekan kerja",
+      "explanation": "\"colleague\" (noun) = rekan kerja. Example: I discussed the issue with my colleague."
+    },
+    {
+      "id": "e16",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "easy",
+      "prompt": "What does \"interview\" mean?",
+      "options": [
+        "wawancara",
+        "nasihat",
+        "karyawan",
+        "majikan"
+      ],
+      "correct_answer": "wawancara",
+      "explanation": "\"interview\" (noun) = wawancara. Example: She has a job interview tomorrow."
+    },
+    {
+      "id": "e17",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "easy",
+      "prompt": "What does \"manage\" mean?",
+      "options": [
+        "menghadiri",
+        "mengelola",
+        "meminjamkan",
+        "mencapai"
+      ],
+      "correct_answer": "mengelola",
+      "explanation": "\"manage\" (verb) = mengelola. Example: She can manage a team of ten people."
+    },
+    {
+      "id": "e18",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "easy",
+      "prompt": "What does \"agreement\" mean?",
+      "options": [
+        "kontrak",
+        "kesepakatan",
+        "transaksi bisnis",
+        "keputusan"
+      ],
+      "correct_answer": "kesepakatan",
+      "explanation": "\"agreement\" (noun) = kesepakatan. Example: The two companies reached an agreement."
+    },
+    {
+      "id": "e19",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "easy",
+      "prompt": "What does \"challenging\" mean?",
+      "options": [
+        "menantang",
+        "menuntut",
+        "membuat stres",
+        "bijaksana"
+      ],
+      "correct_answer": "menantang",
+      "explanation": "\"challenging\" (adj) = menantang. Example: The project is challenging but interesting."
+    },
+    {
+      "id": "e20",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "easy",
+      "prompt": "What does \"attend\" mean?",
+      "options": [
+        "menghadiri",
+        "meminjamkan",
+        "mempromosikan",
+        "menyetujui"
+      ],
+      "correct_answer": "menghadiri",
+      "explanation": "\"attend\" (verb) = menghadiri. Example: All employees should attend the training."
+    },
+    {
+      "id": "e21",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "easy",
+      "prompt": "Which word means \"menolak\"?",
+      "options": [
+        "review",
+        "employ",
+        "reject",
+        "advise"
+      ],
+      "correct_answer": "reject",
+      "explanation": "\"reject\" (verb) = menolak."
+    },
+    {
+      "id": "e22",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "easy",
+      "prompt": "Which word means \"presentasi\"?",
+      "options": [
+        "task",
+        "presentation",
+        "interview",
+        "overtime"
+      ],
+      "correct_answer": "presentation",
+      "explanation": "\"presentation\" (noun) = presentasi."
+    },
+    {
+      "id": "e23",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "easy",
+      "prompt": "Which word means \"lembur\"?",
+      "options": [
+        "overtime",
+        "employer",
+        "employee",
+        "presentation"
+      ],
+      "correct_answer": "overtime",
+      "explanation": "\"overtime\" (noun) = lembur."
+    },
+    {
+      "id": "e24",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "easy",
+      "prompt": "Which word means \"menuntut\"?",
+      "options": [
+        "demanding",
+        "sensible",
+        "efficient",
+        "economic"
+      ],
+      "correct_answer": "demanding",
+      "explanation": "\"demanding\" (adj) = menuntut."
+    },
+    {
+      "id": "e25",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "easy",
+      "prompt": "Which word means \"tim\"?",
+      "options": [
+        "employee",
+        "decision",
+        "team",
+        "promotion"
+      ],
+      "correct_answer": "team",
+      "explanation": "\"team\" (noun) = tim."
+    },
+    {
+      "id": "e26",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "easy",
+      "prompt": "Which word means \"peka\"?",
+      "options": [
+        "economic",
+        "efficient",
+        "sensitive",
+        "stressful"
+      ],
+      "correct_answer": "sensitive",
+      "explanation": "\"sensitive\" (adj) = peka."
+    },
+    {
+      "id": "e27",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "easy",
+      "prompt": "Which word means \"membatalkan\"?",
+      "options": [
+        "borrow",
+        "attend",
+        "cancel",
+        "submit"
+      ],
+      "correct_answer": "cancel",
+      "explanation": "\"cancel\" (verb) = membatalkan."
+    },
+    {
+      "id": "e28",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "easy",
+      "prompt": "Which word means \"pengalaman\"?",
+      "options": [
+        "mistake",
+        "experience",
+        "decision",
+        "overtime"
+      ],
+      "correct_answer": "experience",
+      "explanation": "\"experience\" (noun) = pengalaman."
+    },
+    {
+      "id": "e29",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "easy",
+      "prompt": "Which word means \"mengundurkan diri\"?",
+      "options": [
+        "resign",
+        "expect",
+        "borrow",
+        "postpone"
+      ],
+      "correct_answer": "resign",
+      "explanation": "\"resign\" (verb) = mengundurkan diri."
+    },
+    {
+      "id": "e30",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "easy",
+      "prompt": "Which word means \"melelahkan\"?",
+      "options": [
+        "demanding",
+        "economic",
+        "exhausting",
+        "rewarding"
+      ],
+      "correct_answer": "exhausting",
+      "explanation": "\"exhausting\" (adj) = melelahkan."
+    },
+    {
+      "id": "e31",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "easy",
+      "prompt": "Which word means \"mempromosikan\"?",
+      "options": [
+        "manage",
+        "promote",
+        "postpone",
+        "review"
+      ],
+      "correct_answer": "promote",
+      "explanation": "\"promote\" (verb) = mempromosikan."
+    },
+    {
+      "id": "e32",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "easy",
+      "prompt": "Which word means \"menerima\"?",
+      "options": [
+        "review",
+        "fire",
+        "receive",
+        "retire"
+      ],
+      "correct_answer": "receive",
+      "explanation": "\"receive\" (verb) = menerima."
+    },
+    {
+      "id": "e33",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "easy",
+      "prompt": "Which word means \"transaksi bisnis\"?",
+      "options": [
+        "presentation",
+        "salary",
+        "deal",
+        "report"
+      ],
+      "correct_answer": "deal",
+      "explanation": "\"deal\" (noun) = transaksi bisnis."
+    },
+    {
+      "id": "e34",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "easy",
+      "prompt": "Which word means \"meminjamkan\"?",
+      "options": [
+        "lend",
+        "delay",
+        "attend",
+        "receive"
+      ],
+      "correct_answer": "lend",
+      "explanation": "\"lend\" (verb) = meminjamkan."
+    },
+    {
+      "id": "e35",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "easy",
+      "prompt": "Which word means \"keputusan\"?",
+      "options": [
+        "effect",
+        "team",
+        "decision",
+        "salary"
+      ],
+      "correct_answer": "decision",
+      "explanation": "\"decision\" (noun) = keputusan."
+    },
+    {
+      "id": "e36",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "easy",
+      "prompt": "Which word means \"berhenti\"?",
+      "options": [
+        "employ",
+        "promote",
+        "quit",
+        "accept"
+      ],
+      "correct_answer": "quit",
+      "explanation": "\"quit\" (verb) = berhenti."
+    },
+    {
+      "id": "e37",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "easy",
+      "prompt": "Which word means \"promosi\"?",
+      "options": [
+        "promotion",
+        "mistake",
+        "budget",
+        "effect"
+      ],
+      "correct_answer": "promotion",
+      "explanation": "\"promotion\" (noun) = promosi."
+    },
+    {
+      "id": "e38",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "easy",
+      "prompt": "Which word means \"memecat\"?",
+      "options": [
+        "borrow",
+        "submit",
+        "fire",
+        "receive"
+      ],
+      "correct_answer": "fire",
+      "explanation": "\"fire\" (verb) = memecat."
+    },
+    {
+      "id": "e39",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "easy",
+      "prompt": "Which word means \"mencapai\"?",
+      "options": [
+        "attend",
+        "reach",
+        "lend",
+        "manage"
+      ],
+      "correct_answer": "reach",
+      "explanation": "\"reach\" (verb) = mencapai."
+    },
+    {
+      "id": "e40",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "easy",
+      "prompt": "Which word means \"kesalahan\"?",
+      "options": [
+        "decision",
+        "mistake",
+        "interview",
+        "agreement"
+      ],
+      "correct_answer": "mistake",
+      "explanation": "\"mistake\" (noun) = kesalahan."
+    },
+    {
+      "id": "m41",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "medium",
+      "prompt": "Fill in the blank: \"The ___ will be held in Room A.\"",
+      "options": [
+        "appointment",
+        "meeting",
+        "overtime",
+        "deal"
+      ],
+      "correct_answer": "meeting",
+      "explanation": "\"meeting\" (rapat) fits. Full sentence: The meeting will be held in Room A."
+    },
+    {
+      "id": "m42",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "medium",
+      "prompt": "Fill in the blank: \"Can you ___ me your charger?\"",
+      "options": [
+        "receive",
+        "attend",
+        "hire",
+        "lend"
+      ],
+      "correct_answer": "lend",
+      "explanation": "\"lend\" (meminjamkan) fits. Full sentence: Can you lend me your charger?"
+    },
+    {
+      "id": "m43",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "medium",
+      "prompt": "Fill in the blank: \"The two companies reached an ___.\"",
+      "options": [
+        "presentation",
+        "decision",
+        "promotion",
+        "agreement"
+      ],
+      "correct_answer": "agreement",
+      "explanation": "\"agreement\" (kesepakatan) fits. Full sentence: The two companies reached an agreement."
+    },
+    {
+      "id": "m44",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "medium",
+      "prompt": "Fill in the blank: \"My ___ offers flexible working hours.\"",
+      "options": [
+        "agreement",
+        "deadline",
+        "contract",
+        "employer"
+      ],
+      "correct_answer": "employer",
+      "explanation": "\"employer\" (majikan) fits. Full sentence: My employer offers flexible working hours."
+    },
+    {
+      "id": "m45",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "medium",
+      "prompt": "Fill in the blank: \"This new system is very ___.\"",
+      "options": [
+        "demanding",
+        "efficient",
+        "challenging",
+        "exhausting"
+      ],
+      "correct_answer": "efficient",
+      "explanation": "\"efficient\" (efisien) fits. Full sentence: This new system is very efficient."
+    },
+    {
+      "id": "m46",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "medium",
+      "prompt": "Fill in the blank: \"He decided to ___ from his position.\"",
+      "options": [
+        "receive",
+        "affect",
+        "expect",
+        "resign"
+      ],
+      "correct_answer": "resign",
+      "explanation": "\"resign\" (mengundurkan diri) fits. Full sentence: He decided to resign from his position."
+    },
+    {
+      "id": "m47",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "medium",
+      "prompt": "Fill in the blank: \"Can I ___ your pen for a minute?\"",
+      "options": [
+        "borrow",
+        "cancel",
+        "schedule",
+        "accept"
+      ],
+      "correct_answer": "borrow",
+      "explanation": "\"borrow\" (meminjam) fits. Full sentence: Can I borrow your pen for a minute?"
+    },
+    {
+      "id": "m48",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "medium",
+      "prompt": "Fill in the blank: \"We started a new ___ last month.\"",
+      "options": [
+        "agreement",
+        "interview",
+        "contract",
+        "project"
+      ],
+      "correct_answer": "project",
+      "explanation": "\"project\" (proyek) fits. Full sentence: We started a new project last month."
+    },
+    {
+      "id": "m49",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "medium",
+      "prompt": "Fill in the blank: \"She is ___ to criticism.\"",
+      "options": [
+        "sensitive",
+        "rewarding",
+        "demanding",
+        "stressful"
+      ],
+      "correct_answer": "sensitive",
+      "explanation": "\"sensitive\" (peka) fits. Full sentence: She is sensitive to criticism."
+    },
+    {
+      "id": "m50",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "medium",
+      "prompt": "Fill in the blank: \"We need to ___ an agreement by Friday.\"",
+      "options": [
+        "schedule",
+        "reach",
+        "cancel",
+        "resign"
+      ],
+      "correct_answer": "reach",
+      "explanation": "\"reach\" (mencapai) fits. Full sentence: We need to reach an agreement by Friday."
+    },
+    {
+      "id": "m51",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "medium",
+      "prompt": "Fill in the blank: \"Our ___ has five members.\"",
+      "options": [
+        "presentation",
+        "interview",
+        "team",
+        "effect"
+      ],
+      "correct_answer": "team",
+      "explanation": "\"team\" (tim) fits. Full sentence: Our team has five members."
+    },
+    {
+      "id": "m52",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "medium",
+      "prompt": "Fill in the blank: \"This is a very ___ role.\"",
+      "options": [
+        "efficient",
+        "stressful",
+        "challenging",
+        "demanding"
+      ],
+      "correct_answer": "demanding",
+      "explanation": "\"demanding\" (menuntut) fits. Full sentence: This is a very demanding role."
+    },
+    {
+      "id": "m53",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "medium",
+      "prompt": "Fill in the blank: \"Every ___ must follow the safety rules.\"",
+      "options": [
+        "budget",
+        "employee",
+        "advice",
+        "salary"
+      ],
+      "correct_answer": "employee",
+      "explanation": "\"employee\" (karyawan) fits. Full sentence: Every employee must follow the safety rules."
+    },
+    {
+      "id": "m54",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "medium",
+      "prompt": "Fill in the blank: \"I ___ you to read the contract carefully.\"",
+      "options": [
+        "reject",
+        "receive",
+        "approve",
+        "advise"
+      ],
+      "correct_answer": "advise",
+      "explanation": "\"advise\" (menasihati) fits. Full sentence: I advise you to read the contract carefully."
+    },
+    {
+      "id": "m55",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "medium",
+      "prompt": "Fill in the blank: \"Read the ___ carefully before signing.\"",
+      "options": [
+        "appointment",
+        "candidate",
+        "contract",
+        "project"
+      ],
+      "correct_answer": "contract",
+      "explanation": "\"contract\" (kontrak) fits. Full sentence: Read the contract carefully before signing."
+    },
+    {
+      "id": "m56",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "medium",
+      "prompt": "Fill in the blank: \"She can ___ a team of ten people.\"",
+      "options": [
+        "promote",
+        "manage",
+        "expect",
+        "borrow"
+      ],
+      "correct_answer": "manage",
+      "explanation": "\"manage\" (mengelola) fits. Full sentence: She can manage a team of ten people."
+    },
+    {
+      "id": "m57",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "medium",
+      "prompt": "Fill in the blank: \"She often works ___ to finish reports.\"",
+      "options": [
+        "task",
+        "overtime",
+        "appointment",
+        "effect"
+      ],
+      "correct_answer": "overtime",
+      "explanation": "\"overtime\" (lembur) fits. Full sentence: She often works overtime to finish reports."
+    },
+    {
+      "id": "m58",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "medium",
+      "prompt": "Fill in the blank: \"The new policy had a positive ___.\"",
+      "options": [
+        "effect",
+        "employee",
+        "interview",
+        "budget"
+      ],
+      "correct_answer": "effect",
+      "explanation": "\"effect\" (efek) fits. Full sentence: The new policy had a positive effect."
+    },
+    {
+      "id": "m59",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "medium",
+      "prompt": "Fill in the blank: \"Do not ___ the decision any longer.\"",
+      "options": [
+        "postpone",
+        "delay",
+        "resign",
+        "attend"
+      ],
+      "correct_answer": "delay",
+      "explanation": "\"delay\" (menunda) fits. Full sentence: Do not delay the decision any longer."
+    },
+    {
+      "id": "m60",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "medium",
+      "prompt": "Fill in the blank: \"The deadline makes this job ___.\"",
+      "options": [
+        "stressful",
+        "efficient",
+        "rewarding",
+        "demanding"
+      ],
+      "correct_answer": "stressful",
+      "explanation": "\"stressful\" (membuat stres) fits. Full sentence: The deadline makes this job stressful."
+    },
+    {
+      "id": "m61",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "medium",
+      "prompt": "Fill in the blank: \"An ___ car saves fuel.\"",
+      "options": [
+        "challenging",
+        "sensitive",
+        "economical",
+        "exhausting"
+      ],
+      "correct_answer": "economical",
+      "explanation": "\"economical\" (hemat) fits. Full sentence: An economical car saves fuel."
+    },
+    {
+      "id": "m62",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "medium",
+      "prompt": "Fill in the blank: \"She is the strongest ___ for the role.\"",
+      "options": [
+        "deadline",
+        "candidate",
+        "interview",
+        "decision"
+      ],
+      "correct_answer": "candidate",
+      "explanation": "\"candidate\" (kandidat) fits. Full sentence: She is the strongest candidate for the role."
+    },
+    {
+      "id": "m63",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "medium",
+      "prompt": "Fill in the blank: \"He got a ___ after two years.\"",
+      "options": [
+        "promotion",
+        "candidate",
+        "colleague",
+        "experience"
+      ],
+      "correct_answer": "promotion",
+      "explanation": "\"promotion\" (promosi) fits. Full sentence: He got a promotion after two years."
+    },
+    {
+      "id": "m64",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "medium",
+      "prompt": "Fill in the blank: \"The manager decided to ___ the underperforming employee.\"",
+      "options": [
+        "reach",
+        "fire",
+        "borrow",
+        "review"
+      ],
+      "correct_answer": "fire",
+      "explanation": "\"fire\" (memecat) fits. Full sentence: The manager decided to fire the underperforming employee."
+    },
+    {
+      "id": "m65",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "medium",
+      "prompt": "Fill in the blank: \"The factory will ___ 200 workers.\"",
+      "options": [
+        "submit",
+        "hire",
+        "cancel",
+        "employ"
+      ],
+      "correct_answer": "employ",
+      "explanation": "\"employ\" (mempekerjakan) fits. Full sentence: The factory will employ 200 workers."
+    },
+    {
+      "id": "m66",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "medium",
+      "prompt": "Fill in the blank: \"He gave a great ___ to the client.\"",
+      "options": [
+        "deadline",
+        "appointment",
+        "agreement",
+        "presentation"
+      ],
+      "correct_answer": "presentation",
+      "explanation": "\"presentation\" (presentasi) fits. Full sentence: He gave a great presentation to the client."
+    },
+    {
+      "id": "m67",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "medium",
+      "prompt": "Fill in the blank: \"I need to submit the quarterly ___.\"",
+      "options": [
+        "report",
+        "interview",
+        "effect",
+        "project"
+      ],
+      "correct_answer": "report",
+      "explanation": "\"report\" (laporan) fits. Full sentence: I need to submit the quarterly report."
+    },
+    {
+      "id": "m68",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "medium",
+      "prompt": "Fill in the blank: \"I ___ emails from clients daily.\"",
+      "options": [
+        "cancel",
+        "receive",
+        "postpone",
+        "advise"
+      ],
+      "correct_answer": "receive",
+      "explanation": "\"receive\" (menerima) fits. Full sentence: I receive emails from clients daily."
+    },
+    {
+      "id": "m69",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "medium",
+      "prompt": "Fill in the blank: \"The ___ for this project is Friday.\"",
+      "options": [
+        "task",
+        "presentation",
+        "budget",
+        "deadline"
+      ],
+      "correct_answer": "deadline",
+      "explanation": "\"deadline\" (tenggat waktu) fits. Full sentence: The deadline for this project is Friday."
+    },
+    {
+      "id": "m70",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "medium",
+      "prompt": "Fill in the blank: \"The manager will ___ your proposal.\"",
+      "options": [
+        "approve",
+        "hire",
+        "review",
+        "manage"
+      ],
+      "correct_answer": "review",
+      "explanation": "\"review\" (meninjau) fits. Full sentence: The manager will review your proposal."
+    },
+    {
+      "id": "m71",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "medium",
+      "prompt": "Fill in the blank: \"We ___ the delivery by Friday.\"",
+      "options": [
+        "quit",
+        "accept",
+        "attend",
+        "expect"
+      ],
+      "correct_answer": "expect",
+      "explanation": "\"expect\" (mengharapkan) fits. Full sentence: We expect the delivery by Friday."
+    },
+    {
+      "id": "m72",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "medium",
+      "prompt": "Fill in the blank: \"We must ___ the meeting.\"",
+      "options": [
+        "cancel",
+        "expect",
+        "resign",
+        "affect"
+      ],
+      "correct_answer": "cancel",
+      "explanation": "\"cancel\" (membatalkan) fits. Full sentence: We must cancel the meeting."
+    },
+    {
+      "id": "m73",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "medium",
+      "prompt": "Fill in the blank: \"She has five years of ___ in marketing.\"",
+      "options": [
+        "salary",
+        "contract",
+        "experience",
+        "meeting"
+      ],
+      "correct_answer": "experience",
+      "explanation": "\"experience\" (pengalaman) fits. Full sentence: She has five years of experience in marketing."
+    },
+    {
+      "id": "m74",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "medium",
+      "prompt": "Fill in the blank: \"She decided to ___ the job offer.\"",
+      "options": [
+        "manage",
+        "receive",
+        "accept",
+        "submit"
+      ],
+      "correct_answer": "accept",
+      "explanation": "\"accept\" (menerima) fits. Full sentence: She decided to accept the job offer."
+    },
+    {
+      "id": "m75",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "medium",
+      "prompt": "Fill in the blank: \"She has a job ___ tomorrow.\"",
+      "options": [
+        "presentation",
+        "interview",
+        "overtime",
+        "mistake"
+      ],
+      "correct_answer": "interview",
+      "explanation": "\"interview\" (wawancara) fits. Full sentence: She has a job interview tomorrow."
+    },
+    {
+      "id": "m76",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "medium",
+      "prompt": "Fill in the blank: \"We plan to ___ two developers.\"",
+      "options": [
+        "resign",
+        "hire",
+        "retire",
+        "borrow"
+      ],
+      "correct_answer": "hire",
+      "explanation": "\"hire\" (mempekerjakan) fits. Full sentence: We plan to hire two developers."
+    },
+    {
+      "id": "m77",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "medium",
+      "prompt": "Fill in the blank: \"I made a ___ in the report.\"",
+      "options": [
+        "interview",
+        "mistake",
+        "budget",
+        "effect"
+      ],
+      "correct_answer": "mistake",
+      "explanation": "\"mistake\" (kesalahan) fits. Full sentence: I made a mistake in the report."
+    },
+    {
+      "id": "m78",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "medium",
+      "prompt": "Fill in the blank: \"I discussed the issue with my ___.\"",
+      "options": [
+        "agreement",
+        "presentation",
+        "budget",
+        "colleague"
+      ],
+      "correct_answer": "colleague",
+      "explanation": "\"colleague\" (rekan kerja) fits. Full sentence: I discussed the issue with my colleague."
+    },
+    {
+      "id": "m79",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "medium",
+      "prompt": "Fill in the blank: \"Please complete this ___ by end of day.\"",
+      "options": [
+        "task",
+        "budget",
+        "agreement",
+        "contract"
+      ],
+      "correct_answer": "task",
+      "explanation": "\"task\" (tugas) fits. Full sentence: Please complete this task by end of day."
+    },
+    {
+      "id": "m80",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "medium",
+      "prompt": "Fill in the blank: \"My mentor gave me useful ___.\"",
+      "options": [
+        "colleague",
+        "candidate",
+        "advice",
+        "employee"
+      ],
+      "correct_answer": "advice",
+      "explanation": "\"advice\" (nasihat) fits. Full sentence: My mentor gave me useful advice."
+    },
+    {
+      "id": "h81",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "hard",
+      "prompt": "Which sentence uses \"meeting\" correctly?",
+      "options": [
+        "The team will be held in Room A.",
+        "The experience will be held in Room A.",
+        "The meeting will be held in Room A.",
+        "The employee will be held in Room A."
+      ],
+      "correct_answer": "The meeting will be held in Room A.",
+      "explanation": "\"meeting\" (noun) = rapat. The other options use different words."
+    },
+    {
+      "id": "h82",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "hard",
+      "prompt": "Which sentence uses \"project\" correctly?",
+      "options": [
+        "We started a new agreement last month.",
+        "We started a new advice last month.",
+        "We started a new team last month.",
+        "We started a new project last month."
+      ],
+      "correct_answer": "We started a new project last month.",
+      "explanation": "\"project\" (noun) = proyek. The other options use different words."
+    },
+    {
+      "id": "h83",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "hard",
+      "prompt": "Which sentence uses \"contract\" correctly?",
+      "options": [
+        "Read the contract carefully before signing.",
+        "Read the experience carefully before signing.",
+        "Read the employer carefully before signing.",
+        "Read the decision carefully before signing."
+      ],
+      "correct_answer": "Read the contract carefully before signing.",
+      "explanation": "\"contract\" (noun) = kontrak. The other options use different words."
+    },
+    {
+      "id": "h84",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "hard",
+      "prompt": "Which sentence uses \"economic\" correctly?",
+      "options": [
+        "The company reported strong stressful growth.",
+        "The company reported strong economic growth.",
+        "The company reported strong rewarding growth.",
+        "The company reported strong exhausting growth."
+      ],
+      "correct_answer": "The company reported strong economic growth.",
+      "explanation": "\"economic\" (adj) = ekonomi. The other options use different words."
+    },
+    {
+      "id": "h85",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "hard",
+      "prompt": "Which sentence uses \"exhausting\" correctly?",
+      "options": [
+        "The trip was long and exhausting.",
+        "The trip was long and sensible.",
+        "The trip was long and efficient.",
+        "The trip was long and demanding."
+      ],
+      "correct_answer": "The trip was long and exhausting.",
+      "explanation": "\"exhausting\" (adj) = melelahkan. The other options use different words."
+    },
+    {
+      "id": "h86",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "hard",
+      "prompt": "Which sentence uses \"fire\" correctly?",
+      "options": [
+        "The manager decided to cancel the underperforming employee.",
+        "The manager decided to fire the underperforming employee.",
+        "The manager decided to delay the underperforming employee.",
+        "The manager decided to employ the underperforming employee."
+      ],
+      "correct_answer": "The manager decided to fire the underperforming employee.",
+      "explanation": "\"fire\" (verb) = memecat. The other options use different words."
+    },
+    {
+      "id": "h87",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "hard",
+      "prompt": "Which sentence uses \"hire\" correctly?",
+      "options": [
+        "We plan to reach two developers.",
+        "We plan to advise two developers.",
+        "We plan to hire two developers.",
+        "We plan to promote two developers."
+      ],
+      "correct_answer": "We plan to hire two developers.",
+      "explanation": "\"hire\" (verb) = mempekerjakan. The other options use different words."
+    },
+    {
+      "id": "h88",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "hard",
+      "prompt": "Which sentence uses \"rewarding\" correctly?",
+      "options": [
+        "Teaching can be a rewarding career.",
+        "Teaching can be a sensitive career.",
+        "Teaching can be a stressful career.",
+        "Teaching can be a economical career."
+      ],
+      "correct_answer": "Teaching can be a rewarding career.",
+      "explanation": "\"rewarding\" (adj) = memuaskan. The other options use different words."
+    },
+    {
+      "id": "h89",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "hard",
+      "prompt": "Which sentence uses \"schedule\" correctly?",
+      "options": [
+        "I need to promote a meeting with the client.",
+        "I need to accept a meeting with the client.",
+        "I need to lend a meeting with the client.",
+        "I need to schedule a meeting with the client."
+      ],
+      "correct_answer": "I need to schedule a meeting with the client.",
+      "explanation": "\"schedule\" (verb) = menjadwalkan. The other options use different words."
+    },
+    {
+      "id": "h90",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "hard",
+      "prompt": "Which sentence uses \"deadline\" correctly?",
+      "options": [
+        "The report for this project is Friday.",
+        "The promotion for this project is Friday.",
+        "The advice for this project is Friday.",
+        "The deadline for this project is Friday."
+      ],
+      "correct_answer": "The deadline for this project is Friday.",
+      "explanation": "\"deadline\" (noun) = tenggat waktu. The other options use different words."
+    },
+    {
+      "id": "h91",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "hard",
+      "prompt": "Which sentence uses \"colleague\" correctly?",
+      "options": [
+        "I discussed the issue with my employee.",
+        "I discussed the issue with my deal.",
+        "I discussed the issue with my colleague.",
+        "I discussed the issue with my meeting."
+      ],
+      "correct_answer": "I discussed the issue with my colleague.",
+      "explanation": "\"colleague\" (noun) = rekan kerja. The other options use different words."
+    },
+    {
+      "id": "h92",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "hard",
+      "prompt": "Which sentence uses \"experience\" correctly?",
+      "options": [
+        "She has five years of meeting in marketing.",
+        "She has five years of colleague in marketing.",
+        "She has five years of advice in marketing.",
+        "She has five years of experience in marketing."
+      ],
+      "correct_answer": "She has five years of experience in marketing.",
+      "explanation": "\"experience\" (noun) = pengalaman. The other options use different words."
+    },
+    {
+      "id": "h93",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "hard",
+      "prompt": "Which sentence uses \"advice\" correctly?",
+      "options": [
+        "My mentor gave me useful mistake.",
+        "My mentor gave me useful advice.",
+        "My mentor gave me useful effect.",
+        "My mentor gave me useful team."
+      ],
+      "correct_answer": "My mentor gave me useful advice.",
+      "explanation": "\"advice\" (noun) = nasihat. The other options use different words."
+    },
+    {
+      "id": "h94",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "hard",
+      "prompt": "Which sentence uses \"review\" correctly?",
+      "options": [
+        "The manager will review your proposal.",
+        "The manager will lend your proposal.",
+        "The manager will advise your proposal.",
+        "The manager will promote your proposal."
+      ],
+      "correct_answer": "The manager will review your proposal.",
+      "explanation": "\"review\" (verb) = meninjau. The other options use different words."
+    },
+    {
+      "id": "h95",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "hard",
+      "prompt": "Which sentence uses \"demanding\" correctly?",
+      "options": [
+        "This is a very exhausting role.",
+        "This is a very demanding role.",
+        "This is a very sensible role.",
+        "This is a very stressful role."
+      ],
+      "correct_answer": "This is a very demanding role.",
+      "explanation": "\"demanding\" (adj) = menuntut. The other options use different words."
+    },
+    {
+      "id": "h96",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "hard",
+      "prompt": "Which sentence uses \"attend\" correctly?",
+      "options": [
+        "All employees should attend the training.",
+        "All employees should reject the training.",
+        "All employees should quit the training.",
+        "All employees should submit the training."
+      ],
+      "correct_answer": "All employees should attend the training.",
+      "explanation": "\"attend\" (verb) = menghadiri. The other options use different words."
+    },
+    {
+      "id": "h97",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "hard",
+      "prompt": "Which sentence uses \"economical\" correctly?",
+      "options": [
+        "An sensible car saves fuel.",
+        "An sensitive car saves fuel.",
+        "An economical car saves fuel.",
+        "An demanding car saves fuel."
+      ],
+      "correct_answer": "An economical car saves fuel.",
+      "explanation": "\"economical\" (adj) = hemat. The other options use different words."
+    },
+    {
+      "id": "h98",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "hard",
+      "prompt": "Which sentence uses \"effect\" correctly?",
+      "options": [
+        "The new policy had a positive effect.",
+        "The new policy had a positive mistake.",
+        "The new policy had a positive experience.",
+        "The new policy had a positive meeting."
+      ],
+      "correct_answer": "The new policy had a positive effect.",
+      "explanation": "\"effect\" (noun) = efek. The other options use different words."
+    },
+    {
+      "id": "h99",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "hard",
+      "prompt": "Which sentence uses \"salary\" correctly?",
+      "options": [
+        "The task is competitive for this role.",
+        "The project is competitive for this role.",
+        "The interview is competitive for this role.",
+        "The salary is competitive for this role."
+      ],
+      "correct_answer": "The salary is competitive for this role.",
+      "explanation": "\"salary\" (noun) = gaji. The other options use different words."
+    },
+    {
+      "id": "h100",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "hard",
+      "prompt": "Which sentence uses \"reach\" correctly?",
+      "options": [
+        "We need to reach an agreement by Friday.",
+        "We need to fire an agreement by Friday.",
+        "We need to expect an agreement by Friday.",
+        "We need to hire an agreement by Friday."
+      ],
+      "correct_answer": "We need to reach an agreement by Friday.",
+      "explanation": "\"reach\" (verb) = mencapai. The other options use different words."
+    },
+    {
+      "id": "h101",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "hard",
+      "prompt": "Which sentence uses \"team\" correctly?",
+      "options": [
+        "Our team has five members.",
+        "Our candidate has five members.",
+        "Our deadline has five members.",
+        "Our task has five members."
+      ],
+      "correct_answer": "Our team has five members.",
+      "explanation": "\"team\" (noun) = tim. The other options use different words."
+    },
+    {
+      "id": "h102",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "hard",
+      "prompt": "Which sentence uses \"submit\" correctly?",
+      "options": [
+        "Please approve the report by 5 PM.",
+        "Please receive the report by 5 PM.",
+        "Please submit the report by 5 PM.",
+        "Please reject the report by 5 PM."
+      ],
+      "correct_answer": "Please submit the report by 5 PM.",
+      "explanation": "\"submit\" (verb) = menyerahkan. The other options use different words."
+    },
+    {
+      "id": "h103",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "hard",
+      "prompt": "Which sentence uses \"sensible\" correctly?",
+      "options": [
+        "That is a exhausting plan.",
+        "That is a sensitive plan.",
+        "That is a sensible plan.",
+        "That is a economical plan."
+      ],
+      "correct_answer": "That is a sensible plan.",
+      "explanation": "\"sensible\" (adj) = bijaksana. The other options use different words."
+    },
+    {
+      "id": "h104",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "hard",
+      "prompt": "Which sentence uses \"quit\" correctly?",
+      "options": [
+        "He decided to quit the course.",
+        "He decided to retire the course.",
+        "He decided to reach the course.",
+        "He decided to borrow the course."
+      ],
+      "correct_answer": "He decided to quit the course.",
+      "explanation": "\"quit\" (verb) = berhenti. The other options use different words."
+    },
+    {
+      "id": "h105",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "hard",
+      "prompt": "Which sentence uses \"affect\" correctly?",
+      "options": [
+        "The new policy will delay all employees.",
+        "The new policy will affect all employees.",
+        "The new policy will submit all employees.",
+        "The new policy will postpone all employees."
+      ],
+      "correct_answer": "The new policy will affect all employees.",
+      "explanation": "\"affect\" (verb) = memengaruhi. The other options use different words."
+    },
+    {
+      "id": "h106",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "hard",
+      "prompt": "Which sentence uses \"postpone\" correctly?",
+      "options": [
+        "We need to hire the meeting.",
+        "We need to postpone the meeting.",
+        "We need to review the meeting.",
+        "We need to expect the meeting."
+      ],
+      "correct_answer": "We need to postpone the meeting.",
+      "explanation": "\"postpone\" (verb) = menunda. The other options use different words."
+    },
+    {
+      "id": "h107",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "hard",
+      "prompt": "Which sentence uses \"resign\" correctly?",
+      "options": [
+        "He decided to review from his position.",
+        "He decided to promote from his position.",
+        "He decided to resign from his position.",
+        "He decided to quit from his position."
+      ],
+      "correct_answer": "He decided to resign from his position.",
+      "explanation": "\"resign\" (verb) = mengundurkan diri. The other options use different words."
+    },
+    {
+      "id": "h108",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "hard",
+      "prompt": "Which sentence uses \"mistake\" correctly?",
+      "options": [
+        "I made a task in the report.",
+        "I made a team in the report.",
+        "I made a mistake in the report.",
+        "I made a deadline in the report."
+      ],
+      "correct_answer": "I made a mistake in the report.",
+      "explanation": "\"mistake\" (noun) = kesalahan. The other options use different words."
+    },
+    {
+      "id": "h109",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "hard",
+      "prompt": "Which sentence uses \"reject\" correctly?",
+      "options": [
+        "They decided to advise our proposal.",
+        "They decided to expect our proposal.",
+        "They decided to reject our proposal.",
+        "They decided to submit our proposal."
+      ],
+      "correct_answer": "They decided to reject our proposal.",
+      "explanation": "\"reject\" (verb) = menolak. The other options use different words."
+    },
+    {
+      "id": "h110",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "hard",
+      "prompt": "Which sentence uses \"agreement\" correctly?",
+      "options": [
+        "The two companies reached an agreement.",
+        "The two companies reached an employee.",
+        "The two companies reached an promotion.",
+        "The two companies reached an mistake."
+      ],
+      "correct_answer": "The two companies reached an agreement.",
+      "explanation": "\"agreement\" (noun) = kesepakatan. The other options use different words."
+    },
+    {
+      "id": "h111",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "hard",
+      "prompt": "Which sentence uses \"promotion\" correctly?",
+      "options": [
+        "He got a promotion after two years.",
+        "He got a employer after two years.",
+        "He got a team after two years.",
+        "He got a employee after two years."
+      ],
+      "correct_answer": "He got a promotion after two years.",
+      "explanation": "\"promotion\" (noun) = promosi. The other options use different words."
+    },
+    {
+      "id": "h112",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "hard",
+      "prompt": "Which sentence uses \"accept\" correctly?",
+      "options": [
+        "She decided to expect the job offer.",
+        "She decided to employ the job offer.",
+        "She decided to retire the job offer.",
+        "She decided to accept the job offer."
+      ],
+      "correct_answer": "She decided to accept the job offer.",
+      "explanation": "\"accept\" (verb) = menerima. The other options use different words."
+    },
+    {
+      "id": "h113",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "hard",
+      "prompt": "Which sentence uses \"manage\" correctly?",
+      "options": [
+        "She can resign a team of ten people.",
+        "She can manage a team of ten people.",
+        "She can expect a team of ten people.",
+        "She can accept a team of ten people."
+      ],
+      "correct_answer": "She can manage a team of ten people.",
+      "explanation": "\"manage\" (verb) = mengelola. The other options use different words."
+    },
+    {
+      "id": "h114",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "hard",
+      "prompt": "Which sentence uses \"employer\" correctly?",
+      "options": [
+        "My employer offers flexible working hours.",
+        "My appointment offers flexible working hours.",
+        "My deal offers flexible working hours.",
+        "My candidate offers flexible working hours."
+      ],
+      "correct_answer": "My employer offers flexible working hours.",
+      "explanation": "\"employer\" (noun) = majikan. The other options use different words."
+    },
+    {
+      "id": "h115",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "hard",
+      "prompt": "Which sentence uses \"borrow\" correctly?",
+      "options": [
+        "Can I submit your pen for a minute?",
+        "Can I postpone your pen for a minute?",
+        "Can I hire your pen for a minute?",
+        "Can I borrow your pen for a minute?"
+      ],
+      "correct_answer": "Can I borrow your pen for a minute?",
+      "explanation": "\"borrow\" (verb) = meminjam. The other options use different words."
+    },
+    {
+      "id": "h116",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "hard",
+      "prompt": "Which sentence uses \"report\" correctly?",
+      "options": [
+        "I need to submit the quarterly salary.",
+        "I need to submit the quarterly report.",
+        "I need to submit the quarterly task.",
+        "I need to submit the quarterly deadline."
+      ],
+      "correct_answer": "I need to submit the quarterly report.",
+      "explanation": "\"report\" (noun) = laporan. The other options use different words."
+    },
+    {
+      "id": "h117",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "hard",
+      "prompt": "Which sentence uses \"lend\" correctly?",
+      "options": [
+        "Can you cancel me your charger?",
+        "Can you hire me your charger?",
+        "Can you delay me your charger?",
+        "Can you lend me your charger?"
+      ],
+      "correct_answer": "Can you lend me your charger?",
+      "explanation": "\"lend\" (verb) = meminjamkan. The other options use different words."
+    },
+    {
+      "id": "h118",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "hard",
+      "prompt": "Which sentence uses \"deal\" correctly?",
+      "options": [
+        "They signed a new business task last week.",
+        "They signed a new business deal last week.",
+        "They signed a new business meeting last week.",
+        "They signed a new business agreement last week."
+      ],
+      "correct_answer": "They signed a new business deal last week.",
+      "explanation": "\"deal\" (noun) = transaksi bisnis. The other options use different words."
+    },
+    {
+      "id": "h119",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "hard",
+      "prompt": "Which sentence uses \"delay\" correctly?",
+      "options": [
+        "Do not delay the decision any longer.",
+        "Do not borrow the decision any longer.",
+        "Do not expect the decision any longer.",
+        "Do not reject the decision any longer."
+      ],
+      "correct_answer": "Do not delay the decision any longer.",
+      "explanation": "\"delay\" (verb) = menunda. The other options use different words."
+    },
+    {
+      "id": "h120",
+      "type": "multiple_choice",
+      "method": "reading",
+      "difficulty": "hard",
+      "prompt": "Which sentence uses \"cancel\" correctly?",
+      "options": [
+        "We must cancel the meeting.",
+        "We must borrow the meeting.",
+        "We must schedule the meeting.",
+        "We must advise the meeting."
+      ],
+      "correct_answer": "We must cancel the meeting.",
+      "explanation": "\"cancel\" (verb) = membatalkan. The other options use different words."
+    }
   ]
 }
