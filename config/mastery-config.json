@@ -1,15 +1,23 @@
 {
-  "version": "0.1.0",
-  "default": {
-    "initial_mastery_threshold": 0.85,
-    "consistency_required": 3,
-    "consistency_window_hours": 24,
-    "retention_days": 7,
-    "retention_threshold": 0.80,
-    "remedial_threshold": 0.60
+  "version": "0.2.0",
+  "staged_mastery": {
+    "enabled": true,
+    "passes_per_difficulty": {
+      "easy": 2,
+      "medium": 2,
+      "hard": 2
+    },
+    "pass_threshold": 0.90,
+    "total_passes_required": 6
   },
-  "per_domain": {
-    "writing": { "initial_mastery_threshold": 0.75, "requires_rubric": true },
-    "speaking": { "initial_mastery_threshold": 0.70, "online_only": true }
+  "question_selection": {
+    "session_size": 10,
+    "weakness_boost": 15,
+    "recency_exclude": true
+  },
+  "writing_analysis": {
+    "formal_register_check": true,
+    "structure_check": true,
+    "common_errors_check": true
   }
 }
