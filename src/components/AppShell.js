@@ -1,5 +1,4 @@
 import { el, clear } from '../utils/dom.js';
-
 export function AppShell(root) {
   clear(root);
   const header = el('header', { class: 'app-header' },
@@ -10,8 +9,9 @@ export function AppShell(root) {
       ),
       el('div', { class: 'header-actions' },
         el('span', { id: 'online-dot', class: 'badge-online', title: 'Online' }, '●'),
-        el('a', { href: '#/backup', class: 'btn-ghost btn', style: 'width:auto;padding:6px 10px;font-size:0.85rem' }, '💾'),
-        el('a', { href: '#/settings', class: 'btn-ghost btn', style: 'width:auto;padding:6px 10px;font-size:0.85rem' }, '⚙️')
+        el('a', { href: '#/admin', class: 'btn-ghost btn', style: 'width:auto;padding:6px 8px;font-size:0.85rem', title: 'Admin' }, '🔐'),
+        el('a', { href: '#/backup', class: 'btn-ghost btn', style: 'width:auto;padding:6px 8px;font-size:0.85rem', title: 'Backup' }, '💾'),
+        el('a', { href: '#/settings', class: 'btn-ghost btn', style: 'width:auto;padding:6px 8px;font-size:0.85rem', title: 'Settings' }, '⚙️')
       )
     )
   );
@@ -23,7 +23,6 @@ export function AppShell(root) {
     el('a', { href: '#/settings', 'data-nav': '/settings' }, el('span', {}, '👤'), el('span', {}, 'Profil'))
   );
   root.appendChild(el('div', { class: 'app-shell' }, header, main, nav));
-
   window.addEventListener('online', () => setOnline(true));
   window.addEventListener('offline', () => setOnline(false));
   function setOnline(isOnline) {
@@ -33,7 +32,6 @@ export function AppShell(root) {
     dot.title = isOnline ? 'Online' : 'Offline';
     dot.textContent = '●';
   }
-
   return {
     updateNav(path, assessment, profile) {
       const badge = document.getElementById('level-badge');

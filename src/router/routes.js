@@ -6,7 +6,7 @@ import { PracticePage } from '../pages/PracticePage.js';
 import { ProgressPage } from '../pages/ProgressPage.js';
 import { SettingsPage } from '../pages/SettingsPage.js';
 import { BackupPage } from '../pages/BackupPage.js';
-
+import { AdminPage } from '../pages/AdminPage.js';
 export const routes = [
   { path: '/onboarding', render: OnboardingPage, skipProfileGuard: true },
   { path: '/assessment', render: AssessmentPage },
@@ -16,5 +16,6 @@ export const routes = [
   { path: '/progress', render: ProgressPage, requiresAssessment: true },
   { path: '/settings', render: SettingsPage },
   { path: '/backup', render: BackupPage },
+  { path: '/admin', render: AdminPage, skipProfileGuard: true },
   { path: '/', render: async (c) => { window.location.hash = '#/path'; } }
 ];

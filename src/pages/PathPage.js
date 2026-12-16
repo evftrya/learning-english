@@ -2,15 +2,26 @@ import { el } from '../utils/dom.js';
 import { getLatestAssessment, getAllLessonProgress, getProfile } from '../storage/repository.js';
 import { loadManifest } from '../adaptive-engine/curriculum.js';
 import { generateLearningPath } from '../adaptive-engine/learning-path.js';
+import { isUnlockAll } from '../utils/admin.js';
 const ALL_DOMAINS = ['grammar', 'vocabulary', 'reading', 'listening', 'writing', 'speaking'];
 const SELF_ASSESSED = new Set(['writing', 'speaking']);
 export async function PathPage(container) {
-  const [assessment, progressList, profile, manifest] = await Promise.all([
-    getLatestAssessment(), getAllLessonProgress(), getProfile(), loadManifest()
+  const [assessment, progressList, profile, manifest, unlockAll] = await Promise.all([
+    getLatestAssessment(), getAllLessonProgress(), getProfile(), loadManifest(), isUnlockAll()
   ]);
   if (!assessment) { window.location.hash = '#/assessment'; return; }
   const progressMap = Object.fromEntries(progressList.map(p => [p.lesson_id, p]));
-  const path = generateLearningPath(assessment, manifest);
+  const path = generateLearningPath(assessment, manifest, { unlockAll });
+  // Admin banner
+  if (unlockAll) {
+    container.appendChild(el('div', {
+      class: 'card',
+      style: 'background:rgba(139,92,246,0.12);border-left:3px solid #8b5cf6;padding:10px 14px;margin-bottom:12px'
+    },
+      el('p', { class: 'text-sm', style: 'margin:0;color:#a78bfa' },
+        '🔐 Admin mode — semua lesson terbuka. Klik 🔐 di header untuk ubah level.')
+    ));
+  }
   container.appendChild(el('div', { class: 'card' },
     el('div', { class: 'flex-between' },
       el('div', {},
@@ -56,7 +67,7 @@ export async function PathPage(container) {
       trackContent.appendChild(el('div', { class: 'empty-state' },
         el('div', { class: 'icon' }, '📭'),
         el('p', {}, 'Belum ada lesson untuk level Anda di domain ini.'),
-        el('p', { class: 'text-sm muted', style: 'margin-top:8px' }, 'Lesson tersedia di level bawah. Coba ulangi assessment dengan jawaban lebih rendah, atau tunggu konten baru.')
+        el('p', { class: 'text-sm muted', style: 'margin-top:8px' }, 'Coba ubah level di Admin (🔐) atau ulangi assessment.')
       ));
       return;
     }
